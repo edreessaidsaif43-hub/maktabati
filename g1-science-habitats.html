@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>البيئات المحلية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css"></head>
+<body class="sci">
+<header class="top"></header>
+<main class="stage"><div class="scene"><div class="book" id="book" aria-live="polite"></div></div><div class="ctrl" id="ctrl"></div><div class="toc" id="toc"></div></main>
+
+<template id="pages">
+<section class="cover" data-title="الغلاف"><div class="orn"></div><div class="pgin">
+ <span class="kicker">الْوَحْدَةُ الأولى: الْكائِناتُ الْحَيَّةُ · ١-٢</span><h1>الْبيئاتُ الْمَحَلِّيَّةُ</h1>
+ <img src="sh-scene.jpg" alt="بيئة طبيعية فيها نهر وغابة وكهف">
+ <p>اِقْلِبِ الصَّفْحَةَ لِنَبْدَأَ <button class="say" data-id="sc-h-cover" data-say="الدَّرْسُ الثّاني: الْبيئاتُ الْمَحَلِّيَّةُ."></button></p>
+</div></section>
+<section data-title="أنظر وأفهم"><div class="pgin">
+<div class="tab"><b>الدَّرْسُ<br>١-٢</b><span>الْبيئاتُ الْمَحَلِّيَّةُ</span></div>
+<div class="vocab"><b>مُفْرَداتٌ لِلتَّعَلُّمِ <button class="say" data-id="sc-h-v" data-say="مُفْرَداتٌ لِلتَّعَلُّمِ: بيئَةٌ، حَيَواناتٌ أَليفَةٌ، مَزْرَعَةٌ، قارِنْ."></button></b><div><span class="vw">بيئَةٌ</span><span class="vw">حَيَواناتٌ أَليفَةٌ</span><span class="vw">مَزْرَعَةٌ</span><span class="vw">قارِنْ</span></div></div>
+<div class="box">تَحْتاجُ جَميعُ الْكائِناتِ الْحَيَّةِ إِلى مَكانٍ لِلْعَيْشِ فيهِ، وَتُسَمّى هَذِهِ الأَماكِنُ <b class="kw">بِالْبيئاتِ الْمَحَلِّيَّةِ</b>. <button class="say" data-id="sc-h-1" data-say="تَحْتاجُ جَميعُ الْكائِناتِ الْحَيَّةِ إِلى مَكانٍ لِلْعَيْشِ فيهِ، وَتُسَمّى هَذِهِ الأَماكِنُ بِالْبيئاتِ الْمَحَلِّيَّةِ."></button></div>
+<img src="sh-scene.jpg" alt="بيئة فيها نهر وأسماك وثعلب وبومة وأرانب">
+</div></section>
+<section data-title="أين تعيش؟"><div class="pgin">
+<h3>أَيْنَ يَعيشُ كُلٌّ مِنْها؟</h3>
+<p>اُنْظُرْ إِلى الْحَيَواناتِ وَالنَّباتاتِ. أَيْنَ يَعيشُ كُلٌّ مِنْها؟ لِماذا تَعيشُ هُناكَ؟ <button class="say" data-id="sc-h-2" data-say="اُنْظُرْ إِلى الْحَيَواناتِ. اُنْظُرْ إِلى النَّباتاتِ. أَيْنَ يَعيشُ كُلٌّ مِنْها؟ لِماذا تَعيشُ هُناكَ؟"></button></p>
+<div class="dash place"><b>ضَعْ كُلَّ حَيَوانٍ في بيئَتِهِ:</b>
+<div class="row"><button class="chip" data-k="w">🐟 السَّمَكَةُ</button><button class="chip" data-k="t">🦉 الْبومَةُ</button><button class="chip" data-k="g">🐇 الأَرْنَبُ</button><button class="chip" data-k="d">🐪 الْجَمَلُ</button></div>
+<div class="grid2" style="margin-top:.4em;align-items:center"><b>في الْماءِ</b><span class="slot" data-k="w">؟</span><b>في الشَّجَرَةِ</b><span class="slot" data-k="t">؟</span><b>في جُحْرٍ تَحْتَ الأَرْضِ</b><span class="slot" data-k="g">؟</span><b>في الصَّحْراءِ</b><span class="slot" data-k="d">؟</span></div></div>
+</div></section>
+<section data-title="حيوانات أليفة"><div class="pgin">
+<h3>أَيْنَ نَجِدُ الْحَيَواناتِ؟</h3>
+<div class="grid2"><div class="box">🌳 في <b>الْبيئاتِ الطَّبيعِيَّةِ</b></div><div class="box">🐄 في <b class="kw">الْمَزْرَعَةِ</b></div><div class="box">🦁 في <b>حَديقَةِ الْحَيَواناتِ</b></div><div class="box">🐈 في الْمَنازِلِ <b class="kw">كَالْحَيَواناتِ الأَليفَةِ</b></div></div>
+<p style="text-align:center"><button class="say" data-id="sc-h-3" data-say="يُمْكِنُ أَنْ تَجِدَ الْحَيَواناتِ في الْبيئاتِ الطَّبيعِيَّةِ. وَيُمْكِنُ أَنْ تَجِدَ الْحَيَواناتِ أَيْضًا في الْمَزْرَعَةِ، أَوْ حَديقَةِ الْحَيَواناتِ، أَوْ في الْمَنازِلِ كَالْحَيَواناتِ الأَليفَةِ."></button></p>
+<div class="dash"><p>الْقِطَّةُ الَّتي تَعيشُ مَعَنا في الْبَيْتِ هِيَ: <button class="say" data-id="sc-h-4" data-say="الْقِطَّةُ الَّتي تَعيشُ مَعَنا في الْبَيْتِ هِيَ: حَيَوانٌ أَليفٌ، أَمْ حَيَوانٌ مُفْتَرِسٌ؟"></button></p>
+<div class="quiz row"><button class="opt" data-ok="1">حَيَوانٌ أَليفٌ</button><button class="opt">حَيَوانٌ مُفْتَرِسٌ</button></div></div>
+</div></section>
+<section data-title="نشاط ١-٢ أ"><div class="pgin">
+<div class="dash"><span class="lbl">نَشاطُ ١-٢ أ</span><h3>أَيْنَ تَنْمو النَّباتاتُ؟</h3>
+<div class="need"><b>سَنَحْتاجُ إِلى:</b> دَفْتَرٌ، كاميرا رَقْمِيَّةٌ</div>
+<img src="sh-rose.jpg" alt="وردة في أصيص بجانب جدار" style="width:45%;margin:auto">
+<ul class="steps"><li>فَكِّرْ في الأَماكِنِ الَّتي تَجِدُ فيها النَّباتاتِ الَّتي تَنْمو خارِجًا.</li><li>اذْهَبْ إِلى الْخارِجِ، وَانْظُرْ إِلى النَّباتاتِ: أَيْنَ تَنْمو؟ لِماذا تَنْمو في هَذا الْمَكانِ؟</li><li><b class="kw">قارِنْ</b> بَيْنَ النَّباتاتِ الَّتي تَجِدُها في الْبيئاتِ الْمُخْتَلِفَةِ.</li></ul>
+<p><button class="say" data-id="sc-h-5" data-say="فَكِّرْ في الأَماكِنِ الَّتي تَجِدُ فيها النَّباتاتِ الَّتي تَنْمو خارِجًا. اذْهَبْ إِلى الْخارِجِ، وَانْظُرْ إِلى النَّباتاتِ. أَيْنَ تَنْمو؟ لِماذا تَنْمو في هَذا الْمَكانِ؟ قارِنْ بَيْنَ النَّباتاتِ الَّتي تَجِدُها في الْبيئاتِ الْمُخْتَلِفَةِ."></button></p></div>
+</div></section>
+<section data-title="نشاط ١-٢ ب"><div class="pgin">
+<div class="dash"><span class="lbl">نَشاطُ ١-٢ ب</span><h3>الطُّيورُ تَأْتي إِلى الْمَدْرَسَةِ</h3>
+<p>هَلْ سَبَقَ أَنْ رَأَيْتَ طُيورًا في الْمَدْرَسَةِ؟ أَيْنَ رَأَيْتَها؟ <button class="say" data-id="sc-h-6" data-say="هَلْ سَبَقَ أَنْ رَأَيْتَ طُيورًا في الْمَدْرَسَةِ؟ أَيْنَ رَأَيْتَها؟ هَلْ يُمْكِنُ أَنْ نَجْعَلَ الْبيئَةَ أَفْضَلَ لَها؟ كَيْفَ يُمْكِنُ أَنْ نَصْنَعَ طاوِلَةً لِإِطْعامِ الطُّيورِ؟"></button></p>
+<p>كَيْفَ نَجْعَلُ الْبيئَةَ أَفْضَلَ لِلطُّيورِ؟ </p><button class="btn ora reveal">اعرف الإجابة</button><div class="ans">🌾 نَضَعُ لَها حُبوبًا عَلى طاوِلَةٍ، وَ💧 نَضَعُ لَها إِناءَ ماءٍ، وَ🌳 نَزْرَعُ الأَشْجارَ لِتَبْنِيَ أَعْشاشَها.</div>
+<p>✏️ اُرْسُمْ لَوْحَةً تُوَضِّحُ كَيْفَ يُمْكِنُ أَنْ نَقومَ بِمُساعَدَةِ الطُّيورِ.</p></div>
+<div class="learned"><b>ماذا تَعَلَّمْتُ؟ <button class="say" data-id="sc-h-7" data-say="ماذا تَعَلَّمْتُ؟ يَعيشُ كُلُّ كائِنٍ حَيٍّ في بيئَتِهِ الْمَحَلِّيَّةِ. تُوَفِّرُ الْبيئَةُ الْمَحَلِّيَّةُ لِلْكائِناتِ الْحَيَّةِ: الْمَسْكَنَ، وَالطَّعامَ، وَالْماءَ."></button></b><ul><li>يَعيشُ كُلُّ كائِنٍ حَيٍّ في بيئَتِهِ الْمَحَلِّيَّةِ.</li><li>تُوَفِّرُ الْبيئَةُ الْمَحَلِّيَّةُ لِلْكائِناتِ الْحَيَّةِ: الْمَسْكَنَ، وَالطَّعامَ، وَالْماءَ.</li></ul></div>
+</div></section>
+<section class="cover backc" data-title="أحسنت"><div class="orn"></div><div class="pgin">
+ <h1>رائِعٌ!</h1><p>الْبيئَةُ تُعْطي الْكائِناتِ الْحَيَّةَ الْمَسْكَنَ وَالطَّعامَ وَالْماءَ</p>
+ <a class="btn ora" href="g1-science-young.html">الدرس التالي: صغير الإنسان وصغير الحيوان</a>
+ <a class="btn" href="subject.html#g1-science-t1">العودة إلى كتاب المادة</a>
+</div></section>
+</template>
+
+<script>window.DL='g1-science-habitats-offline.html';window.DLNAME='البيئات المحلية.html';window.CRUMBS=[['grade.html#g1','الصف الأول'],['subject.html#g1-science-t1','العلوم – الفصل الأول'],['','البيئات المحلية']];</script>
+<script src="app.js"></script>
+</body></html>

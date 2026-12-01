@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أجسامنا</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css"></head>
+<body class="sci">
+<header class="top"></header>
+<main class="stage"><div class="scene"><div class="book" id="book" aria-live="polite"></div></div><div class="ctrl" id="ctrl"></div><div class="toc" id="toc"></div></main>
+
+<template id="pages">
+<section class="cover" data-title="الغلاف"><div class="orn"></div><div class="pgin">
+ <span class="kicker">الْوَحْدَةُ الثّالِثَةُ: نَحْنُ · ٣-٣</span><h1>أَجْسامُنا</h1>
+ <img src="sb-body.jpg" alt="ولد وعليه أسماء أجزاء الجسم">
+ <p>اِقْلِبِ الصَّفْحَةَ لِنَبْدَأَ <button class="say" data-id="sc-b-cover" data-say="الدَّرْسُ الثّالِثُ: أَجْسامُنا."></button></p>
+</div></section>
+<section data-title="أجزاء الجسم"><div class="pgin">
+<div class="tab"><b>الدَّرْسُ<br>٣-٣</b><span>أَجْسامُنا</span></div>
+<div class="vocab"><b>مُفْرَداتٌ لِلتَّعَلُّمِ <button class="say" data-id="sc-b-v" data-say="مُفْرَداتٌ لِلتَّعَلُّمِ: جِسْمٌ، رَأْسٌ، شَعْرٌ، عَيْنٌ، أُذُنٌ، فَمٌ، أَنْفٌ، كَتِفٌ، ذِراعٌ، يَدٌ، أَصابِعُ الْيَدِ، رُكْبَةٌ، ساقٌ، قَدَمٌ، أَصابِعُ الْقَدَمِ."></button></b><div><span class="vw">جِسْمٌ</span><span class="vw">رَأْسٌ</span><span class="vw">شَعْرٌ</span><span class="vw">عَيْنٌ</span><span class="vw">أُذُنٌ</span><span class="vw">فَمٌ</span><span class="vw">أَنْفٌ</span><span class="vw">كَتِفٌ</span><span class="vw">ذِراعٌ</span><span class="vw">يَدٌ</span><span class="vw">أَصابِعُ الْيَدِ</span><span class="vw">رُكْبَةٌ</span><span class="vw">ساقٌ</span><span class="vw">قَدَمٌ</span><span class="vw">أَصابِعُ الْقَدَمِ</span></div></div>
+<p>اُنْظُرْ إِلى الأَجْزاءِ الرَّئيسِيَّةِ في <b class="kw">الْجِسْمِ</b>: <button class="say" data-id="sc-b-1" data-say="اُنْظُرْ إِلى الأَجْزاءِ الرَّئيسِيَّةِ في الْجِسْمِ. ما أَجْزاءُ الْجِسْمِ الأُخْرى الَّتي يُمْكِنُكَ أَنْ تَذْكُرَها؟"></button></p>
+<img src="sb-body.jpg" alt="ولد عليه أسماء أجزاء الجسم" style="width:72%;margin:auto">
+</div></section>
+<section data-title="أعد أجزاء جسمي"><div class="pgin">
+<h3>هَلْ يُمْكِنُكَ عَدُّ أَجْزاءِ جِسْمِكَ؟</h3>
+<img src="sb-hands.jpg" alt="أيد مختلفة" style="width:45%;margin:auto">
+<div class="dash"><p>كَمْ ساقًا لَدَيْكَ؟ <button class="say" data-id="sc-b-2" data-say="كَمْ ساقًا لَدَيْكَ؟"></button></p>
+<div class="quiz row"><button class="opt">١</button><button class="opt" data-ok="1">٢</button><button class="opt">٤</button></div>
+<p>كَمْ أُصْبُعًا في يَدَيْكَ؟ <button class="say" data-id="sc-b-3" data-say="كَمْ أُصْبُعًا لَدَيْكَ في يَدَيْكَ الاثْنَتَيْنِ؟"></button></p>
+<div class="quiz row"><button class="opt">٥</button><button class="opt">٨</button><button class="opt" data-ok="1">١٠</button></div>
+<p>كَمْ فَمًا لَدَيْكَ؟ <button class="say" data-id="sc-b-4" data-say="كَمْ فَمًا لَدَيْكَ؟"></button></p>
+<div class="quiz row"><button class="opt" data-ok="1">١</button><button class="opt">٢</button><button class="opt">٣</button></div></div>
+</div></section>
+<section data-title="أكمل الجملة"><div class="pgin">
+<h3>أَلْعَبُ: أَيْنَ أَضَعُها؟</h3>
+<p>اخْتَرْ جُزْءَ الْجِسْمِ الْمُناسِبَ لِكُلِّ جُمْلَةٍ: <button class="say" data-id="sc-b-5" data-say="اخْتَرْ جُزْءَ الْجِسْمِ الْمُناسِبَ لِكُلِّ جُمْلَةٍ."></button></p>
+<div class="dash place"><div class="row"><button class="chip" data-k="q">قَدَمي</button><button class="chip" data-k="r">رَأْسي</button><button class="chip" data-k="y">يَدي</button><button class="chip" data-k="e">عَيْني</button></div>
+<p>🧢 أَضَعُ الْكُمَّةَ عَلى <span class="slot" data-k="r">؟</span></p>
+<p>👟 أَلْبَسُ الْحِذاءَ في <span class="slot" data-k="q">؟</span></p>
+<p>✏️ أَكْتُبُ بِـ <span class="slot" data-k="y">؟</span></p>
+<p>👓 أَضَعُ النَّظّارَةَ أَمامَ <span class="slot" data-k="e">؟</span></p></div>
+</div></section>
+<section data-title="نشاط ٣-٣"><div class="pgin">
+<div class="dash"><span class="lbl">نَشاطُ ٣-٣</span><h3>أَجْزاءُ الْجِسْمِ</h3>
+<div class="need"><b>سَنَحْتاجُ إِلى:</b> صورَةُ شَخْصٍ، مِقَصٌّ</div>
+<img src="sb-cut.jpg" alt="يدان تقصان صورة شخص" style="width:48%;margin:auto">
+<p>قُمْ بِقَصِّ صورَةٍ لِشَخْصٍ ما، وَضَعْ تَسْمِياتِ أَجْزاءِ الْجِسْمِ التّالِيَةِ عَلَيْها: <button class="say" data-id="sc-b-6" data-say="قُمْ بِقَصِّ صورَةٍ لِشَخْصٍ ما، وَضَعْ تَسْمِياتِ أَجْزاءِ الْجِسْمِ التّالِيَةِ عَلَيْها: رَأْسٌ، شَعْرٌ، أُذُنٌ، فَمٌ، كَتِفٌ، ذِراعٌ، ساقٌ، رُكْبَةٌ، قَدَمٌ، يَدٌ."></button></p>
+<div class="box" style="text-align:center;line-height:2">رَأْسٌ · شَعْرٌ · أُذُنٌ · فَمٌ · كَتِفٌ · ذِراعٌ · ساقٌ · رُكْبَةٌ · قَدَمٌ · يَدٌ</div>
+<p>ما أَهَمُّ الأَجْزاءِ في الْجِسْمِ؟ </p><button class="btn ora reveal">اعرف الإجابة</button><div class="ans">كُلُّ أَجْزاءِ الْجِسْمِ مُهِمَّةٌ! 💪 وَلِكُلِّ جُزْءٍ عَمَلُهُ.</div></div>
+<div class="learned"><b>ماذا تَعَلَّمْتُ؟ <button class="say" data-id="sc-b-7" data-say="ماذا تَعَلَّمْتُ؟ يُمْكِنُنا رُؤْيَةُ الأَجْزاءِ الرَّئيسِيَّةِ في الْجِسْمِ وَتَسْمِيَتُها."></button></b><ul><li>يُمْكِنُنا رُؤْيَةُ الأَجْزاءِ الرَّئيسِيَّةِ في الْجِسْمِ وَتَسْمِيَتُها.</li></ul></div>
+</div></section>
+<section class="cover backc" data-title="أحسنت"><div class="orn"></div><div class="pgin">
+ <h1>جِسْمي رائِعٌ!</h1><p>أَعْرِفُ أَجْزاءَ جِسْمي وَأُسَمّيها</p>
+ <a class="btn ora" href="g1-science-senses.html">الدرس التالي: حواسنا الرائعة</a>
+ <a class="btn" href="subject.html#g1-science-t1">العودة إلى كتاب المادة</a>
+</div></section>
+</template>
+
+<script>window.DL='g1-science-body-offline.html';window.DLNAME='أجسامنا.html';window.CRUMBS=[['grade.html#g1','الصف الأول'],['subject.html#g1-science-t1','العلوم – الفصل الأول'],['','أجسامنا']];</script>
+<script src="app.js"></script>
+</body></html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الطعام والشراب الصحي</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css"></head>
+<body class="sci">
+<header class="top"></header>
+<main class="stage"><div class="scene"><div class="book" id="book" aria-live="polite"></div></div><div class="ctrl" id="ctrl"></div><div class="toc" id="toc"></div></main>
+
+<template id="pages">
+<section class="cover" data-title="الغلاف"><div class="orn"></div><div class="pgin">
+ <span class="kicker">الْوَحْدَةُ الأولى: الْكائِناتُ الْحَيَّةُ · ١-٤</span><h1>الطَّعامُ وَالشَّرابُ الصِّحِّيُّ</h1>
+ <img src="sf-lunch.jpg" alt="بنتان تتناولان الطعام">
+ <p>اِقْلِبِ الصَّفْحَةَ لِنَبْدَأَ <button class="say" data-id="sc-f-cover" data-say="الدَّرْسُ الرّابِعُ: الطَّعامُ وَالشَّرابُ الصِّحِّيُّ."></button></p>
+</div></section>
+<section data-title="هل تود أن تنمو؟"><div class="pgin">
+<div class="tab"><b>الدَّرْسُ<br>١-٤</b><span>الطَّعامُ الصِّحِّيُّ</span></div>
+<div class="vocab"><b>مُفْرَداتٌ لِلتَّعَلُّمِ <button class="say" data-id="sc-f-v" data-say="مُفْرَداتٌ لِلتَّعَلُّمِ: طَعامٌ، صِحِّيٌّ، دُهونٌ، سُكَّرِيّاتٌ، مِلْحٌ."></button></b><div><span class="vw">طَعامٌ</span><span class="vw">صِحِّيٌّ</span><span class="vw">دُهونٌ</span><span class="vw">سُكَّرِيّاتٌ</span><span class="vw">مِلْحٌ</span></div></div>
+<p>هَلْ تَوَدُّ أَنْ تَنْمُوَ بِشَكْلٍ <b class="kw">صِحِّيٍّ</b> وَأَنْ تَكونَ قَوِيَّ الْبِنْيَةِ؟ <button class="say" data-id="sc-f-1" data-say="هَلْ تَوَدُّ أَنْ تَنْمُوَ بِشَكْلٍ صِحِّيٍّ وَأَنْ تَكونَ قَوِيَّ الْبِنْيَةِ؟ قُمْ بِتَناوُلِ الْكَثيرِ مِنَ الطَّعامِ الصِّحِّيِّ كَالْفَواكِهِ وَالْخَضْراواتِ، وَاشْرَبِ الْكَثيرَ مِنَ الْماءِ."></button></p>
+<div class="box ok">🍎🥕 قُمْ بِتَناوُلِ الْكَثيرِ مِنَ <b class="kw">الطَّعامِ</b> الصِّحِّيِّ كَالْفَواكِهِ وَالْخَضْراواتِ، وَ💧 اشْرَبِ الْكَثيرَ مِنَ الْماءِ.</div>
+<img src="sf-lunch.jpg" alt="لمجتان: واحدة صحية وواحدة غير صحية">
+</div></section>
+<section data-title="أي اللمجتين أصح؟"><div class="pgin">
+<h3>أَيُّ هَذِهِ الأَطْعِمَةِ تَبْدو صِحِّيَّةً أَكْثَرَ؟</h3>
+<div class="dash"><p>اخْتَرِ اللُّمْجَةَ الصِّحِّيَّةَ: <button class="say" data-id="sc-f-2" data-say="أَيُّ اللُّمْجَتَيْنِ صِحِّيَّةٌ أَكْثَرَ؟ الشّوكولاتَةُ وَالْكَعْكَةُ وَالْمَشْروبُ الْغازِيُّ، أَمِ التُّفّاحَةُ وَالشَّطيرَةُ وَالْماءُ؟"></button></p>
+<div class="quiz row"><button class="opt">🍫 شوكولاتَةٌ + 🧁 كَعْكَةٌ + 🥤 مَشْروبٌ غازِيٌّ</button><button class="opt" data-ok="1">🍎 تُفّاحَةٌ + 🥪 شَطيرَةٌ + 💧 ماءٌ</button></div></div>
+<img src="sf-veg.jpg" alt="خضراوات وفواكه" style="width:80%;margin:auto">
+<div class="box">نَحْصُلُ عَلى الْفَواكِهِ وَالْخَضْراواتِ مِنَ النَّباتاتِ، وَهِيَ مَليئَةٌ بِالْمَوادِّ الْمُفيدَةِ لِجِسْمِ الإِنْسانِ. <button class="say" data-id="sc-f-3" data-say="نَحْصُلُ عَلى الْفَواكِهِ وَالْخَضْراواتِ مِنَ النَّباتاتِ، وَهِيَ مَليئَةٌ بِالْمَوادِّ الْمُفيدَةِ لِجِسْمِ الإِنْسانِ."></button></div>
+</div></section>
+<section data-title="صحي أم غير صحي؟"><div class="pgin">
+<h3>صِحِّيٌّ أَمْ غَيْرُ صِحِّيٍّ؟</h3>
+<div class="box pink">الأَطْعِمَةُ الَّتي فيها كَثيرٌ مِنَ <b class="kw">الدُّهونِ</b> وَ<b class="kw">السُّكَّرِيّاتِ</b> وَ<b class="kw">الْمِلْحِ</b> لَيْسَتْ صِحِّيَّةً؛ لِأَنَّ الإِكْثارَ مِنْها أَمْرٌ غَيْرُ صِحِّيٍّ. <button class="say" data-id="sc-f-4" data-say="الْفَواكِهُ وَالْخَضْراواتُ لا تَحْتَوي عَلى الْكَثيرِ مِنَ الدُّهونِ وَالسُّكَّرِيّاتِ وَالْمِلْحِ؛ لِأَنَّ الإِكْثارَ مِنْ هَذِهِ الْمَوادِّ هُوَ أَمْرٌ غَيْرُ صِحِّيٍّ."></button></div>
+<p>الْمِسِ الأَطْعِمَةَ وَالْمَشْروباتِ <b class="kw">الصِّحِّيَّةَ</b>: <button class="say" data-id="sc-f-5" data-say="الْمِسِ الأَطْعِمَةَ وَالْمَشْروباتِ الصِّحِّيَّةَ."></button></p>
+<div class="grid4 picks"><button class="pick tcard" data-ok="1"><i>🍎</i><span>تُفّاحٌ</span><span class="mark">✓</span></button><button class="pick tcard" data-why="الْحَلْوى فيها سُكَّرٌ كَثيرٌ"><i>🍬</i><span>حَلْوى</span><span class="mark">✗</span></button><button class="pick tcard" data-ok="1"><i>🥕</i><span>جَزَرٌ</span><span class="mark">✓</span></button><button class="pick tcard" data-why="الْمَشْروبُ الْغازِيُّ فيهِ سُكَّرٌ كَثيرٌ"><i>🥤</i><span>مَشْروبٌ غازِيٌّ</span><span class="mark">✗</span></button><button class="pick tcard" data-ok="1"><i>💧</i><span>ماءٌ</span><span class="mark">✓</span></button><button class="pick tcard" data-why="فيها دُهونٌ وَمِلْحٌ كَثيرٌ"><i>🍟</i><span>بَطاطِسُ مَقْلِيَّةٌ</span><span class="mark">✗</span></button><button class="pick tcard" data-ok="1"><i>🥛</i><span>حَليبٌ</span><span class="mark">✓</span></button><button class="pick tcard" data-why="فيها دُهونٌ وَسُكَّرٌ كَثيرٌ"><i>🍫</i><span>شوكولاتَةٌ</span><span class="mark">✗</span></button></div>
+</div></section>
+<section data-title="نشاط ١-٤"><div class="pgin">
+<div class="dash"><span class="lbl">نَشاطُ ١-٤</span><h3>طَبَقي الصِّحِّيُّ</h3>
+<div class="need"><b>سَنَحْتاجُ إِلى:</b> صُوَرُ أَطْعِمَةٍ</div>
+<div style="display:flex;align-items:center;gap:.4em"><img src="sf-boy.jpg" alt="ولد يفكر ماذا أكل اليوم" style="width:36%"><ul class="steps" style="flex:1"><li>قُمْ بِرَسْمِ طَبَقِ الطَّعامِ الَّذي تَناوَلْتَهُ الْيَوْمَ.</li><li>قُمْ بِرَسْمِ أَوْ لَصْقِ صُوَرٍ لِهَذِهِ الأَطْعِمَةِ.</li><li>قارِنْ بَيْنَ طَبَقِ الطَّعامِ الْخاصِّ بِكَ وَطَبَقِ طَعامٍ صِحِّيٍّ.</li></ul></div>
+<p><button class="say" data-id="sc-f-6" data-voice="Puck" data-say="ماذا أَكَلْتَ الْيَوْمَ؟ قُمْ بِرَسْمِ طَبَقِ الطَّعامِ الَّذي تَناوَلْتَهُ الْيَوْمَ. قُمْ بِرَسْمِ أَوْ لَصْقِ صُوَرٍ لِهَذِهِ الأَطْعِمَةِ. قارِنْ بَيْنَ طَبَقِ الطَّعامِ الْخاصِّ بِكَ وَطَبَقِ طَعامٍ صِحِّيٍّ."></button></p>
+<div class="leafs"><label><input placeholder="فُطوري">فُطوري</label><label><input placeholder="غَدائي">غَدائي</label><label><input placeholder="عَشائي">عَشائي</label></div></div>
+<div class="learned"><b>ماذا تَعَلَّمْتُ؟ <button class="say" data-id="sc-f-7" data-say="ماذا تَعَلَّمْتُ؟ هُناكَ بَعْضُ الأَطْعِمَةِ وَالْمَشْروباتِ الصِّحِّيَّةِ. لا تُعَدُّ الأَطْعِمَةُ الَّتي تَحْتَوي عَلى الْكَثيرِ مِنَ الدُّهونِ وَالسُّكَّرِيّاتِ وَالْمِلْحِ أَطْعِمَةً صِحِّيَّةً. الإِكْثارُ مِنْ شُرْبِ الْماءِ هُوَ أَمْرٌ صِحِّيٌّ."></button></b><ul><li>هُناكَ بَعْضُ الأَطْعِمَةِ وَالْمَشْروباتِ الصِّحِّيَّةِ.</li><li>لا تُعَدُّ الأَطْعِمَةُ الَّتي تَحْتَوي عَلى الْكَثيرِ مِنَ الدُّهونِ وَالسُّكَّرِيّاتِ وَالْمِلْحِ أَطْعِمَةً صِحِّيَّةً.</li><li>الإِكْثارُ مِنْ شُرْبِ الْماءِ هُوَ أَمْرٌ صِحِّيٌّ.</li></ul></div>
+</div></section>
+<section class="cover backc" data-title="أحسنت"><div class="orn"></div><div class="pgin">
+ <h1>صِحَّتي أَوَّلًا!</h1><p>أَخْتارُ الطَّعامَ الصِّحِّيَّ وَأَشْرَبُ الْماءَ</p>
+ <a class="btn ora" href="g1-science-check1.html">التالي: تحقق من تقدمك</a>
+ <a class="btn" href="subject.html#g1-science-t1">العودة إلى كتاب المادة</a>
+</div></section>
+</template>
+
+<script>window.DL='g1-science-food-offline.html';window.DLNAME='الطعام والشراب الصحي.html';window.CRUMBS=[['grade.html#g1','الصف الأول'],['subject.html#g1-science-t1','العلوم – الفصل الأول'],['','الطعام والشراب الصحي']];</script>
+<script src="app.js"></script>
+</body></html>

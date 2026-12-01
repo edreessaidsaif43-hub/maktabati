@@ -284,3 +284,31 @@ button{font:inherit;cursor:pointer}
 .mbook{display:block;text-decoration:none;color:inherit;background:#fff;border-radius:.6em;box-shadow:0 .15em .4em #0002;overflow:hidden;font-size:.8em;text-align:center}
 .mbook img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:0}
 .mbook b{display:block;padding:.3em .4em;color:var(--mag);line-height:1.3}
+/* ---- science lessons ---- */
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.4em}
+.kw{color:var(--teal);font-weight:800}
+.box.ok{background:#e4f6ea}
+.vocab{background:#fff7d6;border:2px solid #f6d77a;border-radius:1em;padding:.5em .7em;margin:.4em 0 .7em}
+.vocab>b{display:flex;align-items:center;gap:.3em;color:#9a6a00;font:700 .9em "Baloo Bhaijaan 2"}
+.vocab>div{display:flex;flex-wrap:wrap;gap:.3em;margin-top:.3em}
+.vw{background:#fff;border-radius:2em;padding:.05em .7em;font-weight:700;color:var(--teal);box-shadow:0 1px 0 #f0d47a}
+.learned{background:linear-gradient(135deg,#fff3c4,#ffe39a);border-radius:1em;padding:.6em .9em;margin:.7em 0;border-inline-start:6px solid var(--ora)}
+.learned>b{display:flex;align-items:center;gap:.3em;color:#b26b00;font:800 1em "Baloo Bhaijaan 2"}
+.learned ul{margin:.3em 0 0;padding-inline-start:1.2em}.learned li{margin:.15em 0}
+.need{background:#e3f4f7;border-radius:.7em;padding:.3em .7em;font-size:.88em;margin:.3em 0 .5em}
+.need b{color:var(--teal)}
+.steps{margin:.4em 0;padding-inline-start:1.3em}.steps li{margin:.25em 0}
+.pick.tcard{background:#fff;border:3px solid #e3eef0;display:grid;place-items:center;padding:.5em .2em;min-height:5.2em;font-weight:700;color:var(--ink)}
+.pick.tcard i{font-style:normal;font-size:2em;line-height:1.1}
+.pick.tcard span:not(.mark){font-size:.85em}
+.match>div{text-align:center}.match img{border-radius:.6em;width:100%}.match .slot{width:100%;margin-top:.3em;min-width:0}
+.chip.pic img{max-height:3.2em;display:block;margin:0 auto .15em;border-radius:.4em}
+.markpic{position:relative}.markpic img{width:100%;border-radius:.6em}
+.pmark{position:absolute;transform:translate(-50%,-50%);width:1.6em;height:1.6em;border-radius:50%;background:var(--mag);color:#fff;font:800 .9em/1.6em "Baloo Bhaijaan 2";text-align:center;box-shadow:0 0 0 3px #fff}
+.pmark.s{position:static;transform:none;display:inline-block;flex:none}
+.numlist>div{display:flex;align-items:center;gap:.4em;margin:.3em 0}.numlist .slot{flex:1}
+.parts .box,.senses .box{margin:.35em 0}
+.senses{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.1em .5em}
+.shelves .box{display:flex;flex-direction:column;gap:.35em;align-items:stretch;text-align:center}
+.shelves .slot{min-width:0}
+@media (prefers-color-scheme:dark){.vw,.pick.tcard{background:#fffdf7}}

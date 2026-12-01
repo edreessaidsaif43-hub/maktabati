@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تحقق من تقدمك: الكائنات الحية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css"></head>
+<body class="sci">
+<header class="top"></header>
+<main class="stage"><div class="scene"><div class="book" id="book" aria-live="polite"></div></div><div class="ctrl" id="ctrl"></div><div class="toc" id="toc"></div></main>
+
+<template id="pages">
+<section class="cover" data-title="الغلاف"><div class="orn"></div><div class="pgin">
+ <span class="kicker">الْوَحْدَةُ الأولى: الْكائِناتُ الْحَيَّةُ · ١-٥</span><h1>تَحَقَّقْ مِنْ تَقَدُّمِكَ</h1>
+ <img src="c1-lib.jpg" alt="أحمد أمين المكتبة">
+ <p>اِقْلِبِ الصَّفْحَةَ لِنَبْدَأَ <button class="say" data-id="sc-c1-cover" data-say="تَحَقَّقْ مِنْ تَقَدُّمِكَ في وَحْدَةِ الْكائِناتِ الْحَيَّةِ."></button></p>
+</div></section>
+<section data-title="السؤال الأول"><div class="pgin">
+<div class="tab"><b>١-٥</b><span>تَحَقَّقْ مِنْ تَقَدُّمِكَ</span></div>
+<div class="dash"><span class="lbl">١</span>
+<div style="display:flex;gap:.5em;align-items:center"><img src="c1-lib.jpg" alt="أحمد في المكتبة" style="width:38%"><p style="flex:1">يَعْمَلُ أَحْمَدُ أَمينَ مَكْتَبَةٍ، دَخَلَ الْمَكْتَبَةَ فَوَجَدَ الْكُتُبَ ساقِطَةً عَلى الأَرْضِ، فَهُوَ في حَيْرَةٍ مِنْ أَمْرِهِ: إِلى أَيِّ رَفٍّ يَنْتَمي كُلُّ كِتابٍ؟ <button class="say" data-id="sc-c1-1" data-say="يَعْمَلُ أَحْمَدُ أَمينَ مَكْتَبَةٍ، دَخَلَ الْمَكْتَبَةَ فَوَجَدَ الْكُتُبَ ساقِطَةً عَلى الأَرْضِ، فَهُوَ في حَيْرَةٍ مِنْ أَمْرِهِ. إِلى أَيِّ رَفٍّ يَنْتَمي كُلُّ كِتابٍ؟ ساعِدْ أَحْمَدَ."></button></p></div>
+<div class="place"><b>ساعِدْ أَحْمَدَ: ضَعْ كُلَّ كِتابٍ عَلى رَفِّهِ.</b>
+<div class="row"><button class="chip" data-k="a">📘 الْقِطَطُ</button><button class="chip" data-k="b">📕 السَّيّاراتُ</button><button class="chip" data-k="a">📗 الأَشْجارُ</button><button class="chip" data-k="b">📙 الصُّخورُ</button></div>
+<div class="grid2 shelves"><div class="box ok"><b>كُتُبٌ عَنْ كائِناتٍ حَيَّةٍ</b><span class="slot" data-k="a">؟</span><span class="slot" data-k="a">؟</span></div><div class="box pink"><b>كُتُبٌ عَنْ أَشْياءَ غَيْرِ حَيَّةٍ</b><span class="slot" data-k="b">؟</span><span class="slot" data-k="b">؟</span></div></div></div></div>
+</div></section>
+<section data-title="السؤال الثاني"><div class="pgin">
+<div class="dash"><span class="lbl">٢</span>
+<p>فيما يَلي بيئَتانِ مَحَلِّيَّتانِ: الْبَحْرُ وَالصَّحْراءُ. <button class="say" data-id="sc-c1-2" data-say="فيما يَلي بيئَتانِ مَحَلِّيَّتانِ: الْبَحْرُ وَالصَّحْراءُ. الْمِسِ الْحَيَواناتِ الَّتي تَعيشُ في الْبَحْرِ."></button></p>
+<div class="grid2" style="width:70%;margin:auto"><img src="c1-sea.jpg" alt="البحر"><img src="c1-desert.jpg" alt="الصحراء"></div>
+<p>🌊 الْمِسِ الْحَيَواناتِ الَّتي تَعيشُ في <b class="kw">الْبَحْرِ</b>:</p>
+<div class="grid4 picks"><button class="pick" data-ok="1"><img src="c1-whale.jpg" alt="حوت"><span class="mark">✓</span></button><button class="pick" data-why="النِّمْسُ يَعيشُ في الصَّحْراءِ"><img src="c1-meerkat.jpg" alt="نمس"><span class="mark">✗</span></button><button class="pick" data-ok="1"><img src="c1-fish.jpg" alt="سمكة"><span class="mark">✓</span></button><button class="pick" data-why="الْجَمَلُ يَعيشُ في الصَّحْراءِ"><img src="c1-camel.jpg" alt="جمل"><span class="mark">✗</span></button><button class="pick" data-ok="1"><img src="c1-turtle.jpg" alt="سلحفاة مائية"><span class="mark">✓</span></button><button class="pick" data-why="الْعَقْرَبُ يَعيشُ في الصَّحْراءِ"><img src="c1-scorpion.jpg" alt="عقرب"><span class="mark">✗</span></button><button class="pick" data-ok="1"><img src="c1-dolphin.jpg" alt="دلفين"><span class="mark">✓</span></button><button class="pick" data-why="الأَفْعى تَعيشُ في الصَّحْراءِ"><img src="c1-viper.jpg" alt="أفعى"><span class="mark">✗</span></button></div>
+<button class="btn ora reveal">مَنْ يَعيشُ في الصَّحْراءِ؟</button><div class="ans">🏜️ النِّمْسُ، وَالْجَمَلُ، وَالْعَقْرَبُ، وَالأَفْعى.</div></div>
+</div></section>
+<section data-title="السؤال الثالث"><div class="pgin">
+<div class="dash"><span class="lbl">٣</span>
+<p>هَلْ يُمْكِنُكَ الرَّبْطُ بَيْنَ كُلِّ حَيَوانٍ وَصَغيرِهِ؟ <button class="say" data-id="sc-c1-3" data-say="هَلْ يُمْكِنُكَ الرَّبْطُ بَيْنَ كُلِّ حَيَوانٍ وَصَغيرِهِ؟"></button></p>
+<div class="place"><div class="row"><button class="chip pic" data-k="g"><img src="c1-kid.jpg" alt="">جَدْيٌ</button><button class="chip pic" data-k="c"><img src="c1-cubs.jpg" alt="">صِغارُ الْفَهْدِ</button><button class="chip pic" data-k="h"><img src="c1-chick.jpg" alt="">كَتْكوتٌ</button><button class="chip pic" data-k="f"><img src="c1-tadpole.jpg" alt="">شُرْغوفٌ</button></div>
+<div class="grid4 match"><div><img src="c1-frog.jpg" alt="ضفدع"><span class="slot" data-k="f">؟</span></div><div><img src="c1-goat.jpg" alt="ماعز"><span class="slot" data-k="g">؟</span></div><div><img src="c1-hen.jpg" alt="دجاجة"><span class="slot" data-k="h">؟</span></div><div><img src="c1-cheetah.jpg" alt="فهد"><span class="slot" data-k="c">؟</span></div></div></div></div>
+</div></section>
+<section data-title="السؤال الرابع"><div class="pgin">
+<div class="dash"><span class="lbl">٤</span>
+<p>أَيٌّ مِنْ هَذِهِ الأَطْعِمَةِ هِيَ أَطْعِمَةٌ صِحِّيَّةٌ؟ <button class="say" data-id="sc-c1-4" data-say="أَيٌّ مِنْ هَذِهِ الأَطْعِمَةِ هِيَ أَطْعِمَةٌ صِحِّيَّةٌ؟ الْمِسْها."></button></p>
+<img src="c1-table.jpg" alt="مائدة عليها أطعمة متنوعة">
+<div class="grid4 picks"><button class="pick tcard" data-ok="1"><i>🍍</i><span>أَناناسٌ</span><span class="mark">✓</span></button><button class="pick tcard" data-why="فيها دُهونٌ كَثيرَةٌ"><i>🍔</i><span>شَطيرَةُ بَرْغَرٍ</span><span class="mark">✗</span></button><button class="pick tcard" data-ok="1"><i>🥛</i><span>حَليبٌ</span><span class="mark">✓</span></button><button class="pick tcard" data-why="فيهِ سُكَّرٌ كَثيرٌ"><i>🥤</i><span>مَشْروبٌ غازِيٌّ</span><span class="mark">✗</span></button><button class="pick tcard" data-ok="1"><i>🍎</i><span>تُفّاحٌ</span><span class="mark">✓</span></button><button class="pick tcard" data-why="فيها سُكَّرٌ وَدُهونٌ"><i>🍫</i><span>شوكولاتَةٌ</span><span class="mark">✗</span></button><button class="pick tcard" data-ok="1"><i>🐟</i><span>سَمَكٌ</span><span class="mark">✓</span></button><button class="pick tcard" data-why="فيها دُهونٌ كَثيرَةٌ"><i>🧈</i><span>زُبْدَةٌ كَثيرَةٌ</span><span class="mark">✗</span></button></div></div>
+</div></section>
+<section class="cover backc" data-title="أحسنت"><div class="orn"></div><div class="pgin">
+ <h1>أَنْهَيْتَ الْوَحْدَةَ الأولى!</h1><p>أَنْتَ تَعْرِفُ الآنَ الْكائِناتِ الْحَيَّةَ وَبيئاتِها وَصِغارَها وَالطَّعامَ الصِّحِّيَّ</p>
+ <a class="btn ora" href="g1-science-parts.html">الوحدة الثانية: أجزاء النبات</a>
+ <a class="btn" href="subject.html#g1-science-t1">العودة إلى كتاب المادة</a>
+</div></section>
+</template>
+
+<script>window.DL='g1-science-check1-offline.html';window.DLNAME='تحقق من تقدمك: الكائنات الحية.html';window.CRUMBS=[['grade.html#g1','الصف الأول'],['subject.html#g1-science-t1','العلوم – الفصل الأول'],['','تحقق من تقدمك: الكائنات الحية']];</script>
+<script src="app.js"></script>
+</body></html>

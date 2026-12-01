@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حواسنا الرائعة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css"></head>
+<body class="sci">
+<header class="top"></header>
+<main class="stage"><div class="scene"><div class="book" id="book" aria-live="polite"></div></div><div class="ctrl" id="ctrl"></div><div class="toc" id="toc"></div></main>
+
+<template id="pages">
+<section class="cover" data-title="الغلاف"><div class="orn"></div><div class="pgin">
+ <span class="kicker">الْوَحْدَةُ الثّالِثَةُ: نَحْنُ · ٣-٤</span><h1>حَواسُّنا الرّائِعَةُ</h1>
+ <img src="sn-game.jpg" alt="بنت معصوبة العينين تلعب">
+ <p>اِقْلِبِ الصَّفْحَةَ لِنَبْدَأَ <button class="say" data-id="sc-n-cover" data-say="الدَّرْسُ الرّابِعُ: حَواسُّنا الرّائِعَةُ."></button></p>
+</div></section>
+<section data-title="لعبة ذيل الحصان"><div class="pgin">
+<div class="tab"><b>الدَّرْسُ<br>٣-٤</b><span>حَواسُّنا</span></div>
+<div class="vocab"><b>مُفْرَداتٌ لِلتَّعَلُّمِ <button class="say" data-id="sc-n-v" data-say="مُفْرَداتٌ لِلتَّعَلُّمِ: الْحَواسُّ، الْبَصَرُ، اللَّمْسُ، الشَّمُّ، التَّذَوُّقُ، السَّمْعُ، يَلْمِسُ، اللِّسانُ."></button></b><div><span class="vw">الْحَواسُّ</span><span class="vw">الْبَصَرُ</span><span class="vw">اللَّمْسُ</span><span class="vw">الشَّمُّ</span><span class="vw">التَّذَوُّقُ</span><span class="vw">السَّمْعُ</span><span class="vw">يَلْمِسُ</span><span class="vw">اللِّسانُ</span></div></div>
+<img src="sn-game.jpg" alt="بنت معصوبة العينين تضع الذيل على صورة الحصان">
+<p>تُساعِدُنا <b class="kw">الْحَواسُّ</b> عَلى مَعْرِفَةِ الأَشْياءِ مِنْ حَوْلِنا. هَذِهِ الْفَتاةُ مَعْصوبَةُ الْعَيْنَيْنِ فَلا يُمْكِنُها أَنْ <b class="kw">تُبْصِرَ</b>. <button class="say" data-id="sc-n-1" data-say="تُساعِدُنا الْحَواسُّ عَلى مَعْرِفَةِ الأَشْياءِ مِنْ حَوْلِنا. هَذِهِ الْفَتاةُ مَعْصوبَةُ الْعَيْنَيْنِ؛ حَيْثُ تَمَّ تَغْطِيَةُ عَيْنَيْها فَلا يُمْكِنُها أَنْ تُبْصِرَ. هِيَ تَلْعَبُ لُعْبَةَ وَضْعِ الذَّيْلِ عَلى الْحِصانِ. يُمْكِنُها أَنْ تَسْتَخْدِمَ حَواسَّ اللَّمْسِ وَالشَّمِّ وَالتَّذَوُّقِ وَالسَّمْعِ."></button></p>
+</div></section>
+<section data-title="حواسي الخمس"><div class="pgin">
+<h3>حَواسّي الْخَمْسُ</h3>
+<div class="senses">
+<div class="box">👂 الأُذُنُ <b>لِلسَّمْعِ</b></div><div class="box">👁️ الْعَيْنُ <b>لِلرُّؤْيَةِ</b></div><div class="box">👃 الأَنْفُ <b>لِلشَّمِّ</b></div><div class="box">✋ الْجِلْدُ <b>لِلَّمْسِ</b></div><div class="box">👅 اللِّسانُ <b>لِلتَّذَوُّقِ</b></div></div>
+<p style="text-align:center"><button class="say" data-id="sc-n-2" data-say="نَحْنُ نَسْتَخْدِمُ الأُذُنَ لِلسَّمْعِ، وَالْعَيْنَ لِلرُّؤْيَةِ، وَالأَنْفَ لِلشَّمِّ، وَالْجِلْدَ لِلَّمْسِ، وَاللِّسانَ لِلتَّذَوُّقِ."></button></p>
+<div class="dash place"><b>صِلْ كُلَّ جُزْءٍ بِحاسَّتِهِ:</b>
+<div class="row"><button class="chip" data-k="t">👅 اللِّسانُ</button><button class="chip" data-k="s">👂 الأُذُنُ</button><button class="chip" data-k="l">✋ الْجِلْدُ</button><button class="chip" data-k="sh">👃 الأَنْفُ</button><button class="chip" data-k="r">👁️ الْعَيْنُ</button></div>
+<div class="grid2" style="margin-top:.4em;align-items:center"><b>لِلرُّؤْيَةِ</b><span class="slot" data-k="r">؟</span><b>لِلسَّمْعِ</b><span class="slot" data-k="s">؟</span><b>لِلشَّمِّ</b><span class="slot" data-k="sh">؟</span><b>لِلتَّذَوُّقِ</b><span class="slot" data-k="t">؟</span><b>لِلَّمْسِ</b><span class="slot" data-k="l">؟</span></div></div>
+</div></section>
+<section data-title="نشاط ٣-٤"><div class="pgin">
+<div class="dash"><span class="lbl">نَشاطُ ٣-٤</span><h3>لُعْبَةُ اللَّمْسِ وَالشُّعورِ</h3>
+<div class="need"><b>سَنَحْتاجُ إِلى:</b> مَجْموعَةٌ مِنَ الأَشْياءِ، كيسٌ وَرَقِيٌّ</div>
+<img src="sn-bag.jpg" alt="كيس وحوله موزة ونظارة وملعقة ومفتاح" style="width:62%;margin:auto">
+<ul class="steps"><li>ضَعِ الأَشْياءَ في الْكيسِ.</li><li>اطْلُبْ مِنْ صَديقِكَ أَنْ <b class="kw">يَلْمِسَ</b> الأَشْياءَ.</li><li>هَلْ يُمْكِنُهُ أَنْ يُخْبِرَ عَنْ مَلْمَسِ الأَشْياءِ؟ هَلْ يُمْكِنُهُ أَنْ يُخْبِرَ الآخَرينَ عَنْ هَذِهِ الأَشْياءِ؟</li></ul>
+<p><button class="say" data-id="sc-n-3" data-say="ضَعِ الأَشْياءَ في الْكيسِ. اطْلُبْ مِنْ صَديقِكَ أَنْ يَلْمِسَ الأَشْياءَ. هَلْ يُمْكِنُهُ أَنْ يُخْبِرَ عَنْ مَلْمَسِ الأَشْياءِ؟ هَلْ يُمْكِنُهُ أَنْ يُخْبِرَ الآخَرينَ عَنْ هَذِهِ الأَشْياءِ؟"></button></p>
+<p>في هَذِهِ اللُّعْبَةِ نَسْتَخْدِمُ حاسَّةَ: </p>
+<div class="quiz row"><button class="opt">السَّمْعِ</button><button class="opt" data-ok="1">اللَّمْسِ</button><button class="opt">الشَّمِّ</button></div></div>
+</div></section>
+<section data-title="حواس الحيوانات"><div class="pgin">
+<h3>تَمْتَلِكُ الْحَيَواناتُ الْحَواسَّ أَيْضًا</h3>
+<div class="grid4"><img src="sn-wolf.jpg" alt="ذئب يشم الأرض"><img src="sn-elephant.jpg" alt="فيل يشرب بخرطومه"><img src="sn-owl.jpg" alt="بومة بعينين كبيرتين"><img src="sn-bee.jpg" alt="نحلة على زهرة"></div>
+<p>اُنْظُرْ إِلى صُوَرِ الْحَيَواناتِ: لِماذا تَحْتاجُ الْحَيَواناتُ إِلى الْحَواسِّ؟ <button class="say" data-id="sc-n-4" data-say="تَمْتَلِكُ الْحَيَواناتُ الْحَواسَّ أَيْضًا. اُنْظُرْ إِلى صُوَرِ الْحَيَواناتِ. لِماذا تَحْتاجُ الْحَيَواناتُ إِلى الْحَواسِّ؟ ما الَّذي يُمْكِنُ أَنْ تَجِدَهُ الْحَيَواناتُ بِاسْتِخْدامِ الْحَواسِّ؟"></button></p>
+<div class="dash"><p>تَرى الْبومَةُ في اللَّيْلِ بِـ: </p>
+<div class="quiz row"><button class="opt" data-ok="1">عَيْنَيْها الْكَبيرَتَيْنِ</button><button class="opt">ريشِها</button><button class="opt">جَناحَيْها</button></div>
+<p>يَجِدُ الذِّئْبُ طَعامَهُ بِحاسَّةِ: </p>
+<div class="quiz row"><button class="opt" data-ok="1">الشَّمِّ</button><button class="opt">التَّذَوُّقِ</button></div></div>
+<div class="learned"><b>ماذا تَعَلَّمْتُ؟ <button class="say" data-id="sc-n-5" data-say="ماذا تَعَلَّمْتُ؟ نَسْتَخْدِمُ حَواسَّنا لِنَتَعَرَّفَ عَلى الْعالَمِ مِنْ حَوْلِنا."></button></b><ul><li>نَسْتَخْدِمُ حَواسَّنا لِنَتَعَرَّفَ عَلى الْعالَمِ مِنْ حَوْلِنا.</li></ul></div>
+</div></section>
+<section class="cover backc" data-title="أحسنت"><div class="orn"></div><div class="pgin">
+ <h1>حَواسّي رائِعَةٌ!</h1><p>أَرى، وَأَسْمَعُ، وَأَشَمُّ، وَأَتَذَوَّقُ، وَأَلْمِسُ</p>
+ <a class="btn ora" href="g1-science-check3.html">التالي: تحقق من تقدمك</a>
+ <a class="btn" href="subject.html#g1-science-t1">العودة إلى كتاب المادة</a>
+</div></section>
+</template>
+
+<script>window.DL='g1-science-senses-offline.html';window.DLNAME='حواسنا الرائعة.html';window.CRUMBS=[['grade.html#g1','الصف الأول'],['subject.html#g1-science-t1','العلوم – الفصل الأول'],['','حواسنا الرائعة']];</script>
+<script src="app.js"></script>
+</body></html>
