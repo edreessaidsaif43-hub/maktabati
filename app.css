@@ -187,3 +187,5 @@ button{font:inherit;cursor:pointer}
 .tag.ok{background:#e2f6ea;color:var(--ok)}
 @media (max-width:600px){.bk{width:104px;height:146px}.bk b{font-size:36px}.shelf{gap:18px 18px;padding-inline:14px}}
 .bigl{width:38%;aspect-ratio:1;border-radius:50%;background:#ffffff26;display:grid;place-items:center;font:800 3.2em "Baloo Bhaijaan 2",sans-serif}
+
+.tbtn.dl{background:var(--ora);color:#fff}

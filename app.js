@@ -8,6 +8,7 @@ const ICON={
  say:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
  next:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>',
  prev:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>',
+ dl:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>',
  gear:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19 12a7 7 0 0 0-.1-1.2l2-1.6-2-3.4-2.4 1a7 7 0 0 0-2-1.2L14 3h-4l-.5 2.6a7 7 0 0 0-2 1.2l-2.4-1-2 3.4 2 1.6A7 7 0 0 0 5 12c0 .4 0 .8.1 1.2l-2 1.6 2 3.4 2.4-1a7 7 0 0 0 2 1.2L10 21h4l.5-2.6a7 7 0 0 0 2-1.2l2.4 1 2-3.4-2-1.6c.1-.4.1-.8.1-1.2z"/></svg>'};
 const LOGO='<svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="19" fill="#f2a33a"/><path d="M8 27c4-2 8-2 12 0 4-2 8-2 12 0V13c-4-2-8-2-12 0-4-2-8-2-12 0z" fill="#fff"/><path d="M20 13v14" stroke="#c2185b" stroke-width="2"/><path d="M20 4l2 4h-4z" fill="#c2185b"/></svg>';
 
@@ -16,6 +17,7 @@ const top=$('header.top');
 const crumbs=[['index.html','المكتبة'],...(window.CRUMBS||[])];
 top.innerHTML=`<a class="brand" href="${B}index.html">${LOGO}<span>مكتبتي التفاعلية<small>المناهج العُمانية · الصفوف ١–١٢</small></span></a>
 <nav class="nav crumbs" aria-label="مسار التصفح">${crumbs.map(([h,t],i)=>i===crumbs.length-1?`<a aria-current="page">${esc(t)}</a>`:`<a href="${B}${h}">${esc(t)}</a><i>›</i>`).join('')}
+${window.DL?`<a class="tbtn dl" href="${esc(window.DL)}" download="${esc(window.DLNAME||'درس.html')}">${ICON.dl}تحميل الدرس</a>`:''}
 <button class="tbtn" id="setOpen" aria-label="إعدادات الصوت">${ICON.gear}الأصوات</button></nav>`;
 document.body.insertAdjacentHTML('beforeend',`
 <div class="modal" id="setM" role="dialog" aria-modal="true" aria-labelledby="setT"><div class="sheet">
