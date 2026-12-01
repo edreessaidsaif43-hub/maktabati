@@ -42,13 +42,13 @@ let wn=0;function wrong(){beep(220,.25,'square',.06);if(++wn%2===1)toast(['حا�
 
 /* ---------- voices: AI Studio files, then device speech ---------- */
 const V={manifest:{},audio:new Audio(),btn:null,
- async init(){try{const r=await fetch(B+'manifest.json',{cache:'no-cache'});if(r.ok)this.manifest=await r.json()}catch(e){}},
+ async init(){if(window.__VM){this.manifest=window.__VM;this.inline=true;return}try{const r=await fetch(B+'manifest.json',{cache:'no-cache'});if(r.ok)this.manifest=await r.json()}catch(e){}},
  stop(){this.audio.pause();try{speechSynthesis.cancel()}catch(e){}if(this.btn)this.btn.classList.remove('playing');this.btn=null},
  mark(b){this.stop();this.btn=b;if(b)b.classList.add('playing')},
  done(){if(this.btn)this.btn.classList.remove('playing');this.btn=null},
  playUrl(u){return new Promise((res,rej)=>{const a=this.audio;a.src=u;a.onended=()=>{this.done();res()};a.onerror=()=>rej(new Error('audio'));a.play().catch(rej)})},
  async play(id,text,voice,btn){this.mark(btn);
-  if(store.get('src','auto')==='auto'&&this.manifest[id]){try{return await this.playUrl(B+this.manifest[id])}catch(e){}}
+  if(store.get('src','auto')==='auto'&&this.manifest[id]){try{return await this.playUrl(this.inline?this.manifest[id]:B+this.manifest[id])}catch(e){}}
   return this.speak(text,voice)},
  speak(text,voice){return new Promise(res=>{try{const u=new SpeechSynthesisUtterance(text);u.lang='ar-SA';u.rate=.85;
   const vs=speechSynthesis.getVoices().filter(v=>v.lang.startsWith('ar'));if(vs.length)u.voice=vs[0];else toast('لا يوجد صوت عربي مثبّت على هذا الجهاز');
