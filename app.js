@@ -18,6 +18,7 @@ const crumbs=[['index.html','المكتبة'],...(window.CRUMBS||[])];
 top.innerHTML=`<a class="brand" href="${B}index.html">${LOGO}<span>مكتبتي التفاعلية<small>المناهج العُمانية · الصفوف ١–١٢</small></span></a>
 <nav class="nav crumbs" aria-label="مسار التصفح">${crumbs.map(([h,t],i)=>i===crumbs.length-1?`<a aria-current="page">${esc(t)}</a>`:`<a href="${B}${h}">${esc(t)}</a><i>›</i>`).join('')}
 ${window.DL?`<a class="tbtn dl" href="${esc(window.DL)}" download="${esc(window.DLNAME||'درس.html')}">${ICON.dl}تحميل الدرس</a>`:''}
+${window.DL?(window.EXTRA?`<a class="tbtn extra" href="${esc(window.EXTRA.href)}">${esc(window.EXTRA.label)}</a>`:'<span class="tbtn-slot" aria-hidden="true"></span>'):''}
 <button class="tbtn" id="setOpen" aria-label="إعدادات الصوت">${ICON.gear}الأصوات</button></nav>`;
 document.body.insertAdjacentHTML('beforeend',`
 <div class="modal" id="setM" role="dialog" aria-modal="true" aria-labelledby="setT"><div class="sheet">
