@@ -17,7 +17,7 @@ const top=$('header.top');
 const crumbs=[['index.html','المكتبة'],...(window.CRUMBS||[])];
 top.innerHTML=`<a class="brand" href="${B}index.html">${LOGO}<span>مكتبتي التفاعلية<small>المناهج العُمانية · الصفوف ١–١٢</small></span></a>
 <nav class="nav crumbs" aria-label="مسار التصفح">${crumbs.map(([h,t],i)=>i===crumbs.length-1?`<a class="c cur" aria-current="page">${esc(t)}</a>`:`<a class="c${i===crumbs.length-2?' par':''}" href="${B}${h}">${esc(t)}</a><i>›</i>`).join('')}
-${window.DL?`<a class="tbtn dl" href="${esc(window.DL)}" download="${esc(window.DLNAME||'درس.html')}">${ICON.dl}<span class="lb">تحميل الدرس</span></a>`:''}
+${window.DL?`<a class="tbtn dl" href="${esc(window.DL)}" ${window.DLEXT?'target="_blank" rel="noopener"':`download="${esc(window.DLNAME||'درس.html')}"`}>${ICON.dl}<span class="lb">${esc(window.DLLABEL||'تحميل الدرس')}</span></a>`:''}
 ${window.DL?(window.EXTRA?`<a class="tbtn extra" href="${esc(window.EXTRA.href)}">${esc(window.EXTRA.label)}</a>`:'<span class="tbtn-slot" aria-hidden="true"></span>'):''}
 <button class="tbtn" id="setOpen" aria-label="إعدادات الصوت">${ICON.gear}<span class="lb">الأصوات</span></button></nav>`;
 document.body.insertAdjacentHTML('beforeend',`
@@ -116,6 +116,7 @@ if(tpl){
  function curPage(){return mode==='single'?t:Math.max(0,2*t-1)}
  function render(silent){leaves.forEach((l,i)=>{const on=i<t;l.classList.toggle('turned',on);l.style.zIndex=on?i+1:leaves.length-i+1;l.inert=mode==='single'?i!==t:!(i===t||i===t-1)});
   book.style.setProperty('--el',Math.min(14,leaves.length-t)+'px');book.style.setProperty('--er',Math.min(14,t)+'px');book.classList.toggle('closed',t===0);book.classList.toggle('ended',mode==='spread'?t===leaves.length:t===leaves.length-1);
+  [t-2,t-1,t,t+1,t+2].forEach(i=>{const l=leaves[i];if(l)l.querySelectorAll('img[data-src]').forEach(im=>{im.src=im.dataset.src;im.removeAttribute('data-src')})});
   if(mode==='spread')book.style.transform=`translateX(${t===0?pw/2:t===leaves.length?-pw/2:0}px)`;else book.style.transform='';
   const last=mode==='single'?leaves.length-1:leaves.length;$('#bPrev').disabled=t===0;$('#bNext').disabled=t>=last;
   const a=curPage(),b=mode==='spread'?Math.min(2*t,pages.length-1):a;

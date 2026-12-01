@@ -56,8 +56,22 @@ window.CATALOG = (() => {
       ],
     },
   };
+
+  /* كتب الوزارة الأصلية (تُعرض صفحاتها من مكتبة المناهج العمانية) */
+  const MOE = 'https://ict.moe.gov.om/book/PDF/';
+  const scans = {
+    'g1-islamic-t1': [['dini_hiati_cls1_p1_f1', 'ديني حياتي – الجزء الأول (الكتاب الأصلي)', 92]],
+    'g1-arabic-t1': [['cls1_Arabic_F1P1', 'أحب لغتي – الجزء الأول', 152], ['cls1_Arabic_F1P2', 'أحب لغتي – الجزء الثاني', 176]],
+    'g1-english-t1': [['cls1_Class_book_1A', 'Team Together – Class Book 1A', 78], ['cls1_Activity_Book_A1', 'Team Together – Activity Book 1A', 46], ['cls1_Sounds_And_Spelling_book_A1', 'Sounds and Spelling 1A', 96]],
+    'g1-math-t1': [['cls1_Math_Tahia_p1', 'الرياضيات – كتاب التهيئة', 92], ['Math Telmith class1 p1', 'الرياضيات – كتاب التلميذ', 62], ['Math nashat class1 p1', 'الرياضيات – كتاب النشاط', 78]],
+    'g1-science-t1': [['ScienceTahia class1 p1', 'العلوم – كتاب التلميذ', 54], ['Science Nashat class1 p1', 'العلوم – كتاب النشاط', 98]],
+    'g1-identity-t1': [['cls1_Identity_Citizenship_P1', 'الهوية والمواطنة', 90]],
+    'g1-it-t1': [['cls1_IT_p1', 'عالمي الرقمي', 115]],
+  };
+  const scanList = key => (scans[key] || []).map(([id, t, n]) => ({ id, t, n, g: +key.match(/^g(\d+)/)[1], base: MOE + key.match(/^g(\d+)/)[1] + '/' + encodeURIComponent(id) + '/', key }));
+  const scanById = id => { for (const k in scans) { const f = scanList(k).find(b => b.id === id); if (f) return f; } return null; };
   const TERMS = ['الفصل الدراسي الأول', 'الفصل الدراسي الثاني'];
   const icon = (id, cls = '') => S[id].i ? `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${S[id].i}</svg>` : `<span class="${cls} tx" aria-hidden="true">${S[id].g}</span>`;
   const ready = () => Object.entries(books).flatMap(([k, b]) => { const [, g, s, t] = k.match(/^g(\d+)-([a-z]+)-t(\d)$/); return b.units.flatMap(u => u.lessons).filter(l => l.href).map(l => ({ ...l, g: +g, s, term: +t, book: b.title })); });
-  return { S, grades, subjectName, books, TERMS, icon, ready };
+  return { S, grades, subjectName, books, TERMS, icon, ready, scans, scanList, scanById };
 })();

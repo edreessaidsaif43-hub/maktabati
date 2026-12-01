@@ -269,3 +269,18 @@ button{font:inherit;cursor:pointer}
 .leafs label{display:flex;flex-direction:column;align-items:center;font-size:.75em;gap:.2em}
 .leafs input{width:6.5em;font:700 1em "Noto Naskh Arabic";text-align:center;border:2px solid #7cb342;background:#f1f8e9;border-radius:0 1.6em;padding:.4em .3em;color:var(--ink)}
 .qimg{display:block;max-width:100%;margin:.3em auto;border-radius:.6em}
+/* scanned ministry pages */
+.pg.scan{overflow:hidden;background:#fff}
+.pg.scan img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;border-radius:0;cursor:zoom-in}
+.face:has(.scan) .pnum{display:none}
+.face:has(.scan)::after{background:linear-gradient(to left,#00000022,#0000 6%)}
+.zoomv{position:fixed;inset:0;z-index:95;background:#0b1e24f2;display:none;overflow:auto;touch-action:pan-x pan-y pinch-zoom}
+.zoomv.open{display:block}
+.zoomv img{display:block;margin:0 auto;width:min(100%,1100px);height:auto;background:#fff}
+.zoomv.big img{width:200%;max-width:none}
+.zbar{position:sticky;top:0;display:flex;gap:8px;justify-content:center;padding:10px;background:#0b1e24cc;z-index:2}
+.zbar .btn{min-height:44px}
+.shelfbooks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6em}
+.mbook{display:block;text-decoration:none;color:inherit;background:#fff;border-radius:.6em;box-shadow:0 .15em .4em #0002;overflow:hidden;font-size:.8em;text-align:center}
+.mbook img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:0}
+.mbook b{display:block;padding:.3em .4em;color:var(--mag);line-height:1.3}
