@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+<title>كتاب المادة</title></head>
+<body>
+<header class="top"></header>
+<main class="stage"><div class="scene"><div class="book" id="book" aria-live="polite"></div></div><div class="ctrl" id="ctrl"></div><div class="toc" id="toc"></div></main>
+<template id="pages"></template>
+<script src="catalog.js"></script>
+<script>{
+const K=window.CATALOG,esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const m=location.hash.match(/^#g(\d+)-([a-z]+)(?:-t([12]))?/)||[0,'1','islamic','1'];const t=+(m[3]||1);const n=Math.min(12,Math.max(1,+m[1]));const G=K.grades[n-1];
+const sid=G.subjects.includes(m[2])?m[2]:G.subjects[0],S=K.S[sid],nm=K.subjectName(sid,n),b=K.books['g'+n+'-'+sid+'-t'+t],TN=K.TERMS[t-1];
+document.title=nm+' – '+G.name;window.CRUMBS=[['grade.html#g'+n,G.name],['',nm+' – '+(t===1?'الفصل الأول':'الفصل الثاني')]];
+const ar=x=>x.toLocaleString('ar-EG');
+const bg='background:linear-gradient(160deg,'+S.c+',color-mix(in srgb,'+S.c+' 62%,#000))';
+let P=[];
+P.push('<section class="cover" data-title="الغلاف" style="'+bg+'"><div class="orn"></div><div class="pgin"><span class="kicker">'+esc(G.name)+'</span><h1>'+esc(b?b.title:nm)+'</h1><p style="margin:0">'+(b?esc(nm)+'، ':'')+TN+'</p><span class="bigl">'+esc(S.g)+'</span><p style="margin:0">اِقْلِبِ الصَّفْحَةَ</p></div></section>');
+if(b){
+ P.push('<section data-title="المحتويات"><div class="pgin"><h2>المحتويات</h2>'+b.units.map(u=>'<h3>'+esc(u.title)+'</h3>'+u.lessons.map((l,i)=>'<div class="lessonrow"><span>'+ar(i+1)+'. '+(l.href?'<a href="'+esc(l.href)+'">'+esc(l.t)+'</a>':esc(l.t))+'</span>'+(l.href?'<span class="tag ok">جاهز</span>':'<span class="tag">قيد الإعداد</span>')+'</div>').join('')).join('')+'</div></section>');
+ b.units.forEach(u=>u.lessons.forEach((l,i)=>{if(!l.href)return;
+  P.push('<section data-title="'+esc(l.t)+'"><div class="pgin"><div class="tab"><b>الدَّرْسُ<br>'+ar(i+1)+'</b><span>'+esc(l.t)+'</span></div>'+(l.img?'<img src="'+esc(l.img)+'" alt="">':'')+'<p class="src" style="margin-top:.4em">'+esc(u.title)+'</p><ul>'+(l.goals||[]).map(g=>'<li>'+esc(g)+'</li>').join('')+'</ul><p style="text-align:center"><a class="btn mag" href="'+esc(l.href)+'">افتح الدرس</a></p></div></section>')}));
+}else{
+ P.push('<section data-title="قيد الإعداد"><div class="pgin"><h2>قَيْدُ الإِعْدادِ</h2><div class="box">لم يُضف بعدُ كتاب <b>'+esc(nm)+'</b> '+esc(G.name.replace('الصف','للصف'))+'، '+TN+'.</div><div class="box ora">عند رفع كتاب المادة (PDF) تتحوّل دروسه إلى صفحات تفاعلية: صور الكتاب، وأصوات تقرأ النصوص، وأنشطة يحلّها الطالب.</div><p style="text-align:center"><a class="btn" href="grade.html#g'+n+'">العودة إلى كتب الصف</a></p></div></section>');
+}
+P.push('<section class="cover backc" data-title="الغلاف الخلفي" style="'+bg+'"><div class="orn"></div><div class="pgin"><h1>'+esc(nm)+'</h1><p>'+esc(G.name)+'</p><a class="btn ora" href="grade.html#g'+n+'">كتب '+esc(G.name)+'</a></div></section>');
+document.getElementById('pages').innerHTML=P.join('');
+addEventListener('hashchange',()=>location.reload());
+}</script>
+<script src="app.js"></script>
+</body></html>

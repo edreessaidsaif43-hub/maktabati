@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+<title>مكتبتي التفاعلية</title></head>
+<body>
+<header class="top"></header>
+<main class="lib">
+ <div class="hero"><h1>مكتبتي التفاعلية</h1>
+ <p>كتب المنهج العُماني كتبًا ثلاثية الأبعاد تُقلَّب صفحاتها، بالصور والأصوات والأنشطة. اختر صفك.</p></div>
+ <div id="cycles"></div>
+ <p class="legend"><span>الكتاب الملوّن فيه دروس جاهزة</span><span>الكتاب الباهت قيد الإعداد</span></p>
+</main>
+<script src="catalog.js"></script>
+<script>{
+const K=window.CATALOG,esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ready=g=>Object.entries(K.books).filter(([k])=>k.startsWith('g'+g+'-')).reduce((n,[,b])=>n+b.units.flatMap(u=>u.lessons).filter(l=>l.href).length,0);
+const COL=['#1f7a8c','#c2185b','#e67700','#2b8a3e','#3b5bdb','#9c36b5','#0c8599','#a61e4d','#5f3dc4','#d9480f','#1864ab','#795548'];
+const groups=[...new Set(K.grades.map(g=>g.cycle))];
+document.getElementById('cycles').innerHTML=groups.map(c=>{const gs=K.grades.filter(g=>g.cycle===c);
+ return '<h2 class="cycle">'+esc(c)+' <span>الصفوف '+gs[0].g.toLocaleString('ar-EG')+'–'+gs[gs.length-1].g.toLocaleString('ar-EG')+'</span></h2><div class="shelf">'+gs.map(g=>{const r=ready(g.g);
+  return '<a class="bk'+(r?'':' soon')+'" href="grade.html#g'+g.g+'" style="--c:'+COL[g.g-1]+'"><span class="sp"></span><span class="fc">'+(r?'<span class="rib"></span>':'')+'<em>'+esc(g.name)+'</em><b>'+g.g.toLocaleString('ar-EG')+'</b><small>'+g.subjects.length.toLocaleString('ar-EG')+(g.subjects.length>10?' مادة':' مواد')+(r?'<br>'+r.toLocaleString('ar-EG')+' دروس جاهزة':'')+'</small></span></a>'}).join('')+'</div>'}).join('');
+}</script>
+<script src="app.js"></script>
+</body></html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>سورة الفاتحة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css"></head>
+<body>
+<header class="top"></header>
+<main class="stage"><div class="scene"><div class="book" id="book" aria-live="polite"></div></div><div class="ctrl" id="ctrl"></div><div class="toc" id="toc"></div></main>
+
+<template id="pages">
+<section class="cover" data-title="الغلاف"><div class="orn"></div><div class="pgin">
+ <span class="kicker">الدَّرْسُ الأَوَّلُ</span><h1>سُورَةُ الْفاتِحَةِ</h1>
+ <img src="f-ibada.jpg" alt="طفل يدعو الله على سجادة الصلاة">
+ <p>اِقْلِبِ الصَّفْحَةَ لِنَتَعَلَّمَ مَعًا <button class="say" data-id="f-cover" data-say="الدَّرْسُ الأَوَّلُ: سُورَةُ الْفاتِحَةِ. هَيّا نَقْلِبُ الصَّفْحَةَ لِنَتَعَلَّمَ مَعًا."></button></p>
+</div></section>
+
+<section data-title="من أنا؟"><div class="pgin">
+ <div class="tab"><b>الدَّرْسُ<br>الأَوَّلُ</b><span>سُورَةُ الْفاتِحَةِ</span></div>
+ <h3>مَنْ أَنا؟</h3>
+ <div class="box">أَنا سُورَةٌ عَدَدُ آياتي (٧) آياتٍ، تَجِدُني في الْجُزْءِ (الأَوَّلِ) مِنَ الْقُرْآنِ الْكَريمِ، وَسُمِّيتُ بِهَذا الاسْمِ لأَنَّ الْقُرْآنَ الْكَريمَ افْتُتِحَ بي.
+ <button class="say" data-id="f-who" data-say="مَنْ أَنا؟ أَنا سُورَةٌ عَدَدُ آياتي سَبْعُ آياتٍ، تَجِدُني في الْجُزْءِ الأَوَّلِ مِنَ الْقُرْآنِ الْكَريمِ، وَسُمِّيتُ بِهَذا الاسْمِ لأَنَّ الْقُرْآنَ الْكَريمَ افْتُتِحَ بي."></button></div>
+ <p>خَمِّنْ: مَنْ أَنا؟</p>
+ <div class="quiz row"><button class="opt">سُورَةُ النّاسِ</button><button class="opt" data-ok="1">سُورَةُ الْفاتِحَةِ</button><button class="opt">سُورَةُ الإِخْلاصِ</button></div>
+ <div class="grid2" style="margin-top:.8em"><div class="box ora" style="text-align:center"><b style="font-size:1.8em;color:var(--mag)">٧</b><br>آياتٍ</div><div class="box ora" style="text-align:center"><b style="font-size:1.8em;color:var(--mag)">١</b><br>الْجُزْءُ الأَوَّلُ</div></div>
+</div></section>
+
+<section data-title="أتلو وأفهم"><div class="pgin">
+ <h3>أَتْلو وَأَفْهَمُ</h3>
+ <p style="font-size:.85em">المس الآية لتسمع تلاوتها، ثم ردّدها.</p>
+ <div class="ayat">
+  <button class="ayah" data-n="1"><i>١</i>بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</button>
+  <button class="ayah" data-n="2"><i>٢</i>الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ</button>
+  <button class="ayah" data-n="3"><i>٣</i>الرَّحْمَٰنِ الرَّحِيمِ</button>
+  <button class="ayah" data-n="4"><i>٤</i>مَالِكِ يَوْمِ الدِّينِ</button>
+  <button class="ayah" data-n="5"><i>٥</i>إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ</button>
+  <button class="ayah" data-n="6"><i>٦</i>اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ</button>
+  <button class="ayah" data-n="7"><i>٧</i>صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ</button>
+ </div>
+ <p style="text-align:center;margin-top:.6em"><button class="btn mag" data-quran="all">استمع إلى السورة كاملة</button></p>
+</div></section>
+
+<section data-title="من المصحف"><div class="pgin">
+ <h3>سُورَةُ الْفاتِحَةِ في الْمُصْحَفِ</h3>
+ <img src="f-mushaf.jpg" alt="سورة الفاتحة كما في المصحف" style="width:82%;margin:auto">
+ <h3 style="margin-top:.8em">مَعْلوماتٌ تَهُمُّني</h3>
+ <ul style="margin:0;padding-inline-start:1.1em">
+  <li>الْبَسْمَلَةُ أَنْ نَقولَ: (<span class="quran" style="color:var(--mag)">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</span>) وَهِيَ آيَةٌ مِنْ سُورَةِ الْفاتِحَةِ.</li>
+  <li>رَقْمُ الآيَةِ يَأْتي بَعْدَها، مِثْلُ: <span class="quran">الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ ﴿٢﴾</span></li>
+ </ul>
+ <button class="say" data-id="f-info" data-say="مَعْلوماتٌ تَهُمُّني: الْبَسْمَلَةُ أَنْ نَقولَ: بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحيمِ، وَهِيَ آيَةٌ مِنْ سُورَةِ الْفاتِحَةِ. وَرَقْمُ الآيَةِ يَأْتي بَعْدَها."></button>
+</div></section>
+
+<section data-title="أكتشف المعنى"><div class="pgin place">
+ <h3>أَكْتَشِفُ الْمَعْنَى</h3>
+ <p>اخْتَرِ الْكَلِمَةَ، ثُمَّ الْمِسِ الصّورَةَ الَّتي تُعَبِّرُ عَنْ مَعْناها. <button class="say" data-id="f-disc" data-say="اخْتَرِ الْكَلِمَةَ، ثُمَّ الْمِسِ الصّورَةَ الَّتي تُعَبِّرُ عَنْ مَعْناها."></button></p>
+ <div class="row" style="margin:.5em 0"><button class="chip" data-k="a">الْحَمْدُ لِلَّهِ</button><button class="chip" data-k="b">إِيّاكَ نَعْبُدُ</button><button class="chip" data-k="c">إِيّاكَ نَسْتَعِينُ</button></div>
+ <div class="grid3">
+  <div><img src="f-man.jpg" alt="رجل يحمل صندوقاً"><p class="cap">أَطْلُبُ الْعَوْنَ مِنَ اللَّهِ.</p><span class="slot" data-k="c" style="width:100%">؟</span></div>
+  <div><img src="f-girl.jpg" alt="بنت تشكر الله"><p class="cap">أَشْكُرُ اللَّهَ عَلى نِعَمِهِ.</p><span class="slot" data-k="a" style="width:100%">؟</span></div>
+  <div><img src="f-sujud.jpg" alt="طفل ساجد"><p class="cap">أَعْبُدُ اللَّهَ تَعالى وَحْدَهُ.</p><span class="slot" data-k="b" style="width:100%">؟</span></div>
+ </div>
+</div></section>
+
+<section data-title="هل تعلم؟"><div class="pgin">
+ <h3>هَلْ تَعْلَمُ؟</h3>
+ <div class="bubble">• يَوْمُ الدِّينِ هُوَ يَوْمُ الْقِيامَةِ.<br>• الصِّراطُ الْمُسْتَقيمُ هُوَ طَريقُ الإِسْلامِ الْحَقُّ.
+ <button class="say" data-id="f-know" data-say="هَلْ تَعْلَمُ؟ يَوْمُ الدِّينِ هُوَ يَوْمُ الْقِيامَةِ. وَالصِّراطُ الْمُسْتَقيمُ هُوَ طَريقُ الإِسْلامِ الْحَقُّ."></button></div>
+ <img src="f-road.jpg" alt="طريق مستقيم عليه لافتات أعمال الخير" style="margin-top:.6em">
+ <p style="font-size:.85em">عَلى طَريقِ الإِسْلامِ أَجِدُ: أُصَلّي · أُطيعُ والِدَيَّ · أَحْتَرِمُ مُعَلِّمي · أُساعِدُ جاري · أُنَظِّفُ بَيْتي · أُحِبُّ وَطَني</p>
+</div></section>
+
+<section data-title="أستمع وأستنتج"><div class="pgin">
+ <h3>أَسْتَمِعُ وَأَسْتَنْتِجُ</h3>
+ <div style="display:flex;gap:.6em;align-items:flex-start"><img src="f-mother.jpg" alt="أم تحتضن طفلها" style="width:34%;flex:none">
+ <p style="font-size:.9em">كانَ رَسولُ اللَّهِ ﷺ يَتَفَقَّدُ النّاسَ بَعْدَ نِهايَةِ إِحْدى الْمَعارِكِ، فَشاهَدَ امْرَأَةً تَبْحَثُ عَنْ طِفْلِها الصَّغيرِ، وَعِنْدَما وَجَدَتْهُ ضَمَّتْهُ إِلى صَدْرِها، فَقالَ الرَّسولُ ﷺ: هَلْ تَظُنّونَ أَنَّ هَذِهِ الْمَرْأَةَ يُمْكِنُ أَنْ تُلْقِيَ طِفْلَها في النّارِ؟ فَقالوا: لا يا رَسولَ اللَّهِ، فَقالَ ﷺ: <b style="color:#4a2f8f">«اللَّهُ أَرْحَمُ بِعِبادِهِ مِنْ هَذِهِ بِوَلَدِها»</b>.
+ <button class="say" data-id="f-story" data-say="أَسْتَمِعُ إِلى الْقِصَّةِ: كانَ رَسولُ اللَّهِ صَلّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَتَفَقَّدُ النّاسَ بَعْدَ نِهايَةِ إِحْدى الْمَعارِكِ، فَشاهَدَ امْرَأَةً تَبْحَثُ عَنْ طِفْلِها الصَّغيرِ، وَعِنْدَما وَجَدَتْهُ ضَمَّتْهُ إِلى صَدْرِها. فَقالَ الرَّسولُ صَلّى اللَّهُ عَلَيْهِ وَسَلَّمَ: هَلْ تَظُنّونَ أَنَّ هَذِهِ الْمَرْأَةَ يُمْكِنُ أَنْ تُلْقِيَ طِفْلَها في النّارِ؟ فَقالوا: لا يا رَسولَ اللَّهِ. فَقالَ: اللَّهُ أَرْحَمُ بِعِبادِهِ مِنْ هَذِهِ بِوَلَدِها."></button></p></div>
+ <p class="src">الطبراني، المعجم الأوسط، رقم الحديث ٣/٢٣٢</p>
+ <div class="dash"><b>أُجيبُ شَفَوِيًّا:</b>
+  <p>١. ماذا كانَتْ تَفْعَلُ الأُمُّ عِنْدَما رَآها الرَّسولُ ﷺ؟</p><button class="btn ora reveal">اعرف الإجابة</button><div class="ans">كانَتْ تَبْحَثُ عَنْ طِفْلِها الصَّغيرِ.</div>
+  <p>٢. كَيْفَ تَصَرَّفَتِ الأُمُّ عِنْدَما وَجَدَتْ طِفْلَها؟</p><button class="btn ora reveal">اعرف الإجابة</button><div class="ans">ضَمَّتْهُ إِلى صَدْرِها.</div>
+  <p>٣. مَنْ أَرْحَمُ مِنْ هَذِهِ الأُمِّ؟</p><button class="btn ora reveal">اعرف الإجابة</button><div class="ans">اللَّهُ تَعالى أَرْحَمُ بِعِبادِهِ.</div>
+ </div>
+</div></section>
+
+<section data-title="أدوّن استنتاجي"><div class="pgin place">
+ <h3>أُدَوِّنُ اسْتِنْتاجي</h3>
+ <p>أَكْمِلِ الْجُمْلَةَ بِالْبِطاقَةِ الصَّحيحَةِ:</p>
+ <p style="font-size:1.5em;text-align:center;font-weight:700">اللَّهُ هُوَ <span class="slot" data-k="r">؟</span></p>
+ <div class="row"><button class="chip" data-k="x">أَقْوى النّاسِ</button><button class="chip" data-k="r">أَرْحَمُ الرّاحِمينَ</button></div>
+ <h3 style="margin-top:1em">تَعَلَّمْتُ مِنْ سُورَةِ الْفاتِحَةِ أَنْ:</h3>
+ <div class="grid3">
+  <div><img src="f-hamd.jpg" alt="بنت تحمد الله" style="border-radius:50%"><p class="cap">أَحْمَدَ اللَّهَ تَعالى عَلى نِعَمِهِ.</p></div>
+  <div><img src="f-ibada.jpg" alt="ولد يدعو" style="border-radius:50%"><p class="cap">أُحِبَّ اللَّهَ تَعالى فَأَعْبُدَهُ.</p></div>
+  <div><img src="f-istiana.jpg" alt="ولد يقرأ" style="border-radius:50%"><p class="cap">أَسْتَعينَ بِاللَّهِ تَعالى.</p></div>
+ </div>
+ <p style="text-align:center"><button class="say" data-id="f-learn" data-say="تَعَلَّمْتُ مِنْ سُورَةِ الْفاتِحَةِ أَنْ: أَحْمَدَ اللَّهَ تَعالى عَلى نِعَمِهِ، وَأُحِبَّ اللَّهَ تَعالى فَأَعْبُدَهُ، وَأَسْتَعينَ بِاللَّهِ تَعالى."></button></p>
+</div></section>
+
+<section data-title="أختبر تعلمي"><div class="pgin">
+ <div class="tab"><b>أَخْتَبِرُ</b><span>أَخْتَبِرُ تَعَلُّمي</span></div>
+ <div class="dash"><span class="lbl">النَّشاطُ الأَوَّلُ</span>
+  <p>اخْتَرِ الْعِبارَةَ الَّتي يَجِبُ قَوْلُها في بِدايَةِ كُلِّ عَمَلٍ: <button class="say" data-id="f-a1" data-say="اخْتَرِ الْعِبارَةَ الَّتي يَجِبُ قَوْلُها في بِدايَةِ كُلِّ عَمَلٍ."></button></p>
+  <div class="quiz row quran"><button class="opt" data-ok="1">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</button><button class="opt">الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ</button></div>
+ </div>
+ <div class="dash place"><span class="lbl">النَّشاطُ الثّاني</span>
+  <p>ماذا تَقولُ الْبِنْتُ بَعْدَ الطَّعامِ؟ أَكْمِلْ:</p>
+  <img src="f-table.jpg" alt="بنت تحمد الله بعد الطعام" style="width:62%;margin:auto">
+  <p style="text-align:center;font-size:1.4em;font-weight:700"><span class="slot" data-k="h">؟</span> لِلَّهِ</p>
+  <div class="row"><button class="chip" data-k="s">بِسْمِ</button><button class="chip" data-k="h">الْحَمْدُ</button></div>
+ </div>
+</div></section>
+
+<section data-title="النشاط الثالث"><div class="pgin place">
+ <div class="dash"><span class="lbl">النَّشاطُ الثّالِثُ</span>
+  <p>ضَعِ الْكَلِمَةَ في مَكانِها: <button class="say" data-id="f-a3" data-say="ضَعِ الْكَلِمَةَ في مَكانِها: أُحِبُّ اللَّهَ تَعالى الرَّحْمَنَ الرَّحيمَ."></button></p>
+  <div class="row"><button class="chip" data-k="n">الرَّحْمَنَ</button><button class="chip" data-k="l">اللَّهَ</button></div>
+  <p style="text-align:center;font-size:1.3em;font-weight:700;line-height:2.4">أُحِبُّ <span class="slot" data-k="l">؟</span> تَعالى <span class="slot" data-k="n">؟</span> الرَّحيمَ</p>
+ </div>
+ <div style="display:flex;align-items:flex-end;gap:.4em"><div class="bubble" style="flex:1">أَبْدَأُ أَعْمالي بِبِسْمِ اللَّهِ وَأَخْتِمُها بِالْحَمْدِ لِلَّهِ.
+  <button class="say" data-id="f-boy" data-voice="Puck" data-say="أَبْدَأُ أَعْمالي بِبِسْمِ اللَّهِ، وَأَخْتِمُها بِالْحَمْدِ لِلَّهِ."></button></div>
+  <img src="f-boy.jpg" alt="ولد يلوّح" style="width:40%"></div>
+</div></section>
+
+<section class="cover backc" data-title="أحسنت"><div class="orn"></div><div class="pgin">
+ <h1>أَحْسَنْتَ!</h1><p>أَنْهَيْتَ دَرْسَ سُورَةِ الْفاتِحَةِ</p>
+ <a class="btn" href="g1-islamic-clean.html">الدرس التالي: أنا مسلم نظيف</a>
+</div></section>
+</template>
+
+<script>window.CRUMBS=[['grade.html#g1','الصف الأول'],['subject.html#g1-islamic-t1','التربية الإسلامية – الفصل الأول'],['','سورة الفاتحة']];</script>
+<script src="app.js"></script>
+</body></html>

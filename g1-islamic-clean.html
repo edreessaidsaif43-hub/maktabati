@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أنا مسلم نظيف</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css"></head>
+<body>
+<header class="top"></header>
+<main class="stage"><div class="scene"><div class="book" id="book" aria-live="polite"></div></div><div class="ctrl" id="ctrl"></div><div class="toc" id="toc"></div></main>
+
+<template id="pages">
+<section class="cover" data-title="الغلاف"><div class="orn"></div><div class="pgin">
+ <span class="kicker">الدَّرْسُ الثّاني</span><h1>أَنا مُسْلِمٌ نَظيفٌ</h1>
+ <img src="c-wash.jpg" alt="ولد يغسل يديه بالصابون">
+ <p>اِقْلِبِ الصَّفْحَةَ لِنَبْدَأَ <button class="say" data-id="c-cover" data-say="الدَّرْسُ الثّاني: أَنا مُسْلِمٌ نَظيفٌ. هَيّا نَبْدَأُ."></button></p>
+</div></section>
+
+<section data-title="ماذا تشاهد؟"><div class="pgin">
+ <div class="tab"><b>الدَّرْسُ<br>الثّاني</b><span>أَنا مُسْلِمٌ نَظيفٌ</span></div>
+ <img src="c-yawn.jpg" alt="طفل يستيقظ من النوم ويتثاءب" style="width:70%;margin:auto">
+ <p><b>ماذا تُشاهِدُ في الصّورَةِ؟</b><br>كَيْفَ تَكونُ رائِحَةُ فَمِ هَذا الطِّفْلِ عِنْدَ اسْتيقاظِهِ مِنَ النَّوْمِ؟
+ <button class="say" data-id="c-look" data-say="ماذا تُشاهِدُ في الصّورَةِ؟ كَيْفَ تَكونُ رائِحَةُ فَمِ هَذا الطِّفْلِ عِنْدَ اسْتيقاظِهِ مِنَ النَّوْمِ؟"></button></p>
+ <button class="btn ora reveal">اعرف الإجابة</button><div class="ans">طِفْلٌ يَسْتَيْقِظُ مِنَ النَّوْمِ، وَتَكونُ رائِحَةُ فَمِهِ غَيْرَ طَيِّبَةٍ، فَيَحْتاجُ إِلى تَنْظيفِ أَسْنانِهِ بِالسِّواكِ أَوِ الْفُرْشاةِ.</div>
+</div></section>
+
+<section data-title="أفهم وأحفظ"><div class="pgin">
+ <h3>أَفْهَمُ قَوْلَ رَسولي مُحَمَّدٍ ﷺ وَأَحْفَظُهُ</h3>
+ <div class="box ora" style="text-align:center">قالَ رَسولُ اللَّهِ ﷺ:<br><span class="hadith memo">اسْتاكُوا وَتَنَظَّفُوا</span>
+ <button class="say" data-id="c-hadith" data-say="قالَ رَسولُ اللَّهِ صَلّى اللَّهُ عَلَيْهِ وَسَلَّمَ: اسْتاكُوا وَتَنَظَّفُوا."></button>
+ <p class="src">الهيثمي، مجمع الزوائد، حديث رقم ٢/٢٤٣</p></div>
+ <p style="font-size:.85em">لُعْبَةُ الْحِفْظِ: أَخْفِ كَلِمَةً، ثُمَّ رَدِّدِ الْحَديثَ كامِلًا.</p>
+ <p style="text-align:center"><button class="btn" data-memo>أخفِ كلمة</button></p>
+ <svg viewBox="0 0 400 110" style="width:100%" aria-label="سواك وفرشاة أسنان"><g transform="rotate(-8 100 60)"><rect x="20" y="52" width="150" height="16" rx="8" fill="#8b6b3d"/><rect x="164" y="50" width="22" height="20" rx="6" fill="#e8d5a8"/></g><g transform="rotate(10 290 60)"><rect x="220" y="55" width="150" height="14" rx="7" fill="#2e9e5b"/><rect x="220" y="38" width="44" height="18" rx="5" fill="#2e9e5b"/><rect x="224" y="22" width="36" height="16" rx="3" fill="#fff" stroke="#5ec2e6" stroke-width="3"/><rect x="226" y="14" width="32" height="9" rx="4" fill="#5ec2e6"/></g></svg>
+ <div class="dash"><b>ماذا أَتَعَلَّمُ مِنَ الْحَديثِ؟</b><br>أَنْ أُنَظِّفَ أَسْناني بِالسِّواكِ أَوِ الْفُرْشاةِ، وَأَعْتَنِيَ بِنَظافَةِ جِسْمي.</div>
+</div></section>
+
+<section data-title="أستمع وأستنتج"><div class="pgin">
+ <h3>أَسْتَمِعُ وَأَسْتَنْتِجُ</h3>
+ <img src="c-late.jpg" alt="ولد استيقظ متأخراً">
+ <p><span class="who">أَحْمَدُ</span>يا إِلَهي لَقَدْ صَحَوْتُ مُتَأَخِّرًا! <button class="say" data-id="c-late" data-voice="Puck" data-say="يا إِلَهي! لَقَدْ صَحَوْتُ مُتَأَخِّرًا!"></button></p>
+ <img src="c-bus.jpg" alt="ولد يركب الحافلة">
+ <p><span class="who">أَحْمَدُ</span>سُبْحانَ اللَّهِ. لَمْ أَتَمَكَّنْ مِنَ الاسْتِحْمامِ وَتَنْظيفِ أَسْناني. <button class="say" data-id="c-bus" data-voice="Puck" data-say="سُبْحانَ اللَّهِ، لَمْ أَتَمَكَّنْ مِنَ الاسْتِحْمامِ وَتَنْظيفِ أَسْناني."></button></p>
+</div></section>
+
+<section data-title="في الحافلة"><div class="pgin">
+ <img src="c-seat.jpg" alt="سعد يبتعد عن أحمد في الحافلة بسبب رائحة الفم">
+ <div class="dash"><b>أُجيبُ شَفَوِيًّا:</b>
+  <p>١. ما سَبَبُ ابْتِعادِ سَعْدٍ عَنْ صَديقِهِ أَحْمَدَ؟ <button class="say" data-id="c-q1" data-say="ما سَبَبُ ابْتِعادِ سَعْدٍ عَنْ صَديقِهِ أَحْمَدَ؟"></button></p>
+  <button class="btn ora reveal">اعرف الإجابة</button><div class="ans">لأَنَّ رائِحَةَ فَمِ أَحْمَدَ غَيْرُ طَيِّبَةٍ، فَهُوَ لَمْ يُنَظِّفْ أَسْنانَهُ.</div>
+  <p>٢. بِماذا تَنْصَحُ أَحْمَدَ حَتّى لا يَتَكَرَّرَ مَعَهُ هَذا الْمَوْقِفُ؟ <button class="say" data-id="c-q2" data-say="بِماذا تَنْصَحُ أَحْمَدَ حَتّى لا يَتَكَرَّرَ مَعَهُ هَذا الْمَوْقِفُ؟"></button></p>
+  <button class="btn ora reveal">اعرف الإجابة</button><div class="ans">أَنْ يَسْتَيْقِظَ مُبَكِّرًا، وَيُنَظِّفَ أَسْنانَهُ، وَيَسْتَحِمَّ قَبْلَ الْخُروجِ.</div>
+ </div>
+</div></section>
+
+<section data-title="أتعلم وأطبق"><div class="pgin place">
+ <h3>أَتَعَلَّمُ وَأُطَبِّقُ</h3>
+ <p style="font-size:.9em">قَرَّرَ أَحْمَدُ أَنْ يَسْتَيْقِظَ مُبَكِّرًا كُلَّ يَوْمٍ لِيَحْرِصَ عَلى نَظافَتِهِ الشَّخْصِيَّةِ. ساعِدْهُ: اخْتَرْ أَداةَ النَّظافَةِ وَضَعْها في مَكانِها الصَّحيحِ.
+ <button class="say" data-id="c-apply" data-say="قَرَّرَ أَحْمَدُ أَنْ يَسْتَيْقِظَ مُبَكِّرًا كُلَّ يَوْمٍ لِيَحْرِصَ عَلى نَظافَتِهِ الشَّخْصِيَّةِ. ساعِدْهُ، اخْتَرْ أَداةَ النَّظافَةِ وَضَعْها في مَكانِها الصَّحيحِ."></button></p>
+ <div class="row" style="margin-bottom:.5em"><button class="chip" data-k="t">فُرْشاةٌ وَمَعْجونٌ</button><button class="chip" data-k="h">مُشْطٌ</button><button class="chip" data-k="w">صابونٌ</button></div>
+ <div style="position:relative"><img src="c-wash.jpg" alt="ولد يغسل يديه">
+  <span class="slot" data-k="h" style="position:absolute;top:8%;inset-inline-start:2%">الشَّعْرُ</span>
+  <span class="slot" data-k="t" style="position:absolute;top:30%;inset-inline-start:2%">الأَسْنانُ</span>
+  <span class="slot" data-k="w" style="position:absolute;top:58%;inset-inline-start:2%">الْيَدانِ</span>
+ </div>
+</div></section>
+
+<section data-title="أختبر تعلمي"><div class="pgin">
+ <div class="tab"><b>أَخْتَبِرُ</b><span>أَخْتَبِرُ تَعَلُّمي</span></div>
+ <div class="dash"><span class="lbl">النَّشاطُ الأَوَّلُ</span>
+  <p>١. أَتَوَقَّعُ مِنْ أَصْدِقاءِ أَحْمَدَ عِنْدَ الْتِزامِهِ بِالسِّواكِ وَالنَّظافَةِ أَنْ: <button class="say" data-id="c-t1" data-say="أَتَوَقَّعُ مِنْ أَصْدِقاءِ أَحْمَدَ عِنْدَ الْتِزامِهِ بِالسِّواكِ وَالنَّظافَةِ أَنْ: يَبْتَعِدوا عَنْهُ، أَوْ يَسْخَروا مِنْهُ، أَوْ يَقْتَرِبوا مِنْهُ."></button></p>
+  <div class="quiz row"><button class="opt">يَبْتَعِدوا عَنْهُ</button><button class="opt">يَسْخَروا مِنْهُ</button><button class="opt" data-ok="1">يَقْتَرِبوا مِنْهُ</button></div>
+  <p>٢. سَأَحْرِصُ عَلى تَنْظيفِ أَسْناني كُلَّ: <button class="say" data-id="c-t2" data-say="سَأَحْرِصُ عَلى تَنْظيفِ أَسْناني كُلَّ: يَوْمٍ، أَوْ يَوْمَيْنِ، أَوْ ثَلاثَةِ أَيّامٍ."></button></p>
+  <div class="quiz row"><button class="opt" data-ok="1">يَوْمٍ</button><button class="opt">يَوْمَيْنِ</button><button class="opt">ثَلاثَةِ أَيّامٍ</button></div>
+ </div>
+ <div style="display:flex;align-items:center;gap:.4em"><img src="c-girl.jpg" alt="بنت تتحدث عن النظافة" style="width:55%"></div>
+ <p style="text-align:center"><button class="say" data-id="c-girl" data-voice="Leda" data-say="أَوْصاني رَسولي صَلّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِالْعِنايَةِ بِنَظافَتي."></button></p>
+</div></section>
+
+<section data-title="أسناني"><div class="pgin">
+ <div class="dash teethbox" data-c="#e9c46a"><span class="lbl">النَّشاطُ الثّاني</span>
+  <p>لَوِّنِ الأَسْنانَ بِما تَتَوَقَّعُ أَنْ تَكونَ عَلَيْهِ عِنْدَ إِهْمالِ نَظافَتِها. <button class="say" data-id="c-teeth" data-say="لَوِّنِ الأَسْنانَ بِما تَتَوَقَّعُ أَنْ تَكونَ عَلَيْهِ عِنْدَ إِهْمالِ نَظافَتِها."></button></p>
+  <div class="row"><button class="paint sel" data-c="#e9c46a" style="background:#e9c46a">أَصْفَرُ</button><button class="paint" data-c="#8d6e4a" style="background:#8d6e4a;color:#fff">بُنِّيٌّ</button><button class="paint" data-c="#3b3b3b" style="background:#3b3b3b;color:#fff">أَسْوَدُ</button><button class="paint" data-c="#ffffff">أَبْيَضُ</button></div>
+  <svg viewBox="0 0 320 150" style="width:100%;margin-top:.4em" aria-label="أسنان للتلوين">
+   <path d="M10 60 Q160 -10 310 60 Q160 170 10 60z" fill="#e8b4a0" stroke="#7a4a3a" stroke-width="3"/>
+   <g stroke="#555" stroke-width="1.5">
+   <path class="tooth" fill="#fff" d="M60 52h28v26H60z"/><path class="tooth" fill="#fff" d="M90 46h30v32H90z"/><path class="tooth" fill="#fff" d="M122 42h37v36h-37z"/><path class="tooth" fill="#fff" d="M161 42h37v36h-37z"/><path class="tooth" fill="#fff" d="M200 46h30v32h-30z"/><path class="tooth" fill="#fff" d="M232 52h28v26h-28z"/>
+   <path class="tooth" fill="#fff" d="M70 80h26v22H70z"/><path class="tooth" fill="#fff" d="M98 80h28v26H98z"/><path class="tooth" fill="#fff" d="M128 80h31v28h-31z"/><path class="tooth" fill="#fff" d="M161 80h31v28h-31z"/><path class="tooth" fill="#fff" d="M194 80h28v26h-28z"/><path class="tooth" fill="#fff" d="M224 80h26v22h-26z"/></g></svg>
+ </div>
+ <div class="dash order" data-ans="لَنْ|أُهْمِلَ|نَظافَةَ|أَسْناني"><b>رَتِّبِ الْكَلِماتِ لِتَكْتُبَ الْعِبارَةَ:</b>
+  <p class="wout" style="min-height:1.8em;font-size:1.4em;font-weight:700;text-align:center;border-bottom:2px solid #7cc6d4"></p>
+  <div class="row wbank"><button class="wchip w">نَظافَةَ</button><button class="wchip w">لَنْ</button><button class="wchip w">أَسْناني</button><button class="wchip w">أُهْمِلَ</button></div>
+ </div>
+</div></section>
+
+<section class="cover backc" data-title="أحسنت"><div class="orn"></div><div class="pgin">
+ <h1>أَنا نَظيفٌ!</h1><p>أُنَظِّفُ أَسْناني كُلَّ يَوْمٍ، وَأَعْتَني بِنَظافَةِ جِسْمي</p>
+ <a class="btn" href="g1-islamic-sneeze.html">الدرس التالي: آداب العطاس</a>
+</div></section>
+</template>
+
+<script>window.CRUMBS=[['grade.html#g1','الصف الأول'],['subject.html#g1-islamic-t1','التربية الإسلامية – الفصل الأول'],['','أنا مسلم نظيف']];</script>
+<script src="app.js"></script>
+</body></html>

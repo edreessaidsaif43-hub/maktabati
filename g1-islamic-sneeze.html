@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>آداب العطاس</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css"></head>
+<body>
+<header class="top"></header>
+<main class="stage"><div class="scene"><div class="book" id="book" aria-live="polite"></div></div><div class="ctrl" id="ctrl"></div><div class="toc" id="toc"></div></main>
+
+<template id="pages">
+<section class="cover" data-title="الغلاف"><div class="orn"></div><div class="pgin">
+ <span class="kicker">الدَّرْسُ الثّالِثُ</span><h1>آدابُ الْعُطاسِ</h1>
+ <img src="s-g2.jpg" alt="بنت تغطي أنفها بمنديل عند العطاس">
+ <p>اِقْلِبِ الصَّفْحَةَ لِنَبْدَأَ <button class="say" data-id="s-cover" data-say="الدَّرْسُ الثّالِثُ: آدابُ الْعُطاسِ. هَيّا نَبْدَأُ."></button></p>
+</div></section>
+
+<section data-title="أستمع وأناقش"><div class="pgin">
+ <div class="tab"><b>الدَّرْسُ<br>الثّالِثُ</b><span>آدابُ الْعُطاسِ</span></div>
+ <h3>أَسْتَمِعُ وَأُناقِشُ</h3>
+ <p>اجْتَمَعَ الْجَدُّ بِأَحْفادِهِ كَعادَتِهِ يَوْمَ الْجُمُعَةِ. جَلَسَ الْجَميعُ لِتَناوُلِ وَجْبَةِ الْغَداءِ، فَجْأَةً عَطَسَ أَحْمَدُ فَتَطايَرَ بَعْضُ الرَّذاذِ مِنْ أَنْفِهِ وَفَمِهِ وَانْتَشَرَ عَلى الطَّعامِ.
+ <button class="say" data-id="s-story" data-say="اجْتَمَعَ الْجَدُّ بِأَحْفادِهِ كَعادَتِهِ يَوْمَ الْجُمُعَةِ. جَلَسَ الْجَميعُ لِتَناوُلِ وَجْبَةِ الْغَداءِ، فَجْأَةً عَطَسَ أَحْمَدُ، فَتَطايَرَ بَعْضُ الرَّذاذِ مِنْ أَنْفِهِ وَفَمِهِ، وَانْتَشَرَ عَلى الطَّعامِ."></button></p>
+ <img src="s-meal.jpg" alt="الجد وأحفاده حول الطعام وأحمد يعطس">
+</div></section>
+
+<section data-title="الحوار"><div class="pgin">
+ <img src="s-why.jpg" alt="أحمد يسأل جده لماذا انصرف إخوته">
+ <p><span class="who">أَحْمَدُ</span>لِماذا انْصَرَفوا يا جَدّي؟ <button class="say" data-id="s-d1" data-voice="Puck" data-say="لِماذا انْصَرَفوا يا جَدّي؟"></button></p>
+ <p><span class="who" style="background:var(--mag)">الْجَدُّ</span>لَعَلَّهُمْ خَرَجوا بِسَبَبِ عُطاسِكَ يا بُنَيَّ. <button class="say" data-id="s-d2" data-voice="Charon" data-say="لَعَلَّهُمْ خَرَجوا بِسَبَبِ عُطاسِكَ يا بُنَيَّ."></button></p>
+ <img src="s-advice.jpg" alt="الجد ينصح أحمد">
+ <p><span class="who">أَحْمَدُ</span>وَهَلْ في عُطاسي خَطَأٌ يا جَدّي؟ <button class="say" data-id="s-d3" data-voice="Puck" data-say="وَهَلْ في عُطاسي خَطَأٌ يا جَدّي؟"></button></p>
+ <p><span class="who" style="background:var(--mag)">الْجَدُّ</span>نَعَمْ يا بُنَيَّ، فَعِنْدَ عُطاسِكَ يَنْبَغي أَنْ تُغَطِّيَ فَمَكَ وَأَنْفَكَ، وَتَقولَ: الْحَمْدُ لِلَّهِ. <button class="say" data-id="s-d4" data-voice="Charon" data-say="نَعَمْ يا بُنَيَّ، فَعِنْدَ عُطاسِكَ يَنْبَغي أَنْ تُغَطِّيَ فَمَكَ وَأَنْفَكَ، وَتَقولَ: الْحَمْدُ لِلَّهِ."></button></p>
+</div></section>
+
+<section data-title="خطوات العطاس"><div class="pgin">
+ <h3>آدابُ الْعُطاسِ خُطْوَةً خُطْوَةً</h3>
+ <div class="box"><b style="color:var(--mag)">١.</b> أُغَطّي فَمي وَأَنْفي بِمِنْديلٍ.</div>
+ <div class="box"><b style="color:var(--mag)">٢.</b> أَقولُ: <b>الْحَمْدُ لِلَّهِ</b>.</div>
+ <div class="box pink"><b style="color:var(--mag)">٣.</b> يَقولُ مَنْ يَسْمَعُني: <b>يَرْحَمُكَ اللَّهُ</b>.</div>
+ <div class="box pink"><b style="color:var(--mag)">٤.</b> أَرُدُّ عَلَيْهِ: <b>يَهْديكُمُ اللَّهُ وَيُصْلِحُ بالَكُمْ</b>.</div>
+ <div class="box ora"><b style="color:var(--mag)">٥.</b> أَرْمي الْمِنْديلَ في سَلَّةِ الْمُهْمَلاتِ، وَأَغْسِلُ يَدَيَّ.</div>
+ <p style="text-align:center"><button class="say" data-id="s-steps" data-say="آدابُ الْعُطاسِ: أُغَطّي فَمي وَأَنْفي بِمِنْديلٍ، وَأَقولُ: الْحَمْدُ لِلَّهِ. فَيَقولُ مَنْ يَسْمَعُني: يَرْحَمُكَ اللَّهُ، فَأَرُدُّ عَلَيْهِ: يَهْديكُمُ اللَّهُ وَيُصْلِحُ بالَكُمْ. ثُمَّ أَرْمي الْمِنْديلَ في سَلَّةِ الْمُهْمَلاتِ، وَأَغْسِلُ يَدَيَّ."></button></p>
+</div></section>
+
+<section data-title="أتعلم وأطبق"><div class="pgin place">
+ <h3>أَتَعَلَّمُ وَأُطَبِّقُ</h3>
+ <p style="font-size:.9em">اخْتَرِ الْمُلْصَقَ الْمُناسِبَ وَضَعْهُ في الْمَكانِ الصَّحيحِ. <button class="say" data-id="s-apply" data-say="اخْتَرِ الْمُلْصَقَ الْمُتَعَلِّقَ بِآدابِ الْعُطاسِ، وَضَعْهُ في الْمَكانِ الصَّحيحِ."></button></p>
+ <div class="row"><button class="chip" data-k="c">يَهْديكُمُ اللَّهُ وَيُصْلِحُ بالَكُمْ</button><button class="chip" data-k="a">الْحَمْدُ لِلَّهِ</button><button class="chip" data-k="b">يَرْحَمُكَ اللَّهُ</button></div>
+ <div style="position:relative;margin-top:.5em"><img src="s-class1.jpg" alt="ولد يعطس في منديل بجانب زميله"><span class="slot" data-k="a" style="position:absolute;top:4%;inset-inline-end:28%">١</span></div>
+ <div style="position:relative;margin-top:.3em"><img src="s-class2.jpg" alt="الزميل يشمّت العاطس"><span class="slot" data-k="b" style="position:absolute;top:3%;inset-inline-start:4%;font-size:.8em">٢</span><span class="slot" data-k="c" style="position:absolute;top:3%;inset-inline-end:22%;font-size:.8em">٣</span></div>
+ <div class="box ora" style="font-size:.85em"><b>أَتَعاوَنُ مَعَ زُمَلائي:</b> أُقَدِّمُ مَشْهَدًا مَعَ زُمَلائي يُوَضِّحُ آدابَ الْعُطاسِ.</div>
+</div></section>
+
+<section data-title="أختبر تعلمي"><div class="pgin">
+ <div class="tab"><b>أَخْتَبِرُ</b><span>أَخْتَبِرُ تَعَلُّمي</span></div>
+ <div class="dash"><span class="lbl">النَّشاطُ الأَوَّلُ</span>
+  <p>الْمِسِ الصُّوَرَ الَّتي تُمَثِّلُ آدابَ الْعُطاسِ. <button class="say" data-id="s-t1" data-say="ضَعْ دائِرَةً حَوْلَ الصُّوَرِ الَّتي تُمَثِّلُ آدابَ الْعُطاسِ."></button></p>
+  <div class="grid2 picks">
+   <button class="pick" data-why="لم تغطِّ فمها وأنفها!"><img src="s-g1.jpg" alt="بنت تعطس دون أن تغطي فمها"><span class="mark">✗</span></button>
+   <button class="pick" data-ok="1"><img src="s-g2.jpg" alt="بنت تعطس في منديل"><span class="mark">✓</span></button>
+   <button class="pick" data-ok="1"><img src="s-g3.jpg" alt="بنت تعطس في منديل وتقول الحمد لله"><span class="mark">✓</span></button>
+   <button class="pick" data-why="عند العطاس نقول: الحمد لله"><img src="s-g4.jpg" alt="بنت تعطس وتقول أستغفر الله"><span class="mark">✗</span></button>
+  </div>
+ </div>
+</div></section>
+
+<section data-title="الزكام"><div class="pgin">
+ <div class="dash"><span class="lbl">النَّشاطُ الثّاني</span>
+  <p><b>أُعَبِّرُ شَفَوِيًّا:</b> كَيْفَ أَحْتاطُ عِنْدَ الإِصابَةِ بِالزُّكامِ؟ <button class="say" data-id="s-t2" data-say="أُعَبِّرُ شَفَوِيًّا: كَيْفَ أَحْتاطُ عِنْدَ الإِصابَةِ بِالزُّكامِ؟"></button></p>
+  <button class="btn ora reveal">اعرف الإجابة</button>
+  <div class="ans">إِجاباتٌ مُقْتَرَحَةٌ: أُغَطّي فَمي وَأَنْفي بِمِنْديلٍ عِنْدَ الْعُطاسِ، وَأَرْمي الْمِنْديلَ في السَّلَّةِ، وَأَغْسِلُ يَدَيَّ بِالْماءِ وَالصّابونِ، وَلا أَعْطِسُ في وُجوهِ الآخَرينَ أَوْ عَلى الطَّعامِ.</div>
+ </div>
+ <div class="dash"><span class="lbl">النَّشاطُ الثّالِثُ</span>
+  <p>الْمِسِ الْكَلِماتِ لِتُلَوِّنَها، ثُمَّ رَدِّدِ الْعِبارَةَ. <button class="say" data-id="s-t3" data-voice="Puck" data-say="يَهْديكُمُ اللَّهُ وَيُصْلِحُ بالَكُمْ."></button></p>
+  <div class="trace">يَهْديكُمُ اللَّهُ وَيُصْلِحُ بالَكُمْ</div>
+ </div>
+</div></section>
+
+<section class="cover backc" data-title="أحسنت"><div class="orn"></div><div class="pgin">
+ <h1>أَحْسَنْتَ!</h1><p>أُغَطّي فَمي وَأَنْفي، وَأَقولُ: الْحَمْدُ لِلَّهِ</p>
+ <a class="btn" href="subject.html#g1-islamic-t1">العودة إلى كتاب المادة</a>
+</div></section>
+</template>
+
+<script>window.CRUMBS=[['grade.html#g1','الصف الأول'],['subject.html#g1-islamic-t1','التربية الإسلامية – الفصل الأول'],['','آداب العطاس']];</script>
+<script src="app.js"></script>
+</body></html>
