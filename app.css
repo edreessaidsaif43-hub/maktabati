@@ -192,3 +192,70 @@ button{font:inherit;cursor:pointer}
 .tbtn-slot{display:inline-block;width:130px;height:42px;flex:none}
 .tbtn.extra{background:var(--mag);color:#fff}
 @media (max-width:600px){.tbtn-slot{width:96px}}
+/* progress pill */
+.prog{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:4px 14px;border-radius:20px;background:var(--bar);color:var(--barink);font:700 15px "Baloo Bhaijaan 2";border:2px solid var(--ok)}
+.prog b{color:var(--ok);font-size:17px}
+.prog .bar{display:inline-block;width:60px;height:8px;border-radius:4px;background:#2e9e5b33;overflow:hidden}
+.prog .bar i{display:block;height:100%;background:var(--ok);transition:width .5s}
+.actdone{position:relative}
+.actdone::after{content:"✓";position:absolute;top:-.5em;inset-inline-end:-.3em;width:1.5em;height:1.5em;border-radius:50%;background:var(--ok);color:#fff;display:grid;place-items:center;font:800 .8em/1 sans-serif;box-shadow:0 2px 4px #0003;pointer-events:none}
+/* more-content hint inside a page */
+.pg.more::after{content:"⌄";position:sticky;display:block;bottom:0;margin-top:-2.4em;height:2.4em;text-align:center;font:700 1.6em/1.6 sans-serif;color:var(--mag);background:linear-gradient(#fffdf700,#fffdf7 70%);pointer-events:none;animation:bob 1.4s infinite}
+@keyframes bob{50%{padding-top:.25em}}
+/* compact header on phones */
+@media (max-width:600px){
+ .top{flex-wrap:nowrap;padding:6px 10px}
+ .brand span{display:none}
+ .nav{flex-wrap:nowrap;gap:4px}
+ .crumbs .c:not(.par),.crumbs i{display:none}
+ .crumbs .c.par::before{content:"→";margin-inline-end:6px}
+ .crumbs .c.par{border-color:var(--teal);max-width:46vw;overflow:hidden;text-overflow:ellipsis}
+ .tbtn .lb{display:none}
+ .tbtn{padding:4px 10px}
+ .tbtn-slot{width:44px}
+ .prog .bar{width:36px}
+}
+/* book feel: page-edge stacks, corner hotspots, page number on the face */
+.edge{position:absolute;top:3px;bottom:3px;pointer-events:none;transform:translateZ(-1px);background:repeating-linear-gradient(90deg,#f3eee0 0 1px,#d9d2bf 1px 2px);border-radius:3px;transition:width .9s}
+.edge.l{left:calc(var(--el,0px)*-1);width:var(--el,0px)}
+.edge.r{right:calc(var(--er,0px)*-1);width:var(--er,0px)}
+.single .edge{display:none}
+.book.closed .edge.r,.book.ended .edge.l{display:none}
+.hot{position:absolute;bottom:0;width:64px;height:64px;border:0;padding:0;background:none;cursor:pointer;z-index:500;opacity:0;transition:opacity .25s}
+.hot.l{left:0;background:linear-gradient(45deg,#fffdf7 0,#ddd5c0 36%,#0000 38%);border-radius:0 0 0 6px;filter:drop-shadow(2px -2px 3px #0002)}
+.hot.r{right:0;background:linear-gradient(-45deg,#fffdf7 0,#ddd5c0 36%,#0000 38%);border-radius:0 0 6px 0;filter:drop-shadow(-2px -2px 3px #0002)}
+.book:hover .hot,.hot:focus-visible{opacity:1}
+@media (hover:none){.hot{opacity:.85}}
+.single .hot.r{display:none}.book.closed .hot.r,.book.ended .hot.l{display:none}
+.face .pnum{z-index:2;background:linear-gradient(#fffdf700,#fffdf7 40%);bottom:0;padding:1.4cqw 0 1.8cqw;container-type:inline-size}
+.face{container-type:inline-size}
+.fl.sm{width:42px;height:42px;background:var(--teal);box-shadow:0 4px 0 #135866}
+.fl.sm svg{width:20px;height:20px}
+/* home: continue + ready cards */
+.cont{display:flex;align-items:center;gap:16px;text-decoration:none;color:inherit;background:var(--bar);border:2px solid var(--mag);border-radius:18px;padding:12px;margin:4px 0 10px;max-width:640px;box-shadow:0 6px 18px #0001}
+.cont img{width:96px;height:72px;object-fit:cover;border-radius:12px;flex:none}
+.cont span{display:flex;flex-direction:column;gap:2px;flex:1}
+.cont small{font-size:14px;opacity:.8}.cont b{font:700 21px "Baloo Bhaijaan 2";color:var(--mag)}
+.cont .go{flex:none;font:700 16px "Baloo Bhaijaan 2";color:var(--teal)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;margin-bottom:8px}
+.card{background:var(--paper);color:var(--ink);border-radius:18px;overflow:hidden;box-shadow:0 6px 18px #0002;border-top:6px solid var(--c);display:flex;flex-direction:column}
+.card>a img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}
+.cb{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.cb h3{margin:0;font:700 22px/1.2 "Baloo Bhaijaan 2"}.cb h3 a{color:var(--mag);text-decoration:none}
+.meta{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--soft)}
+.ic{width:20px;height:20px;color:var(--c)}
+.pg-p{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--soft)}
+.mini{display:inline-block;width:80px;height:7px;border-radius:4px;background:#2e9e5b26;overflow:hidden}.mini i{display:block;height:100%;background:var(--ok)}
+.cb .row{margin-top:auto}.cb .btn{min-height:42px;font-size:15px}
+.cont .mini{width:120px}
+/* grade: soon spines */
+.term{margin-bottom:22px}
+.soonrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px}
+.lbl2{font:700 15px "Baloo Bhaijaan 2";color:var(--barink);opacity:.75;margin-inline-end:4px}
+.spine{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:4px 12px 4px 14px;border-radius:10px;background:var(--bar);color:var(--barink);border-inline-start:6px solid var(--c);font:600 14px "Noto Naskh Arabic";cursor:default}
+.si{width:18px;height:18px;color:var(--c);flex:none}
+.bk .gl svg{width:26px;height:26px}
+.bk .gl .tx{font:800 20px "Baloo Bhaijaan 2"}
+.bigl svg{width:58%;height:58%}.bigl .tx{font:800 1em "Baloo Bhaijaan 2"}
+@media (max-width:600px){.ctrl{flex-wrap:nowrap;gap:8px}.fl{width:46px;height:46px}.fl.sm{width:40px;height:40px}.pageinfo{min-width:64px;font-size:14px}.prog{padding:4px 8px;gap:4px}
+ .crumbs .c.par::before{content:"→"}}
