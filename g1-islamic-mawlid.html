@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مولد الصادق الأمين</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css"></head>
+<body>
+<header class="top"></header>
+<main class="stage"><div class="scene"><div class="book" id="book" aria-live="polite"></div></div><div class="ctrl" id="ctrl"></div><div class="toc" id="toc"></div></main>
+
+<template id="pages">
+<section class="cover" data-title="الغلاف"><div class="orn"></div><div class="pgin">
+ <span class="kicker">الدَّرْسُ الرّابِعُ</span><h1>مَوْلِدُ الصّادِقِ الأَمينِ ﷺ</h1>
+ <img src="m-makkah.jpg" alt="مكة المكرمة قديما">
+ <p>اِقْلِبِ الصَّفْحَةَ لِنَبْدَأَ <button class="say" data-id="m-cover" data-say="الدَّرْسُ الرّابِعُ: مَوْلِدُ الصّادِقِ الأَمينِ صَلّى اللَّهُ عَلَيْهِ وَسَلَّمَ."></button></p>
+</div></section>
+<section data-title="أستمع وأفهم"><div class="pgin">
+<div class="tab"><b>الدَّرْسُ<br>الرّابِعُ</b><span>مَوْلِدُ الصّادِقِ الأَمينِ ﷺ</span></div>
+<h3>أَسْتَمِعُ وَأَفْهَمُ</h3>
+<img src="m-makkah.jpg" alt="مكة المكرمة">
+<p>وُلِدَ الرَّسولُ الْكَريمُ مُحَمَّدٌ ﷺ في مَكَّةَ الْمُكَرَّمَةِ في شَهْرِ رَبيعٍ الأَوَّلِ عامَ الْفيلِ. <button class="say" data-id="m-1" data-say="وُلِدَ الرَّسولُ الْكَريمُ مُحَمَّدٌ صَلّى اللَّهُ عَلَيْهِ وَسَلَّمَ في مَكَّةَ الْمُكَرَّمَةِ، في شَهْرِ رَبيعٍ الأَوَّلِ، عامَ الْفيلِ."></button></p>
+</div></section>
+<section data-title="عام الفيل"><div class="pgin">
+<img src="m-fil.jpg" alt="أصحاب الفيل والطير الأبابيل">
+<p>حَمَى اللَّهُ تَعالى الْكَعْبَةَ الْمُشَرَّفَةَ مِنْ أَبْرَهَةَ الْحَبَشِيِّ الَّذي أَرادَ أَنْ يَهْدِمَها في ذَلِكَ الْعامِ.</p>
+<div class="box ora">كانَ مَوْلِدُ الرَّسولِ الْكَريمِ ﷺ خَيْرًا لِجَميعِ الْخَلْقِ.</div>
+<p style="text-align:center"><button class="say" data-id="m-2" data-say="حَمَى اللَّهُ تَعالى الْكَعْبَةَ الْمُشَرَّفَةَ مِنْ أَبْرَهَةَ الْحَبَشِيِّ الَّذي أَرادَ أَنْ يَهْدِمَها في ذَلِكَ الْعامِ. وَكانَ مَوْلِدُ الرَّسولِ الْكَريمِ صَلّى اللَّهُ عَلَيْهِ وَسَلَّمَ خَيْرًا لِجَميعِ الْخَلْقِ."></button></p>
+</div></section>
+<section data-title="ألعب وأتعلم"><div class="pgin">
+<h3>أَلْعَبُ وَأَتَعَلَّمُ</h3>
+<p>أُساعِدُ أَحْمَدَ لِلْوُصولِ إِلى الْبَيْتِ الَّذي وُلِدَ فيهِ الرَّسولُ الْكَريمُ ﷺ عَبْرَ الْمَتاهَةِ. <button class="say" data-id="m-3" data-say="أُساعِدُ أَحْمَدَ لِلْوُصولِ إِلى الْبَيْتِ الَّذي وُلِدَ فيهِ الرَّسولُ الْكَريمُ صَلّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَبْرَ الْمَتاهَةِ."></button></p>
+<img src="m-maze.jpg" alt="متاهة" style="width:70%;margin:auto">
+<div class="dash"><p>في أَيِّ مَدينَةٍ وُلِدَ الرَّسولُ ﷺ؟ <button class="say" data-id="m-4" data-say="في أَيِّ مَدينَةٍ وُلِدَ الرَّسولُ صَلّى اللَّهُ عَلَيْهِ وَسَلَّمَ؟"></button></p>
+<div class="quiz row"><button class="opt">الْمَدينَةُ الْمُنَوَّرَةُ</button><button class="opt" data-ok="1">مَكَّةُ الْمُكَرَّمَةُ</button><button class="opt">الطّائِفُ</button></div></div>
+</div></section>
+<section data-title="ألوّن"><div class="pgin">
+<h3>أُلَوِّنُ</h3>
+<p>أُلَوِّنُ الْكَلِمَةَ الَّتي تَحْتَها خَطٌّ في الآيَةِ الْكَريمَةِ: الْمِسِ الْكَلِمَةَ لِتُلَوِّنَها.</p>
+<div class="box" style="text-align:center"><span class="quran" style="font-size:1.4em">﴿وَمَا أَرْسَلْنَاكَ إِلَّا</span> <span class="trace quran" style="display:inline;font-size:1.6em">رَحْمَةً</span> <span class="quran" style="font-size:1.4em">لِّلْعَالَمِينَ﴾</span><br><span class="src">سورة الأنبياء (١٠٧)</span></div>
+<div class="ayat" data-s="21"><button class="ayah" data-n="107"><i>١٠٧</i>وَمَا أَرْسَلْنَاكَ إِلَّا رَحْمَةً لِّلْعَالَمِينَ</button></div>
+<div class="box ora">أَرْسَلَ اللَّهُ تَعالى نَبِيَّهُ مُحَمَّدًا ﷺ رَحْمَةً لِلنّاسِ جَميعًا. <button class="say" data-id="m-5" data-say="أَرْسَلَ اللَّهُ تَعالى نَبِيَّهُ مُحَمَّدًا صَلّى اللَّهُ عَلَيْهِ وَسَلَّمَ رَحْمَةً لِلنّاسِ جَميعًا."></button></div>
+</div></section>
+<section data-title="أختبر تعلمي"><div class="pgin">
+<div class="tab"><b>أَخْتَبِرُ</b><span>أَخْتَبِرُ تَعَلُّمي</span></div>
+<div class="dash"><span class="lbl">النَّشاطُ الأَوَّلُ</span>
+<p>١. الْحَيَوانُ الَّذي يَحْمِلُ اسْمَ الْعامِ الَّذي وُلِدَ فيهِ الرَّسولُ ﷺ: <button class="say" data-id="m-6" data-say="اخْتَرِ الْحَيَوانَ الَّذي يَحْمِلُ اسْمَ الْعامِ الَّذي وُلِدَ فيهِ الرَّسولُ صَلّى اللَّهُ عَلَيْهِ وَسَلَّمَ."></button></p>
+<div class="grid3 picks"><button class="pick" data-why="هَذا حِصانٌ"><img src="m-horse.jpg" alt="حصان"><span class="mark">✗</span></button><button class="pick" data-why="هَذا جَمَلٌ"><img src="m-camel.jpg" alt="جمل"><span class="mark">✗</span></button><button class="pick" data-ok="1"><img src="m-elephant.jpg" alt="فيل"><span class="mark">✓</span></button></div>
+<p>٢. وُلِدَ الرَّسولُ الْكَريمُ ﷺ في شَهْرِ: <button class="say" data-id="m-7" data-say="وُلِدَ الرَّسولُ الْكَريمُ صَلّى اللَّهُ عَلَيْهِ وَسَلَّمَ في شَهْرِ: رَمَضانَ، أَمْ رَبيعٍ الأَوَّلِ، أَمْ رَبيعٍ الثّاني؟"></button></p>
+<div class="quiz row"><button class="opt">رَمَضانَ</button><button class="opt" data-ok="1">رَبيعٍ الأَوَّلِ</button><button class="opt">رَبيعٍ الثّاني</button></div>
+</div>
+</div></section>
+<section data-title="أردّد"><div class="pgin">
+<div class="dash"><span class="lbl">النَّشاطُ الثّاني</span>
+<p>أُرَدِّدُ الْعِبارَةَ التّالِيَةَ شَفَوِيًّا، وَأُلَوِّنُها: <button class="say" data-id="m-8" data-say="مُحَمَّدٌ صَلّى اللَّهُ عَلَيْهِ وَسَلَّمَ."></button></p>
+<div class="trace">مُحَمَّدٌ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ</div></div>
+<div style="display:flex;align-items:flex-end;gap:.4em"><div class="bubble" style="flex:1">أُحِبُّ الرَّسولَ الْكَريمَ ﷺ فَأَعْتَزُّ بِتاريخِ مَوْلِدِهِ. <button class="say" data-id="m-9" data-voice="Leda" data-say="أُحِبُّ الرَّسولَ الْكَريمَ صَلّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَأَعْتَزُّ بِتاريخِ مَوْلِدِهِ."></button></div><img src="m-girl.jpg" alt="بنت" style="width:38%"></div>
+</div></section>
+<section class="cover backc" data-title="أحسنت"><div class="orn"></div><div class="pgin">
+ <h1>أَحْسَنْتَ!</h1><p>وُلِدَ الرَّسولُ ﷺ في مَكَّةَ الْمُكَرَّمَةِ عامَ الْفيلِ</p>
+ <a class="btn ora" href="g1-islamic-najasat.html">الدرس التالي: النجاسات</a>
+ <a class="btn" href="subject.html#g1-islamic-t1">العودة إلى كتاب المادة</a>
+</div></section>
+</template>
+
+<script>window.DL='g1-islamic-mawlid-offline.html';window.DLNAME='مولد الصادق الأمين.html';window.CRUMBS=[['grade.html#g1','الصف الأول'],['subject.html#g1-islamic-t1','التربية الإسلامية – الفصل الأول'],['','مولد الصادق الأمين']];</script>
+<script src="app.js"></script>
+</body></html>

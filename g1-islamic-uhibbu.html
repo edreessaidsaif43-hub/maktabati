@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أحب الله ربي</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css"></head>
+<body>
+<header class="top"></header>
+<main class="stage"><div class="scene"><div class="book" id="book" aria-live="polite"></div></div><div class="ctrl" id="ctrl"></div><div class="toc" id="toc"></div></main>
+
+<template id="pages">
+<section class="cover" data-title="الغلاف"><div class="orn"></div><div class="pgin">
+ <span class="kicker">الْوَحْدَةُ الثّانِيَةُ · الدَّرْسُ الأَوَّلُ</span><h1>أُحِبُّ اللَّهَ رَبّي</h1>
+ <img src="h-dua.jpg" alt="بنت تدعو الله">
+ <p>اِقْلِبِ الصَّفْحَةَ لِنَبْدَأَ <button class="say" data-id="h-cover" data-say="الْوَحْدَةُ الثّانِيَةُ، الدَّرْسُ الأَوَّلُ: أُحِبُّ اللَّهَ رَبّي."></button></p>
+</div></section>
+<section data-title="أستمع وأفهم"><div class="pgin">
+<div class="tab"><b>الدَّرْسُ<br>الأَوَّلُ</b><span>أُحِبُّ اللَّهَ رَبّي</span></div>
+<h3>أَسْتَمِعُ وَأَفْهَمُ</h3>
+<div class="grid2">
+<div><img src="h-fetus.jpg" alt="جنين في بطن أمه" style="border-radius:50%"><p class="cap">اللَّهُ تَعالى رَبّي حَفِظَني.</p></div>
+<div><img src="h-feed.jpg" alt="أم تطعم طفلها" style="border-radius:50%"><p class="cap">اللَّهُ تَعالى رَبّي يَسَّرَ لِيَ الْغِذاءَ.</p></div>
+<div><img src="h-tooth.jpg" alt="ولد يتألم من أسنانه" style="border-radius:50%"><p class="cap">اللَّهُ تَعالى رَبّي يَشْفيني.</p></div>
+<div><img src="h-dua.jpg" alt="بنت تدعو" style="border-radius:50%"><p class="cap">أُحِبُّ اللَّهَ تَعالى رَبّي.</p></div></div>
+<p style="text-align:center"><button class="say" data-id="h-1" data-say="اللَّهُ تَعالى رَبّي حَفِظَني. اللَّهُ تَعالى رَبّي يَسَّرَ لِيَ الْغِذاءَ. اللَّهُ تَعالى رَبّي يَشْفيني. أُحِبُّ اللَّهَ تَعالى رَبّي."></button></p>
+</div></section>
+<section data-title="أتعاون مع زملائي"><div class="pgin">
+<h3>أَتَعاوَنُ مَعَ زُمَلائي</h3>
+<p>نَتَعاوَنُ لِتَوْصيلِ الأَشْياءِ إِلى مَنْ يَحْتاجُها: اخْتَرِ الشَّيْءَ، ثُمَّ ضَعْهُ عِنْدَ مَنْ يَحْتاجُهُ. <button class="say" data-id="h-2" data-say="نَتَعاوَنُ لِتَوْصيلِ الأَشْياءِ إِلى مَنْ يَحْتاجُها."></button></p>
+<div class="place"><div class="row"><button class="chip pic" data-k="w"><img src="h-water.jpg" alt="">ماءٌ</button><button class="chip pic" data-k="m"><img src="h-med.jpg" alt="">دَواءٌ</button><button class="chip pic" data-k="b"><img src="h-bottle.jpg" alt="">حَليبٌ</button></div>
+<div class="grid3" style="margin-top:.5em">
+<div><img src="h-thirsty.jpg" alt="رجل عطشان"><span class="slot" data-k="w" style="width:100%">؟</span></div>
+<div><img src="h-baby.jpg" alt="طفل يبكي"><span class="slot" data-k="b" style="width:100%">؟</span></div>
+<div><img src="h-sick.jpg" alt="بنت مريضة"><span class="slot" data-k="m" style="width:100%">؟</span></div></div></div>
+</div></section>
+<section data-title="أستمع وأستنتج"><div class="pgin">
+<h3>أَسْتَمِعُ وَأَسْتَنْتِجُ</h3>
+<p>أَكْتَشِفُ مِنَ الآياتِ الْكَريمَةِ الْكَلِماتِ الَّتي تُشيرُ إِلى مَحَبَّةِ رَبّي لي. المسِ الآيَةَ لِتَسْمَعَ تِلاوَتَها.</p>
+<img class="qimg" src="h-verses.jpg" alt="سورة الشعراء ٧٨-٨٠">
+<div class="ayat" data-s="26"><button class="ayah" data-n="78"><i>٧٨</i>الَّذِي خَلَقَنِي فَهُوَ يَهْدِينِ</button><button class="ayah" data-n="79"><i>٧٩</i>وَالَّذِي هُوَ يُطْعِمُنِي وَيَسْقِينِ</button><button class="ayah" data-n="80"><i>٨٠</i>وَإِذَا مَرِضْتُ فَهُوَ يَشْفِينِ</button></div>
+<button class="btn ora reveal">اعرف الإجابة</button><div class="ans">يَهْدينِ · يُطْعِمُني · يَسْقينِ · يَشْفينِ</div>
+</div></section>
+<section data-title="دعاء"><div class="pgin">
+<h3>دُعاءٌ</h3>
+<img class="qimg" src="h-dua2.jpg" alt="رب اغفر وارحم وأنت خير الراحمين">
+<div class="ayat" data-s="23"><button class="ayah" data-n="118"><i>١١٨</i>وَقُل رَّبِّ اغْفِرْ وَارْحَمْ وَأَنتَ خَيْرُ الرَّاحِمِينَ</button></div>
+<p class="src">سورة المؤمنون (١١٨)</p>
+</div></section>
+<section data-title="أختبر تعلمي"><div class="pgin">
+<div class="tab"><b>أَخْتَبِرُ</b><span>أَخْتَبِرُ تَعَلُّمي</span></div>
+<div class="dash place"><span class="lbl">النَّشاطُ الأَوَّلُ</span>
+<p>أَكْتُبُ الْكَلِمَةَ الْمُناسِبَةَ: <button class="say" data-id="h-3" data-say="عِنْدَما أَمْرَضُ أَقولُ: رَبِّ اشْفِني. أُحِبُّ رَبِّيَ الَّذي يُطْعِمُني وَيَسْقيني."></button></p>
+<div class="row"><button class="chip" data-k="s">يَسْقيني</button><button class="chip" data-k="r">رَبِّ</button></div>
+<p>عِنْدَما أَمْرَضُ أَقولُ: <span class="slot" data-k="r">؟</span> اشْفِني.</p>
+<p>أُحِبُّ رَبِّيَ الَّذي يُطْعِمُني وَ<span class="slot" data-k="s">؟</span></p></div>
+<div class="dash place"><span class="lbl">النَّشاطُ الثّاني</span>
+<p>أَصِلُ بَيْنَ الصّورَةِ وَالآيَةِ الْمُناسِبَةِ:</p>
+<div class="row"><button class="chip quran" data-k="e">﴿وَالَّذِي هُوَ يُطْعِمُنِي وَيَسْقِينِ﴾</button><button class="chip quran" data-k="m">﴿وَإِذَا مَرِضْتُ فَهُوَ يَشْفِينِ﴾</button></div>
+<div class="grid2" style="margin-top:.4em"><div><img src="h-sickgirl.jpg" alt="بنت مريضة تأخذ الدواء"><span class="slot" data-k="m" style="width:100%">؟</span></div><div><img src="h-eat.jpg" alt="ولد يأكل"><span class="slot" data-k="e" style="width:100%">؟</span></div></div></div>
+</div></section>
+<section class="cover backc" data-title="أحسنت"><div class="orn"></div><div class="pgin">
+ <h1>أُحِبُّ اللَّهَ!</h1><p>اللَّهُ رَبّي يَحْفَظُني وَيَرْزُقُني وَيَشْفيني</p>
+ <a class="btn ora" href="g1-islamic-nas.html">الدرس التالي: سورة الناس</a>
+ <a class="btn" href="subject.html#g1-islamic-t1">العودة إلى كتاب المادة</a>
+</div></section>
+</template>
+
+<script>window.DL='g1-islamic-uhibbu-offline.html';window.DLNAME='أحب الله ربي.html';window.CRUMBS=[['grade.html#g1','الصف الأول'],['subject.html#g1-islamic-t1','التربية الإسلامية – الفصل الأول'],['','أحب الله ربي']];</script>
+<script src="app.js"></script>
+</body></html>

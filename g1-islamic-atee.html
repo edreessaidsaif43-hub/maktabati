@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أطيع أمي وأبي</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css"></head>
+<body>
+<header class="top"></header>
+<main class="stage"><div class="scene"><div class="book" id="book" aria-live="polite"></div></div><div class="ctrl" id="ctrl"></div><div class="toc" id="toc"></div></main>
+
+<template id="pages">
+<section class="cover" data-title="الغلاف"><div class="orn"></div><div class="pgin">
+ <span class="kicker">الْوَحْدَةُ الثّانِيَةُ · الدَّرْسُ الرّابِعُ</span><h1>أُطيعُ أُمّي وَأَبي</h1>
+ <img src="t-kiss.jpg" alt="ولد يقبل رأس جده">
+ <p>اِقْلِبِ الصَّفْحَةَ لِنَبْدَأَ <button class="say" data-id="t-cover" data-say="الدَّرْسُ الرّابِعُ: أُطيعُ أُمّي وَأَبي."></button></p>
+</div></section>
+<section data-title="أستمع وألاحظ"><div class="pgin">
+<div class="tab"><b>الدَّرْسُ<br>الرّابِعُ</b><span>أُطيعُ أُمّي وَأَبي</span></div>
+<h3>أَسْتَمِعُ وَأُلاحِظُ</h3>
+<img src="t-p1.jpg" alt="أم أحمد تسأله">
+<p><span class="who" style="background:var(--ora)">الأُمُّ</span>لِماذا لَمْ تَذْهَبْ يا أَحْمَدُ لِمُساعَدَةِ أَبيكَ في الْمَزْرَعَةِ؟ <button class="say" data-id="t-1" data-voice="Aoede" data-say="لِماذا لَمْ تَذْهَبْ يا أَحْمَدُ لِمُساعَدَةِ أَبيكَ في الْمَزْرَعَةِ؟"></button></p>
+<p><span class="who">أَحْمَدُ</span>لِأَنّي مَشْغولٌ الآنَ يا أُمّي. <button class="say" data-id="t-2" data-voice="Puck" data-say="لِأَنّي مَشْغولٌ الآنَ يا أُمّي."></button></p>
+</div></section>
+<section data-title="الجدة"><div class="pgin">
+<img src="t-p2.jpg" alt="الجدة تنصح أحمد">
+<p><span class="who" style="background:var(--mag)">الْجَدَّةُ</span>لا يا أَحْمَدُ، لَقَدْ أَغْضَبْتَ أُمَّكَ بِعَدَمِ طاعَتِها. <button class="say" data-id="t-3" data-voice="Sulafat" data-say="لا يا أَحْمَدُ، لَقَدْ أَغْضَبْتَ أُمَّكَ بِعَدَمِ طاعَتِها."></button></p>
+<p><span class="who">أَحْمَدُ</span>وَلَكِنَّني مَشْغولٌ بِمُشاهَدَةِ التِّلْفازِ يا جَدَّتي. <button class="say" data-id="t-4" data-voice="Puck" data-say="وَلَكِنَّني مَشْغولٌ بِمُشاهَدَةِ التِّلْفازِ يا جَدَّتي."></button></p>
+</div></section>
+<section data-title="النصيحة"><div class="pgin">
+<img src="t-p3.jpg" alt="الجدة وأحمد">
+<p><span class="who" style="background:var(--mag)">الْجَدَّةُ</span>يا أَحْمَدُ، إِنَّ طاعَةَ الْوالِدَيْنِ مِنْ طاعَةِ اللَّهِ، فَبِطاعَتِهِما يَرْضى اللَّهُ عَنْكَ. <button class="say" data-id="t-5" data-voice="Sulafat" data-say="يا أَحْمَدُ، إِنَّ طاعَةَ الْوالِدَيْنِ مِنْ طاعَةِ اللَّهِ، فَبِطاعَتِهِما يَرْضى اللَّهُ عَنْكَ."></button></p>
+<p><span class="who">أَحْمَدُ</span>شُكْرًا يا جَدَّتي عَلى النَّصيحَةِ، سَأَذْهَبُ الآنَ لِلاعْتِذارِ مِنْ أُمِّيَ الْحَبيبَةِ. <button class="say" data-id="t-6" data-voice="Puck" data-say="شُكْرًا يا جَدَّتي عَلى النَّصيحَةِ، سَأَذْهَبُ الآنَ لِلاعْتِذارِ مِنْ أُمِّيَ الْحَبيبَةِ."></button></p>
+</div></section>
+<section data-title="الاعتذار"><div class="pgin">
+<img src="t-p4.jpg" alt="أحمد يعتذر من أمه">
+<p><span class="who">أَحْمَدُ</span>أَنا مُتَأَسِّفٌ يا أُمّي، وَسَأَذْهَبُ الآنَ لِمُساعَدَةِ أَبي. <button class="say" data-id="t-7" data-voice="Puck" data-say="أَنا مُتَأَسِّفٌ يا أُمّي، وَسَأَذْهَبُ الآنَ لِمُساعَدَةِ أَبي."></button></p>
+<p><span class="who" style="background:var(--ora)">الأُمُّ</span>بارَكَ اللَّهُ فيكَ يا أَحْمَدُ. <button class="say" data-id="t-8" data-voice="Aoede" data-say="بارَكَ اللَّهُ فيكَ يا أَحْمَدُ."></button></p>
+<p>أُعَبِّرُ شَفَوِيًّا عَنْ رَأْيي في مُسارَعَةِ أَحْمَدَ لِلاعْتِذارِ مِنْ أُمِّهِ. <button class="say" data-id="t-9" data-say="أُعَبِّرُ شَفَوِيًّا عَنْ رَأْيي في مُسارَعَةِ أَحْمَدَ لِلاعْتِذارِ مِنْ أُمِّهِ."></button></p><button class="btn ora reveal">اعرف الإجابة</button><div class="ans">أَحْسَنَ أَحْمَدُ، فَالاعْتِذارُ مِنَ الْخَطَأِ وَطاعَةُ الْوالِدَيْنِ يُرْضِيانِ اللَّهَ تَعالى.</div>
+</div></section>
+<section data-title="أتعاون مع زملائي"><div class="pgin">
+<h3>أَتَعاوَنُ مَعَ زُمَلائي</h3>
+<p>مِنْ خِلالِ الصُّوَرِ أَقْتَرِحُ مَعَ زُمَلائي بَعْضَ الأَعْمالِ الَّتي أَسْتَطيعُ الْقِيامَ بِها طاعَةً لِوالِدَيَّ. <button class="say" data-id="t-10" data-say="مِنْ خِلالِ الصُّوَرِ، أَقْتَرِحُ مَعَ زُمَلائي بَعْضَ الأَعْمالِ الَّتي أَسْتَطيعُ الْقِيامَ بِها طاعَةً لِوالِدَيَّ."></button></p>
+<div class="grid2"><img src="t-plant.jpg" alt="ولد يساعد أباه في الزراعة"><img src="t-room.jpg" alt="غرفة ألعاب غير مرتبة"></div>
+<button class="btn ora reveal">اعرف الإجابة</button><div class="ans">أُساعِدُ أَبي في الْمَزْرَعَةِ، وَأُرَتِّبُ أَلْعابي وَغُرْفَتي.</div>
+</div></section>
+<section data-title="أختبر تعلمي"><div class="pgin">
+<div class="tab"><b>أَخْتَبِرُ</b><span>أَخْتَبِرُ تَعَلُّمي</span></div>
+<div class="dash"><span class="lbl">النَّشاطُ الأَوَّلُ</span>
+<p>أَخْتارُ: سُلوكٌ صَحيحٌ ☺ أَمْ سُلوكٌ خاطِئٌ ☹؟ <button class="say" data-id="t-11" data-say="أَخْتارُ: سُلوكٌ صَحيحٌ، أَمْ سُلوكٌ خاطِئٌ؟"></button></p>
+<p>• أَنْشَغِلُ بِاللَّعِبِ عِنْدَما يَتَحَدَّثُ أَبي مَعي. </p>
+<div class="quiz row"><button class="opt">☺ صَحيحٌ</button><button class="opt" data-ok="1">☹ خاطِئٌ</button></div>
+<p>• أُساعِدُ أُمّي في أَعْمالِ الْبَيْتِ. </p>
+<div class="quiz row"><button class="opt" data-ok="1">☺ صَحيحٌ</button><button class="opt">☹ خاطِئٌ</button></div>
+<p>• أَتَجَنَّبُ إِزْعاجَ والِدَيَّ. </p>
+<div class="quiz row"><button class="opt" data-ok="1">☺ صَحيحٌ</button><button class="opt">☹ خاطِئٌ</button></div></div>
+</div></section>
+<section data-title="النشاط الثاني"><div class="pgin">
+<div class="dash place"><span class="lbl">النَّشاطُ الثّاني</span>
+<p>أُكْمِلُ الْعِبارَةَ:</p>
+<div class="row"><button class="chip" data-k="j">الْجَنَّةِ</button><button class="chip" data-k="w">لِوالِدَيَّ</button></div>
+<p style="text-align:center;font-weight:700">طاعَتي <span class="slot" data-k="w">؟</span> طَريقُ دُخولِيَ <span class="slot" data-k="j">؟</span></p></div>
+<div class="dash"><span class="lbl">النَّشاطُ الثّالِثُ</span><p>أُلَوِّنُ الْعِبارَةَ الَّتي أَنالُ بِها رِضا اللَّهِ تَعالى: <button class="say" data-id="t-12" data-say="أُطيعُكِ يا أُمّي، وَأُطيعُكَ يا أَبي."></button></p>
+<div class="trace">أُطِيعُكِ يَا أُمِّي وَأُطِيعُكَ يَا أَبِي</div></div>
+</div></section>
+<section class="cover backc" data-title="أحسنت"><div class="orn"></div><div class="pgin">
+ <h1>أَنا مُطيعٌ!</h1><p>طاعَتي لِوالِدَيَّ طَريقي إِلى الْجَنَّةِ</p>
+ <a class="btn ora" href="g1-islamic-tahara.html">الدرس التالي: طهارتي عنواني</a>
+ <a class="btn" href="subject.html#g1-islamic-t1">العودة إلى كتاب المادة</a>
+</div></section>
+</template>
+
+<script>window.DL='g1-islamic-atee-offline.html';window.DLNAME='أطيع أمي وأبي.html';window.CRUMBS=[['grade.html#g1','الصف الأول'],['subject.html#g1-islamic-t1','التربية الإسلامية – الفصل الأول'],['','أطيع أمي وأبي']];</script>
+<script src="app.js"></script>
+</body></html>

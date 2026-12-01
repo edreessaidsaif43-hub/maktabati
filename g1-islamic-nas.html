@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>سورة الناس</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css"></head>
+<body>
+<header class="top"></header>
+<main class="stage"><div class="scene"><div class="book" id="book" aria-live="polite"></div></div><div class="ctrl" id="ctrl"></div><div class="toc" id="toc"></div></main>
+
+<template id="pages">
+<section class="cover" data-title="الغلاف"><div class="orn"></div><div class="pgin">
+ <span class="kicker">الْوَحْدَةُ الثّانِيَةُ · الدَّرْسُ الثّاني</span><h1>سُورَةُ النّاسِ</h1>
+ <img src="na-people.jpg" alt="الناس">
+ <p>اِقْلِبِ الصَّفْحَةَ لِنَبْدَأَ <button class="say" data-id="na-cover" data-say="الدَّرْسُ الثّاني: سُورَةُ النّاسِ."></button></p>
+</div></section>
+<section data-title="من أنا؟"><div class="pgin">
+<div class="tab"><b>الدَّرْسُ<br>الثّاني</b><span>سُورَةُ النّاسِ</span></div>
+<h3>مَنْ أَنا؟</h3>
+<div class="box">أَنا آخِرُ سورَةٍ في الْمُصْحَفِ الشَّريفِ، تَجِدُني في الْجُزْءِ الثَّلاثينَ، وَعَدَدُ آياتي (٦) آياتٍ. <button class="say" data-id="na-1" data-say="مَنْ أَنا؟ أَنا آخِرُ سورَةٍ في الْمُصْحَفِ الشَّريفِ، تَجِدُني في الْجُزْءِ الثَّلاثينَ، وَعَدَدُ آياتي سِتُّ آياتٍ."></button></div>
+<p>خَمِّنْ: مَنْ أَنا؟ </p>
+<div class="quiz row"><button class="opt">سُورَةُ الْفاتِحَةِ</button><button class="opt" data-ok="1">سُورَةُ النّاسِ</button><button class="opt">سُورَةُ الْفيلِ</button></div>
+<div class="grid2" style="margin-top:.8em"><div class="box ora" style="text-align:center"><b style="font-size:1.8em;color:var(--mag)">٦</b><br>آياتٍ</div><div class="box ora" style="text-align:center"><b style="font-size:1.8em;color:var(--mag)">٣٠</b><br>الْجُزْءُ الثَّلاثونَ</div></div>
+</div></section>
+<section data-title="أتلو وأفهم"><div class="pgin">
+<h3>أَتْلو وَأَفْهَمُ</h3>
+<p style="font-size:.85em">المس الآية لتسمع تلاوتها، ثم ردّدها.</p>
+<div class="ayat" data-s="114"><button class="ayah" data-n="1"><i>١</i>قُلْ أَعُوذُ بِرَبِّ النَّاسِ</button><button class="ayah" data-n="2"><i>٢</i>مَلِكِ النَّاسِ</button><button class="ayah" data-n="3"><i>٣</i>إِلَٰهِ النَّاسِ</button><button class="ayah" data-n="4"><i>٤</i>مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ</button><button class="ayah" data-n="5"><i>٥</i>الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ</button><button class="ayah" data-n="6"><i>٦</i>مِنَ الْجِنَّةِ وَالنَّاسِ</button></div>
+<p style="text-align:center;margin-top:.6em"><button class="btn mag" data-quran="all">استمع إلى السورة كاملة</button></p>
+<div class="box ora" style="font-size:.85em">أَنْطِقُ كَلِمَةَ <span class="quran" style="color:var(--mag)">﴿الْجِنَّةِ﴾</span> بِكَسْرِ الْجيمِ.</div>
+</div></section>
+<section data-title="من المصحف"><div class="pgin">
+<h3>سُورَةُ النّاسِ في الْمُصْحَفِ</h3>
+<img src="na-mushaf.jpg" alt="سورة الناس كما في المصحف" style="width:85%;margin:auto">
+<h3 style="margin-top:.6em">أَفْهَمُ وَأَسْتَنْتِجُ</h3>
+<img class="qimg" src="na-v13.jpg" alt="الآيات ١-٣">
+<div class="place"><p>أَسْتَنْتِجُ مِنَ الآياتِ أَنَّ اللَّهَ تَعالى:</p>
+<div class="row"><button class="chip" data-k="x">صَديقُ</button><button class="chip" data-k="a">رَبُّ وَمَلِكُ وَإِلَهُ</button></div>
+<p style="text-align:center;font-weight:700"><span class="slot" data-k="a">؟</span> النّاسِ جَميعًا.</p></div>
+<img src="na-people.jpg" alt="الناس" style="width:60%;margin:auto">
+</div></section>
+<section data-title="أفكر وأطبق"><div class="pgin">
+<h3>أُفَكِّرُ وَأُطَبِّقُ</h3>
+<p>الْمِسِ السُّلوكَ الصَّحيحَ: <button class="say" data-id="na-2" data-say="ضَعْ إِشارَةً تَحْتَ السُّلوكِ الصَّحيحِ."></button></p>
+<img src="na-boys.jpg" alt="ولدان في الصف">
+<div class="grid2 picks"><button class="pick" data-ok="1" style="padding:.4em;font-weight:700">«أَعوذُ بِاللَّهِ مِنَ الشَّيْطانِ، لَنْ أَفْعَلَ»<span class="mark">✓</span></button><button class="pick" data-why="لا نَأْخُذُ أَشْياءَ غَيْرِنا" style="padding:.4em;font-weight:700">«سَآخُذُ حافِظَةَ الأَقْلامِ هَذِهِ»<span class="mark">✗</span></button></div>
+<div class="box ora"><b>هَمْسَةٌ:</b> أَقولُ: لا لِكُلِّ مَنْ يَدْعوني لِفِعْلِ الشَّرِّ. <button class="say" data-id="na-3" data-say="هَمْسَةٌ: أَقولُ: لا، لِكُلِّ مَنْ يَدْعوني لِفِعْلِ الشَّرِّ."></button></div>
+</div></section>
+<section data-title="ألعب وأتعلم"><div class="pgin">
+<h3>أَلْعَبُ وَأَتَعَلَّمُ</h3>
+<div class="dash order" data-ans="أَعوذُ|بِاللَّهِ|مِنَ الشَّيْطانِ|وَمِنْ شَرِّ|الْجِنِّ|وَالإِنْسِ"><b>رَتِّبِ الْكَلِماتِ لِتُكَوِّنَ الدُّعاءَ:</b> <button class="say" data-id="na-4" data-say="أَعوذُ بِاللَّهِ مِنَ الشَّيْطانِ، وَمِنْ شَرِّ الْجِنِّ وَالإِنْسِ."></button>
+<p class="wout" style="min-height:1.8em;font-size:1.3em;font-weight:700;text-align:center;border-bottom:2px solid #7cc6d4"></p>
+<div class="row wbank"><button class="wchip w">الْجِنِّ</button><button class="wchip w">بِاللَّهِ</button><button class="wchip w">وَالإِنْسِ</button><button class="wchip w">أَعوذُ</button><button class="wchip w">وَمِنْ شَرِّ</button><button class="wchip w">مِنَ الشَّيْطانِ</button></div></div>
+</div></section>
+<section data-title="أختبر تعلمي"><div class="pgin">
+<div class="tab"><b>أَخْتَبِرُ</b><span>أَخْتَبِرُ تَعَلُّمي</span></div>
+<div class="dash"><span class="lbl">النَّشاطُ الأَوَّلُ</span><p>أُلَوِّنُ الْعِبارَةَ الَّتي أُحَصِّنُ بِها نَفْسي مِنَ الشَّيْطانِ الرَّجيمِ: <button class="say" data-id="na-5" data-say="أَعوذُ بِاللَّهِ مِنَ الشَّيْطانِ الرَّجيمِ."></button></p>
+<div class="trace">أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ</div></div>
+<div class="dash"><span class="lbl">النَّشاطُ الثّاني</span>
+<p>١. ذُكِرَتْ كَلِمَةُ «النّاسِ» في هَذِهِ السّورَةِ: </p>
+<div class="quiz row"><button class="opt">ثَلاثَ مَرّاتٍ</button><button class="opt">أَرْبَعَ مَرّاتٍ</button><button class="opt" data-ok="1">خَمْسَ مَرّاتٍ</button></div>
+<p>٢. «أَعوذُ» تَعْني: </p>
+<div class="quiz row"><button class="opt" data-ok="1">أَحْتَمي</button><button class="opt">أَرْفُضُ</button><button class="opt">أَذْهَبُ</button></div></div>
+</div></section>
+<section data-title="النشاط الثالث"><div class="pgin">
+<div class="dash"><span class="lbl">النَّشاطُ الثّالِثُ</span>
+<p>أُعَبِّرُ شَفَوِيًّا عَنِ التَّصَرُّفِ الصَّحيحِ في الْمَواقِفِ الآتِيَةِ:</p>
+<p>١. رَأَيْتُ شَيْئًا أَفْزَعَني. <button class="say" data-id="na-6" data-say="١. رَأَيْتُ شَيْئًا أَفْزَعَني."></button></p><button class="btn ora reveal">اعرف الإجابة</button><div class="ans">أَقولُ: أَعوذُ بِاللَّهِ مِنَ الشَّيْطانِ الرَّجيمِ، وَأَقْرَأُ سورَةَ النّاسِ.</div>
+<p>٢. هَمَسَ إِلَيَّ أَحَدُ الزُّمَلاءِ بِفِعْلِ الْخَطَأِ. <button class="say" data-id="na-7" data-say="٢. هَمَسَ إِلَيَّ أَحَدُ الزُّمَلاءِ بِفِعْلِ الْخَطَأِ."></button></p><button class="btn ora reveal">اعرف الإجابة</button><div class="ans">أَقولُ لَهُ: لا، وَأَسْتَعيذُ بِاللَّهِ مِنَ الشَّيْطانِ.</div></div>
+<div style="display:flex;align-items:flex-end;gap:.4em"><div class="bubble" style="flex:1">الشَّيْطانُ ضَعيفٌ يَهْرُبُ وَيَخْتَفي عِنْدَ ذِكْرِ اللَّهِ تَعالى. <button class="say" data-id="na-8" data-voice="Leda" data-say="الشَّيْطانُ ضَعيفٌ، يَهْرُبُ وَيَخْتَفي عِنْدَ ذِكْرِ اللَّهِ تَعالى."></button></div><img src="na-girl.jpg" alt="بنت" style="width:38%"></div>
+</div></section>
+<section class="cover backc" data-title="أحسنت"><div class="orn"></div><div class="pgin">
+ <h1>أَحْسَنْتَ!</h1><p>أَسْتَعيذُ بِاللَّهِ مِنْ كُلِّ شَرٍّ</p>
+ <a class="btn ora" href="g1-islamic-ahaqq.html">الدرس التالي: أحق الناس</a>
+ <a class="btn" href="subject.html#g1-islamic-t1">العودة إلى كتاب المادة</a>
+</div></section>
+</template>
+
+<script>window.DL='g1-islamic-nas-offline.html';window.DLNAME='سورة الناس.html';window.CRUMBS=[['grade.html#g1','الصف الأول'],['subject.html#g1-islamic-t1','التربية الإسلامية – الفصل الأول'],['','سورة الناس']];</script>
+<script src="app.js"></script>
+</body></html>

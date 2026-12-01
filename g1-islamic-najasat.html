@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>النجاسات</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css"></head>
+<body>
+<header class="top"></header>
+<main class="stage"><div class="scene"><div class="book" id="book" aria-live="polite"></div></div><div class="ctrl" id="ctrl"></div><div class="toc" id="toc"></div></main>
+
+<template id="pages">
+<section class="cover" data-title="الغلاف"><div class="orn"></div><div class="pgin">
+ <span class="kicker">الدَّرْسُ الْخامِسُ</span><h1>النَّجاساتُ</h1>
+ <img src="n-boy.jpg" alt="ولد يلوح">
+ <p>اِقْلِبِ الصَّفْحَةَ لِنَبْدَأَ <button class="say" data-id="n-cover" data-say="الدَّرْسُ الْخامِسُ: النَّجاساتُ."></button></p>
+</div></section>
+<section data-title="أفهم وأناقش"><div class="pgin">
+<div class="tab"><b>الدَّرْسُ<br>الْخامِسُ</b><span>النَّجاساتُ</span></div>
+<h3>أَفْهَمُ وَأُناقِشُ</h3>
+<img src="n-circle.jpg" alt="أنواع من النجاسات حول ولد">
+<div class="bubble">إِسْلامي يَأْمُرُني بِالتَّطَهُّرِ مِنَ النَّجاساتِ. <button class="say" data-id="n-1" data-voice="Puck" data-say="إِسْلامي يَأْمُرُني بِالتَّطَهُّرِ مِنَ النَّجاساتِ."></button></div>
+</div></section>
+<section data-title="من النجاسات"><div class="pgin">
+<h3>مِنَ النَّجاساتِ</h3>
+<div class="grid2">
+<div class="box">الدَّمُ</div><div class="box">الْبَوْلُ وَالْغائِطُ</div>
+<div class="box">الْقَيْءُ</div><div class="box">الْمَيْتَةُ</div>
+<div class="box">الْخِنْزيرُ</div><div class="box">لُعابُ الْكَلْبِ</div></div>
+<p style="text-align:center"><button class="say" data-id="n-2" data-say="مِنَ النَّجاساتِ: الدَّمُ، وَالْبَوْلُ وَالْغائِطُ، وَالْقَيْءُ، وَالْمَيْتَةُ، وَالْخِنْزيرُ، وَلُعابُ الْكَلْبِ."></button></p>
+<div class="box ora">إِذا أَصابَتْ ثَوْبي أَوْ بَدَني نَجاسَةٌ أَغْسِلُها بِالْماءِ حَتّى تَزولَ.</div>
+<p class="src">أسماء النجاسات مأخوذة من صور الكتاب.</p>
+</div></section>
+<section data-title="أتعاون مع زملائي"><div class="pgin">
+<h3>أَتَعاوَنُ مَعَ زُمَلائي</h3>
+<p>نَتَأَمَّلُ الْمَشْهَدَ، ثُمَّ نَلْمِسُ النَّجاساتِ الْمَوْجودَةَ فيهِ. <button class="say" data-id="n-3" data-say="نَتَأَمَّلُ الْمَشْهَدَ الآتِيَ، ثُمَّ نَضَعُ دائِرَةً حَوْلَ النَّجاساتِ الْمَوْجودَةِ فيهِ."></button></p>
+<div class="spotpic picks"><img src="n-park.jpg" alt="حديقة فيها أطفال"><button class="pick spot" style="left:55.5%;top:62%" data-ok="1" aria-label="الولد الذي يتقيأ"><span class="mark">✓</span></button><button class="pick spot" style="left:88%;top:91%" data-ok="1" aria-label="الطائر الميت"><span class="mark">✓</span></button><button class="pick spot" style="left:60%;top:44%" data-why="هَذِهِ بِنْتٌ تَلْعَبُ" aria-label="بنت تلعب"><span class="mark">✗</span></button><button class="pick spot" style="left:82%;top:40%" data-why="هَذا طَعامٌ طاهِرٌ" aria-label="طعام"><span class="mark">✗</span></button><button class="pick spot" style="left:17%;top:20%" data-why="هَذا وَلَدٌ يَلْعَبُ" aria-label="ولد يلعب"><span class="mark">✗</span></button></div>
+<button class="btn ora reveal">اعرف الإجابة</button><div class="ans">الْقَيْءُ مِنَ الْوَلَدِ الْمَريضِ، وَالطّائِرُ الْمَيِّتُ.</div>
+</div></section>
+<section data-title="أتعلم وأطبق"><div class="pgin">
+<h3>أَتَعَلَّمُ وَأُطَبِّقُ</h3>
+<p>أَتَعاوَنُ مَعَ أَحْمَدَ، وَأُساعِدُهُ لِلْوُصولِ إِلى الْمَسْجِدِ مِنْ خِلالِ الطَّريقِ الْخالي مِنَ النَّجاساتِ. <button class="say" data-id="n-4" data-say="أَتَعاوَنُ مَعَ أَحْمَدَ، وَأُساعِدُهُ لِلْوُصولِ إِلى الْمَسْجِدِ مِنْ خِلالِ الطَّريقِ الْخالي مِنَ النَّجاساتِ."></button></p>
+<img src="n-maze.jpg" alt="متاهة إلى المسجد">
+</div></section>
+<section data-title="أختبر تعلمي"><div class="pgin">
+<div class="tab"><b>أَخْتَبِرُ</b><span>أَخْتَبِرُ تَعَلُّمي</span></div>
+<div class="dash"><span class="lbl">النَّشاطُ الأَوَّلُ</span>
+<p>١. حَيَوانٌ نَجِسٌ حَرَّمَ اللَّهُ عَلى الْمُسْلِمينَ أَكْلَهُ: <button class="say" data-id="n-5" data-say="اخْتَرِ الْحَيَوانَ النَّجِسَ الَّذي حَرَّمَ اللَّهُ عَلى الْمُسْلِمينَ أَكْلَهُ."></button></p>
+<div class="grid3 picks"><button class="pick" data-why="الْبَقَرَةُ حَلالٌ"><img src="n-cow.jpg" alt="بقرة"><span class="mark">✗</span></button><button class="pick" data-ok="1"><img src="n-pig.jpg" alt="خنزير"><span class="mark">✓</span></button><button class="pick" data-why="الْماعِزُ حَلالٌ"><img src="n-goat.jpg" alt="ماعز"><span class="mark">✗</span></button></div>
+<p>٢. لِيَكونَ الْمُسْلِمُ خالِيًا مِنَ النَّجاساتِ عَلَيْهِ أَنْ: <button class="say" data-id="n-6" data-say="لِيَكونَ الْمُسْلِمُ خالِيًا مِنَ النَّجاساتِ عَلَيْهِ أَنْ: يَتَعَطَّرَ، أَمْ يَتَزَيَّنَ، أَمْ يَتَطَهَّرَ؟"></button></p>
+<div class="quiz row"><button class="opt">يَتَعَطَّرَ</button><button class="opt">يَتَزَيَّنَ</button><button class="opt" data-ok="1">يَتَطَهَّرَ</button></div></div>
+</div></section>
+<section data-title="النشاط الثاني"><div class="pgin">
+<div class="dash"><span class="lbl">النَّشاطُ الثّاني</span>
+<p>الْمِسْ صورَةَ الطِّفْلِ الَّذي أَصابَتْ ثَوْبَهُ نَجاسَةٌ: <button class="say" data-id="n-7" data-say="الْمِسْ صورَةَ الطِّفْلِ الَّذي أَصابَتْ ثَوْبَهُ نَجاسَةٌ."></button></p>
+<div class="grid3 picks"><button class="pick" data-why="هَذا الْعَصيرُ طاهِرٌ"><img src="n-juice.jpg" alt="ولد يشرب عصيرا"><span class="mark">✗</span></button><button class="pick" data-ok="1"><img src="n-fall.jpg" alt="ولد سقط فجرح"><span class="mark">✓</span></button><button class="pick" data-why="الأَلْوانُ لَيْسَتْ نَجاسَةً"><img src="n-paint.jpg" alt="ولد يرسم"><span class="mark">✗</span></button></div></div>
+<div class="bubble">أَتَجَنَّبُ النَّجاساتِ لِأَكونَ طاهِرًا. <button class="say" data-id="n-8" data-voice="Puck" data-say="أَتَجَنَّبُ النَّجاساتِ لِأَكونَ طاهِرًا."></button></div>
+</div></section>
+<section class="cover backc" data-title="أحسنت"><div class="orn"></div><div class="pgin">
+ <h1>أَنا طاهِرٌ!</h1><p>أَتَجَنَّبُ النَّجاساتِ، وَأَتَطَهَّرُ مِنْها</p>
+ <a class="btn ora" href="g1-islamic-shukr.html">الدرس التالي: شكرًا يا رب</a>
+ <a class="btn" href="subject.html#g1-islamic-t1">العودة إلى كتاب المادة</a>
+</div></section>
+</template>
+
+<script>window.DL='g1-islamic-najasat-offline.html';window.DLNAME='النجاسات.html';window.CRUMBS=[['grade.html#g1','الصف الأول'],['subject.html#g1-islamic-t1','التربية الإسلامية – الفصل الأول'],['','النجاسات']];</script>
+<script src="app.js"></script>
+</body></html>

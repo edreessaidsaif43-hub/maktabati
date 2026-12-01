@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>طهارتي عنواني</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css"></head>
+<body>
+<header class="top"></header>
+<main class="stage"><div class="scene"><div class="book" id="book" aria-live="polite"></div></div><div class="ctrl" id="ctrl"></div><div class="toc" id="toc"></div></main>
+
+<template id="pages">
+<section class="cover" data-title="الغلاف"><div class="orn"></div><div class="pgin">
+ <span class="kicker">الْوَحْدَةُ الثّانِيَةُ · الدَّرْسُ الْخامِسُ</span><h1>طَهارَتي عُنْواني</h1>
+ <img src="th-wudu.jpg" alt="ولد يتوضأ">
+ <p>اِقْلِبِ الصَّفْحَةَ لِنَبْدَأَ <button class="say" data-id="th-cover" data-say="الدَّرْسُ الْخامِسُ: طَهارَتي عُنْواني."></button></p>
+</div></section>
+<section data-title="أستمع وأجيب"><div class="pgin">
+<div class="tab"><b>الدَّرْسُ<br>الْخامِسُ</b><span>طَهارَتي عُنْواني</span></div>
+<h3>أَسْتَمِعُ وَأُجيبُ</h3>
+<img src="th-p1.jpg" alt="أحمد وأبوه" style="width:80%;margin:auto">
+<p><span class="who">أَحْمَدُ</span>أَبي، ما رَأْيُكَ في ثَوْبي؟ <button class="say" data-id="th-1" data-voice="Puck" data-say="أَبي، ما رَأْيُكَ في ثَوْبي؟"></button></p>
+<p><span class="who" style="background:var(--mag)">الأَبُ</span>رائِعٌ يا أَحْمَدُ، إِنَّهُ مُرَتَّبٌ وَطاهِرٌ، هَيّا لِنَلْحَقَ بِصَلاةِ الْجَماعَةِ. <button class="say" data-id="th-2" data-voice="Charon" data-say="رائِعٌ يا أَحْمَدُ، إِنَّهُ مُرَتَّبٌ وَطاهِرٌ، هَيّا لِنَلْحَقَ بِصَلاةِ الْجَماعَةِ."></button></p>
+</div></section>
+<section data-title="مريم وأمها"><div class="pgin">
+<img src="th-p2.jpg" alt="مريم وأمها في الغرفة">
+<p><span class="who" style="background:var(--mag)">مَرْيَمُ</span>هَلْ يَصِحُّ أَنْ أُصَلِّيَ في غُرْفَتي يا أُمّي؟ <button class="say" data-id="th-3" data-voice="Leda" data-say="هَلْ يَصِحُّ أَنْ أُصَلِّيَ في غُرْفَتي يا أُمّي؟"></button></p>
+<p><span class="who" style="background:var(--ora)">الأُمُّ</span>نَعَمْ، فَالْمَكانُ طاهِرٌ يا مَرْيَمُ. <button class="say" data-id="th-4" data-voice="Aoede" data-say="نَعَمْ، فَالْمَكانُ طاهِرٌ يا مَرْيَمُ."></button></p>
+<div class="dash"><p>١. لِماذا سَأَلَ أَحْمَدُ والِدَهُ عَنْ طَهارَةِ ثَوْبِهِ؟ </p><button class="btn ora reveal">اعرف الإجابة</button><div class="ans">لِأَنَّهُ ذاهِبٌ لِلصَّلاةِ، وَالصَّلاةُ تَحْتاجُ إِلى ثَوْبٍ طاهِرٍ.</div>
+<p>٢. لِماذا سَأَلَتْ مَرْيَمُ أُمَّها عَنْ طَهارَةِ غُرْفَتِها؟ </p><button class="btn ora reveal">اعرف الإجابة</button><div class="ans">لِأَنَّها تُريدُ أَنْ تُصَلِّيَ فيها، وَالصَّلاةُ تَحْتاجُ إِلى مَكانٍ طاهِرٍ.</div></div>
+</div></section>
+<section data-title="أتأمل وأعبر"><div class="pgin">
+<h3>أَتَأَمَّلُ وَأُعَبِّرُ</h3>
+<img src="th-blood.jpg" alt="ولد ذاهب إلى المسجد وعلى ثوبه دم" style="width:70%;margin:auto">
+<p>أُعَبِّرُ شَفَوِيًّا عَنِ السُّلوكِ الْمَوْجودِ في الصّورَةِ. <button class="say" data-id="th-5" data-say="أُعَبِّرُ شَفَوِيًّا عَنِ السُّلوكِ الْمَوْجودِ في الصّورَةِ."></button></p><button class="btn ora reveal">اعرف الإجابة</button><div class="ans">الْوَلَدُ ذاهِبٌ إِلى الْمَسْجِدِ وَعَلى ثَوْبِهِ دَمٌ، وَالصَّوابُ أَنْ يُطَهِّرَ ثَوْبَهُ أَوْ يُبَدِّلَهُ قَبْلَ الصَّلاةِ.</div>
+<h3 style="margin-top:.6em">أُرَدِّدُ وَأَسْتَنْتِجُ</h3>
+<p>قالَ اللَّهُ تَعالى:</p>
+<div class="ayat" data-s="74"><button class="ayah" data-n="4"><i>٤</i>وَثِيَابَكَ فَطَهِّرْ</button></div>
+<div class="place"><div class="row"><button class="chip" data-k="t">طَهارَةِ</button><button class="chip" data-k="x">لَوْنِ</button></div>
+<p>يَأْمُرُنِيَ اللَّهُ تَعالى في هَذِهِ الآيَةِ بِـ<span class="slot" data-k="t">؟</span> الثَّوْبِ.</p></div>
+</div></section>
+<section data-title="أتأمل وأطبق"><div class="pgin">
+<h3>أَتَأَمَّلُ وَأُطَبِّقُ</h3>
+<p>أَخْتارُ الْوَجْهَ الَّذي يُعَبِّرُ عَنْ كُلِّ سُلوكٍ: <button class="say" data-id="th-6" data-say="أَصِلُ بِخَطٍّ بَيْنَ السُّلوكِ وَالْوَجْهِ الَّذي يُعَبِّرُ عَنْهُ."></button></p>
+<div style="display:grid;grid-template-columns:42% 1fr;gap:.4em;align-items:center">
+<img src="th-board.jpg" alt="بنت تنظف السبورة"><div class="quiz row"><button class="opt" data-ok="1">☺</button><button class="opt">☹</button></div>
+<img src="th-shower.jpg" alt="ولد يستحم"><div class="quiz row"><button class="opt" data-ok="1">☺</button><button class="opt">☹</button></div>
+<img src="th-litter.jpg" alt="ولدان يرميان الأوساخ في المسجد"><div class="quiz row"><button class="opt">☺</button><button class="opt" data-ok="1">☹</button></div></div>
+</div></section>
+<section data-title="أختبر تعلمي"><div class="pgin">
+<div class="tab"><b>أَخْتَبِرُ</b><span>أَخْتَبِرُ تَعَلُّمي</span></div>
+<div class="dash"><span class="lbl">النَّشاطُ الأَوَّلُ</span><p>أُلَوِّنُ الْعِبارَةَ تَحْتَ الصّورَةِ: <button class="say" data-id="th-7" data-say="أَتَطَهَّرُ لِأُصَلِّيَ."></button></p>
+<img src="th-wudu.jpg" alt="ولد يتوضأ" style="width:75%;margin:auto"><div class="trace">أَتَطَهَّرُ لِأُصَلِّيَ</div></div>
+<div class="dash"><span class="lbl">النَّشاطُ الثّاني</span>
+<p>١. لَبِسَ خالِدٌ ثَوْبًا بِهِ نَجاسَةٌ لِلصَّلاةِ. </p>
+<div class="quiz row"><button class="opt">✓ صَحيحٌ</button><button class="opt" data-ok="1">✗ خَطَأٌ</button></div>
+<p>٢. صَلَّتْ فاطِمَةُ في شاطِئٍ نَظيفٍ. </p>
+<div class="quiz row"><button class="opt" data-ok="1">✓ صَحيحٌ</button><button class="opt">✗ خَطَأٌ</button></div></div>
+</div></section>
+<section data-title="نشيد الطهارة"><div class="pgin">
+<h3>أُنْشِدُ وَأَتَعَلَّمُ</h3>
+<img src="th-nasheed.jpg" alt="نشيد الطهارة، شعر خديجة الطائية">
+<p class="src">نشيد الطهارة كما في الكتاب المدرسي. ينشده المعلم مع الطلاب.</p>
+</div></section>
+<section class="cover backc" data-title="أحسنت"><div class="orn"></div><div class="pgin">
+ <h1>طَهارَتي عُنْواني!</h1><p>أُطَهِّرُ ثَوْبي وَبَدَني وَمَكانَ صَلاتي</p>
+ <a class="btn ora" href="g1-islamic-rasul.html">الدرس التالي: رسولي محمد ﷺ</a>
+ <a class="btn" href="subject.html#g1-islamic-t1">العودة إلى كتاب المادة</a>
+</div></section>
+</template>
+
+<script>window.DL='g1-islamic-tahara-offline.html';window.DLNAME='طهارتي عنواني.html';window.CRUMBS=[['grade.html#g1','الصف الأول'],['subject.html#g1-islamic-t1','التربية الإسلامية – الفصل الأول'],['','طهارتي عنواني']];</script>
+<script src="app.js"></script>
+</body></html>

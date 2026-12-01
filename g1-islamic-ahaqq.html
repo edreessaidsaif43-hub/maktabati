@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أحق الناس</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css"></head>
+<body>
+<header class="top"></header>
+<main class="stage"><div class="scene"><div class="book" id="book" aria-live="polite"></div></div><div class="ctrl" id="ctrl"></div><div class="toc" id="toc"></div></main>
+
+<template id="pages">
+<section class="cover" data-title="الغلاف"><div class="orn"></div><div class="pgin">
+ <span class="kicker">الْوَحْدَةُ الثّانِيَةُ · الدَّرْسُ الثّالِثُ</span><h1>أَحَقُّ النّاسِ</h1>
+ <img src="a-p3.jpg" alt="مريم وزميلتها تدعوان">
+ <p>اِقْلِبِ الصَّفْحَةَ لِنَبْدَأَ <button class="say" data-id="a-cover" data-say="الدَّرْسُ الثّالِثُ: أَحَقُّ النّاسِ."></button></p>
+</div></section>
+<section data-title="أفهم وأحفظ"><div class="pgin">
+<div class="tab"><b>الدَّرْسُ<br>الثّالِثُ</b><span>أَحَقُّ النّاسِ</span></div>
+<h3>أَفْهَمُ قَوْلَ رَسولي مُحَمَّدٍ ﷺ وَأَحْفَظُهُ</h3>
+<div class="box ora hadith" style="font-size:1em;line-height:2">جاءَ رَجُلٌ إِلى رَسولِ اللَّهِ ﷺ فَقالَ: (مَنْ أَحَقُّ النّاسِ بِحُسْنِ صَحابَتي؟ قالَ: أُمُّكَ، قالَ: ثُمَّ مَنْ؟ قالَ: أُمُّكَ، قالَ: ثُمَّ مَنْ؟ قالَ: أُمُّكَ، قالَ: ثُمَّ مَنْ؟ قالَ: ثُمَّ أَبوكَ).
+<button class="say" data-id="a-1" data-say="جاءَ رَجُلٌ إِلى رَسولِ اللَّهِ صَلّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَقالَ: مَنْ أَحَقُّ النّاسِ بِحُسْنِ صَحابَتي؟ قالَ: أُمُّكَ. قالَ: ثُمَّ مَنْ؟ قالَ: أُمُّكَ. قالَ: ثُمَّ مَنْ؟ قالَ: أُمُّكَ. قالَ: ثُمَّ مَنْ؟ قالَ: ثُمَّ أَبوكَ."></button></div>
+<p class="src">البخاري، صحيح البخاري، كتاب الأدب، حديث رقم ٥٩٧١</p>
+<h3>أَتَعَرَّفُ الْمَعْنى</h3>
+<div class="grid2"><div class="box"><b>أَحَقُّ:</b> أَوْلى النّاسِ</div><div class="box"><b>صَحابَتي:</b> احْتِرامي وَإِحْساني</div></div>
+</div></section>
+<section data-title="أستمع وأجيب"><div class="pgin">
+<h3>أَسْتَمِعُ وَأُجيبُ</h3>
+<img src="a-p1.jpg" alt="مريم وزميلتها في الصف">
+<p><span class="who">الزَّميلَةُ</span>فيمَ تُفَكِّرينَ يا مَرْيَمُ؟ <button class="say" data-id="a-2" data-voice="Leda" data-say="فيمَ تُفَكِّرينَ يا مَرْيَمُ؟"></button></p>
+<p><span class="who" style="background:var(--mag)">مَرْيَمُ</span>أُفَكِّرُ في أُمّي، فَقَدْ سَهِرَتْ طَوالَ اللَّيْلِ مَعَ أُخْتِيَ الصَّغيرَةِ، وَبِالرَّغْمِ مِنْ ذَلِكَ أَعَدَّتْ لَنا الْفُطورَ وَجَهَّزَتْنا لِلْمَدْرَسَةِ. <button class="say" data-id="a-3" data-voice="Aoede" data-say="أُفَكِّرُ في أُمّي، فَقَدْ سَهِرَتْ طَوالَ اللَّيْلِ مَعَ أُخْتِيَ الصَّغيرَةِ، وَبِالرَّغْمِ مِنْ ذَلِكَ أَعَدَّتْ لَنا الْفُطورَ، وَجَهَّزَتْنا لِلْمَدْرَسَةِ."></button></p>
+</div></section>
+<section data-title="الحوار"><div class="pgin">
+<img src="a-p2.jpg" alt="مريم وزميلتها تتحدثان">
+<p><span class="who">الزَّميلَةُ</span>نَعَمْ يا مَرْيَمُ، فَالأُمُّ تَتَحَمَّلُ الْكَثيرَ مِنْ أَجْلِ راحَتِنا وَتَرْبِيَتِنا. <button class="say" data-id="a-4" data-voice="Leda" data-say="نَعَمْ يا مَرْيَمُ، فَالأُمُّ تَتَحَمَّلُ الْكَثيرَ مِنْ أَجْلِ راحَتِنا وَتَرْبِيَتِنا."></button></p>
+<p><span class="who" style="background:var(--mag)">مَرْيَمُ</span>صَحيحٌ، فَهِيَ أَقْرَبُ النّاسِ إِلَيْنا وَأَكْثَرُهُمْ رَحْمَةً بِنا، ثُمَّ يَأْتي بَعْدَ ذَلِكَ الأَبُ، لِذَلِكَ يَنْبَغي عَلَيْنا حُبُّهُما وَالْبِرُّ بِهِما. <button class="say" data-id="a-5" data-voice="Aoede" data-say="صَحيحٌ، فَهِيَ أَقْرَبُ النّاسِ إِلَيْنا، وَأَكْثَرُهُمْ رَحْمَةً بِنا، ثُمَّ يَأْتي بَعْدَ ذَلِكَ الأَبُ، لِذَلِكَ يَنْبَغي عَلَيْنا حُبُّهُما وَالْبِرُّ بِهِما."></button></p>
+</div></section>
+<section data-title="أجيب شفويا"><div class="pgin">
+<img src="a-p3.jpg" alt="مريم وزميلتها تدعوان لوالديهما">
+<div class="box ora" style="text-align:center;font-weight:700">رَبِّ ارْحَمْهُما كَما رَبَّياني صَغيرًا.</div>
+<div class="dash"><b>أُجيبُ شَفَوِيًّا:</b>
+<p>١. فيمَ كانَتْ تُفَكِّرُ مَرْيَمُ؟ </p><button class="btn ora reveal">اعرف الإجابة</button><div class="ans">كانَتْ تُفَكِّرُ في أُمِّها الَّتي سَهِرَتْ مَعَ أُخْتِها، ثُمَّ أَعَدَّتْ لَهُمُ الْفُطورَ.</div>
+<p>٢. لِماذا أَكَّدَ الرَّسولُ ﷺ عَلى حُسْنِ صُحْبَةِ الأُمِّ؟ </p><button class="btn ora reveal">اعرف الإجابة</button><div class="ans">لِأَنَّها تَتَحَمَّلُ الْكَثيرَ مِنْ أَجْلِ راحَتِنا وَتَرْبِيَتِنا، وَهِيَ أَكْثَرُ النّاسِ رَحْمَةً بِنا.</div>
+<p>٣. كَيْفَ نَبَرُّ والِدَيْنا؟ </p><button class="btn ora reveal">اعرف الإجابة</button><div class="ans">نُطيعُهُما، وَنُساعِدُهُما، وَنَتَكَلَّمُ مَعَهُما بِأَدَبٍ، وَنَدْعو لَهُما.</div></div>
+</div></section>
+<section data-title="أفكر وأطبق"><div class="pgin">
+<h3>أُفَكِّرُ وَأُطَبِّقُ</h3>
+<p>أَخْتارُ اللَّفْظَ الْمُناسِبَ في مُخاطَبَةِ أُمّي: <button class="say" data-id="a-6" data-say="أَخْتارُ اللَّفْظَ الْمُناسِبَ في مُخاطَبَةِ أُمّي."></button></p>
+<div class="place"><div class="row"><button class="chip" data-k="s">شُكْرًا يا أُمّي</button><button class="chip" data-k="p">مِنْ فَضْلِكِ يا أُمّي</button></div>
+<p>عِنْدَما أَطْلُبُ مِنْها شَيْئًا أَقولُ: <span class="slot" data-k="p">؟</span></p>
+<p>عِنْدَما تُعْطيني شَيْئًا أَقولُ: <span class="slot" data-k="s">؟</span></p></div>
+<div class="box ora"><b>أَتَعاوَنُ مَعَ زُمَلائي:</b> نَكْتُبُ عِباراتِ حُبٍّ وَتَقْديرٍ لِلْوالِدَيْنِ في بِطاقاتٍ، ثُمَّ نُهْديها لِوالِدَيْنا.</div>
+</div></section>
+<section data-title="أختبر تعلمي"><div class="pgin">
+<div class="tab"><b>أَخْتَبِرُ</b><span>أَخْتَبِرُ تَعَلُّمي</span></div>
+<div class="dash"><span class="lbl">النَّشاطُ الأَوَّلُ</span>
+<p>أَصْطادُ الأَسْماكَ الَّتي تَدُلُّ عَلى بِرّي بِوالِدَيَّ: <button class="say" data-id="a-7" data-say="أَصْطادُ الأَسْماكَ الَّتي تَدُلُّ عَلى بِرّي بِوالِدَيَّ."></button></p>
+<img src="a-fish.jpg" alt="صياد وأسماك" style="width:75%;margin:auto">
+<div class="grid2 picks"><button class="pick" data-ok="1" style="padding:.4em;font-weight:700">أُساعِدُهُما<span class="mark">✓</span></button><button class="pick" data-why="الْمُخالَفَةُ لَيْسَتْ بِرًّا" style="padding:.4em;font-weight:700">أُخالِفُهُما<span class="mark">✗</span></button><button class="pick" data-ok="1" style="padding:.4em;font-weight:700">أَدْعو لَهُما<span class="mark">✓</span></button><button class="pick" data-why="الإِزْعاجُ لَيْسَ بِرًّا" style="padding:.4em;font-weight:700">أُزْعِجُهُما<span class="mark">✗</span></button></div></div>
+</div></section>
+<section data-title="النشاط الثاني"><div class="pgin">
+<div class="dash"><span class="lbl">النَّشاطُ الثّاني</span>
+<p>أَنْصَحُ أَحْمَدَ وَمَرْيَمَ شَفَوِيًّا: <button class="say" data-id="a-8" data-say="أَنْصَحُ أَحْمَدَ وَمَرْيَمَ شَفَوِيًّا في الصّورَتَيْنِ الآتِيَتَيْنِ."></button></p>
+<div class="grid2"><div><img src="a-rude.jpg" alt="أحمد يتكلم مع أبيه بغضب"><p>أَقولُ لِأَحْمَدَ: </p><button class="btn ora reveal">اعرف الإجابة</button><div class="ans">تَكَلَّمْ مَعَ أَبيكَ بِأَدَبٍ وَاحْتِرامٍ.</div></div>
+<div><img src="a-tablet.jpg" alt="مريم منشغلة عن أمها"><p>أَقولُ لِمَرْيَمَ: </p><button class="btn ora reveal">اعرف الإجابة</button><div class="ans">اتْرُكي الْجِهازَ وَساعِدي أُمَّكِ.</div></div></div></div>
+<div class="dash place"><span class="lbl">النَّشاطُ الثّالِثُ</span>
+<p>أُكْمِلُ: أَحَقُّ النّاسِ بِحُسْنِ صَحابَتي:</p>
+<div class="row"><button class="chip" data-k="o">أُمّي</button></div>
+<p style="text-align:center;font-weight:700">أُمّي ثُمَّ أُمّي ثُمَّ <span class="slot" data-k="o">؟</span> ثُمَّ أَبي</p></div>
+</div></section>
+<section class="cover backc" data-title="أحسنت"><div class="orn"></div><div class="pgin">
+ <h1>أُحِبُّ والِدَيَّ!</h1><p>أُمّي ثُمَّ أُمّي ثُمَّ أُمّي ثُمَّ أَبي</p>
+ <a class="btn ora" href="g1-islamic-atee.html">الدرس التالي: أطيع أمي وأبي</a>
+ <a class="btn" href="subject.html#g1-islamic-t1">العودة إلى كتاب المادة</a>
+</div></section>
+</template>
+
+<script>window.DL='g1-islamic-ahaqq-offline.html';window.DLNAME='أحق الناس.html';window.CRUMBS=[['grade.html#g1','الصف الأول'],['subject.html#g1-islamic-t1','التربية الإسلامية – الفصل الأول'],['','أحق الناس']];</script>
+<script src="app.js"></script>
+</body></html>

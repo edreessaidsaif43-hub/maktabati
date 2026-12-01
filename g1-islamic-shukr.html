@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>شكرا يا رب</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css"></head>
+<body>
+<header class="top"></header>
+<main class="stage"><div class="scene"><div class="book" id="book" aria-live="polite"></div></div><div class="ctrl" id="ctrl"></div><div class="toc" id="toc"></div></main>
+
+<template id="pages">
+<section class="cover" data-title="الغلاف"><div class="orn"></div><div class="pgin">
+ <span class="kicker">الدَّرْسُ السّادِسُ</span><h1>شُكْرًا يا رَبِّ</h1>
+ <img src="s2-family.jpg" alt="أسرة أحمد">
+ <p>اِقْلِبِ الصَّفْحَةَ لِنَبْدَأَ <button class="say" data-id="k-cover" data-say="الدَّرْسُ السّادِسُ: شُكْرًا يا رَبِّ."></button></p>
+</div></section>
+<section data-title="أستمع وأستنتج"><div class="pgin">
+<div class="tab"><b>الدَّرْسُ<br>السّادِسُ</b><span>شُكْرًا يا رَبِّ</span></div>
+<h3>أَسْتَمِعُ وَأَسْتَنْتِجُ</h3>
+<img src="s2-family.jpg" alt="أسرة أحمد في البيت الجديد" style="width:80%;margin:auto">
+<p>بَعْدَ أَنِ اسْتَقَرَّتْ أُسْرَةُ أَحْمَدَ في بَيْتِها الْجَديدِ، وَانْتَهَتْ مِنْ تَنْظيفِهِ وَتَرْتيبِهِ، جَلَسوا لِتَناوُلِ الْقَهْوَةِ وَالْحَلْوى الْعُمانِيَّةِ، فَدارَ بَيْنَهُمُ الْحِوارُ التّالي: <button class="say" data-id="k-1" data-say="بَعْدَ أَنِ اسْتَقَرَّتْ أُسْرَةُ أَحْمَدَ في بَيْتِها الْجَديدِ، وَانْتَهَتْ مِنْ تَنْظيفِهِ وَتَرْتيبِهِ، جَلَسوا لِتَناوُلِ الْقَهْوَةِ وَالْحَلْوى الْعُمانِيَّةِ، فَدارَ بَيْنَهُمُ الْحِوارُ التّالي."></button></p>
+</div></section>
+<section data-title="الحوار"><div class="pgin">
+<p><span class="who">أَحْمَدُ</span>شُكْرًا لَكَ يا أَبي لِأَنَّكَ بَنَيْتَ لَنا هَذا الْبَيْتَ الْجَميلَ الْواسِعَ. <button class="say" data-id="k-2" data-voice="Puck" data-say="شُكْرًا لَكَ يا أَبي، لِأَنَّكَ بَنَيْتَ لَنا هَذا الْبَيْتَ الْجَميلَ الْواسِعَ."></button></p>
+<p><span class="who" style="background:var(--mag)">الأَبُ</span>بَلْ نَشْكُرُ اللَّهَ تَعالى يا بُنَيَّ، فَهُوَ الَّذي رَزَقَنا الْمالَ، وَلَوْلا فَضْلُهُ عَلَيْنا وَتَوْفيقُهُ لَنا لَما بَنَيْنا هَذا الْبَيْتَ. <button class="say" data-id="k-3" data-voice="Charon" data-say="بَلْ نَشْكُرُ اللَّهَ تَعالى يا بُنَيَّ، فَهُوَ الَّذي رَزَقَنا الْمالَ، وَلَوْلا فَضْلُهُ عَلَيْنا وَتَوْفيقُهُ لَنا لَما بَنَيْنا هَذا الْبَيْتَ."></button></p>
+<p><span class="who">أَحْمَدُ</span>الْحَمْدُ وَالشُّكْرُ لِلَّهِ تَعالى. <button class="say" data-id="k-4" data-voice="Puck" data-say="الْحَمْدُ وَالشُّكْرُ لِلَّهِ تَعالى."></button></p>
+<p><span class="who" style="background:var(--ora)">الأُمُّ</span>اللَّهُمَّ لَكَ الْحَمْدُ وَلَكَ الشُّكْرُ عَلى نِعَمِكَ الْكَثيرَةِ الَّتي لا تُحْصى. <button class="say" data-id="k-5" data-voice="Aoede" data-say="اللَّهُمَّ لَكَ الْحَمْدُ، وَلَكَ الشُّكْرُ عَلى نِعَمِكَ الْكَثيرَةِ الَّتي لا تُحْصى."></button></p>
+</div></section>
+<section data-title="أستنتج"><div class="pgin">
+<h3>أَسْتَنْتِجُ</h3>
+<div class="dash place">
+<div class="row" style="margin-bottom:.5em"><button class="chip" data-k="h">الْحَمْدُ لِلَّهِ</button><button class="chip" data-k="r">رَزَقَني</button></div>
+<p>• أَشْكُرُ اللَّهَ ← لِأَنَّهُ خَلَقَني وَ<span class="slot" data-k="r">؟</span> نِعَمًا كَثيرَةً.</p>
+<p>• أُعَبِّرُ عَنْ شُكْري لِلَّهِ ← بِاللَّفْظِ فَأَقولُ: <span class="slot" data-k="h">؟</span></p></div>
+<p style="text-align:center"><button class="say" data-id="k-6" data-say="أَشْكُرُ اللَّهَ لِأَنَّهُ خَلَقَني وَرَزَقَني نِعَمًا كَثيرَةً، وَأُعَبِّرُ عَنْ شُكْري لِلَّهِ بِاللَّفْظِ فَأَقولُ: الْحَمْدُ لِلَّهِ."></button></p>
+</div></section>
+<section data-title="أتعلم وأطبق"><div class="pgin">
+<h3>أَتَعَلَّمُ وَأُطَبِّقُ</h3>
+<p>أَصِلُ بَيْنَ النِّعْمَةِ وَمَظْهَرِ شُكْرِها: اخْتَرِ الصّورَةَ، ثُمَّ ضَعْها تَحْتَ النِّعْمَةِ. <button class="say" data-id="k-7" data-say="أَصِلُ بَيْنَ النِّعْمَةِ وَمَظْهَرِ شُكْرِها."></button></p>
+<div class="place">
+<div class="row"><button class="chip pic" data-k="c"><img src="s2-charity.jpg" alt="">أَتَصَدَّقُ</button><button class="chip pic" data-k="a"><img src="s2-car.jpg" alt="">أُساعِدُ النّاسَ</button><button class="chip pic" data-k="b"><img src="s2-teach.jpg" alt="">أُعَلِّمُ غَيْري</button></div>
+<div class="grid3" style="margin-top:.5em">
+<div><img src="s2-strong.jpg" alt="أنا قوي"><span class="slot" data-k="a" style="width:100%">؟</span></div>
+<div><img src="s2-rich.jpg" alt="أنا غني"><span class="slot" data-k="c" style="width:100%">؟</span></div>
+<div><img src="s2-scholar.jpg" alt="أنا عالمة"><span class="slot" data-k="b" style="width:100%">؟</span></div></div></div>
+</div></section>
+<section data-title="أتعاون مع زملائي"><div class="pgin">
+<h3>أَتَعاوَنُ مَعَ زُمَلائي</h3>
+<p>نَتَأَمَّلُ نِعَمَ اللَّهِ الْوارِدَةَ في الشَّكْلِ، ثُمَّ نَخْتارُ إِحْداها وَنَتَحَدَّثُ عَنْها أَمامَ زُمَلائِنا في الصَّفِّ. <button class="say" data-id="k-8" data-say="نَتَأَمَّلُ نِعَمَ اللَّهِ الْوارِدَةَ في الشَّكْلِ، ثُمَّ نَخْتارُ إِحْداها، وَنَتَحَدَّثُ عَنْها أَمامَ زُمَلائِنا في الصَّفِّ."></button></p>
+<img src="s2-blessings.jpg" alt="نعم الله: الفواكه والعين والماء والسيارة واليد والأسرة">
+</div></section>
+<section data-title="أختبر تعلمي"><div class="pgin">
+<div class="tab"><b>أَخْتَبِرُ</b><span>أَخْتَبِرُ تَعَلُّمي</span></div>
+<div class="dash place"><span class="lbl">النَّشاطُ الأَوَّلُ</span>
+<p>أُكْمِلُ الْفَراغَ بِالْكَلِمَةِ الْمُناسِبَةِ: <button class="say" data-id="k-9" data-say="أُكْمِلُ الْفَراغَ بِوَضْعِ الْكَلِماتِ الْمُناسِبَةِ في أَماكِنِها الصَّحيحَةِ."></button></p>
+<div class="row"><button class="chip" data-k="f">الْفِعْلِ</button><button class="chip" data-k="s">شُكْرًا</button><button class="chip" data-k="h">الْحَمْدُ لِلَّهِ</button></div>
+<p>١. عِنْدَما يُساعِدُني زَميلي في فَهْمِ الدَّرْسِ أَقولُ لَهُ: <span class="slot" data-k="s">؟</span></p>
+<p>٢. عِنْدَما أَتَفَوَّقُ في دِراسَتي أَنْسُبُ الْفَضْلَ لِلَّهِ أَوَّلًا فَأَقولُ: <span class="slot" data-k="h">؟</span></p>
+<p>٣. أَشْكُرُ اللَّهَ تَعالى عَلى نِعَمِهِ بِالْقَوْلِ وَ<span class="slot" data-k="f">؟</span></p></div>
+</div></section>
+<section data-title="النشاط الثاني"><div class="pgin">
+<div class="dash"><span class="lbl">النَّشاطُ الثّاني</span>
+<p>الْمِسِ السُّلوكَ الصَّحيحَ الَّذي يُمَثِّلُ شُكْرَ اللَّهِ عَلى نِعَمِهِ: <button class="say" data-id="k-10" data-say="الْمِسِ السُّلوكَ الصَّحيحَ الَّذي يُمَثِّلُ شُكْرَ اللَّهِ عَلى نِعَمِهِ."></button></p>
+<div class="grid2 picks"><button class="pick" data-ok="1"><img src="s2-give.jpg" alt="بنت تقدم طعاما"><span class="mark">✓</span></button><button class="pick" data-why="الشِّجارُ لا يُرْضي اللَّهَ"><img src="s2-fight.jpg" alt="ولدان يتشاجران"><span class="mark">✗</span></button><button class="pick" data-why="السُّخْرِيَةُ مِنَ الآخَرينَ لَيْسَتْ شُكْرًا"><img src="s2-mock.jpg" alt="بنت تسخر من زميلتها"><span class="mark">✗</span></button><button class="pick" data-ok="1"><img src="s2-pray.jpg" alt="ولد يدعو"><span class="mark">✓</span></button></div></div>
+</div></section>
+<section data-title="أذكاري"><div class="pgin">
+<h3>أَذْكاري</h3>
+<p>عِنْدَما أَسْتَيْقِظُ مِنْ نَوْمي أَشْكُرُ اللَّهَ الَّذي وَهَبَني الْحَياةَ فَأَقولُ:</p>
+<img src="s2-wake.jpg" alt="ولد يستيقظ ويدعو">
+<div class="box ora" style="text-align:center;font-weight:700;font-size:1.15em">الْحَمْدُ لِلَّهِ الَّذي أَحْيانا بَعْدَما أَماتَنا وَإِلَيْهِ النُّشورُ. <button class="say" data-id="k-11" data-say="الْحَمْدُ لِلَّهِ الَّذي أَحْيانا بَعْدَما أَماتَنا، وَإِلَيْهِ النُّشورُ."></button></div>
+<p style="text-align:center"><button class="btn" data-memo>أخفِ كلمة</button></p><p class="memo" style="text-align:center;font-weight:700">الْحَمْدُ لِلَّهِ الَّذي أَحْيانا بَعْدَما أَماتَنا وَإِلَيْهِ النُّشورُ</p>
+</div></section>
+<section class="cover backc" data-title="أحسنت"><div class="orn"></div><div class="pgin">
+ <h1>شُكْرًا يا رَبِّ!</h1><p>أَشْكُرُ اللَّهَ بِالْقَوْلِ وَالْفِعْلِ</p>
+ <a class="btn ora" href="g1-islamic-uhibbu.html">الدرس التالي: أحب الله ربي</a>
+ <a class="btn" href="subject.html#g1-islamic-t1">العودة إلى كتاب المادة</a>
+</div></section>
+</template>
+
+<script>window.DL='g1-islamic-shukr-offline.html';window.DLNAME='شكرا يا رب.html';window.CRUMBS=[['grade.html#g1','الصف الأول'],['subject.html#g1-islamic-t1','التربية الإسلامية – الفصل الأول'],['','شكرا يا رب']];</script>
+<script src="app.js"></script>
+</body></html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>رسولي محمد</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css"></head>
+<body>
+<header class="top"></header>
+<main class="stage"><div class="scene"><div class="book" id="book" aria-live="polite"></div></div><div class="ctrl" id="ctrl"></div><div class="toc" id="toc"></div></main>
+
+<template id="pages">
+<section class="cover" data-title="الغلاف"><div class="orn"></div><div class="pgin">
+ <span class="kicker">الْوَحْدَةُ الثّانِيَةُ · الدَّرْسُ السّادِسُ</span><h1>رَسولي مُحَمَّدٌ ﷺ</h1>
+ <img src="r-nasab.jpg" alt="نسب الرسول">
+ <p>اِقْلِبِ الصَّفْحَةَ لِنَبْدَأَ <button class="say" data-id="r-cover" data-say="الدَّرْسُ السّادِسُ: رَسولي مُحَمَّدٌ صَلّى اللَّهُ عَلَيْهِ وَسَلَّمَ."></button></p>
+</div></section>
+<section data-title="أتعرف نسب رسولي"><div class="pgin">
+<div class="tab"><b>الدَّرْسُ<br>السّادِسُ</b><span>رَسولي مُحَمَّدٌ ﷺ</span></div>
+<h3>أَتَعَرَّفُ نَسَبَ رَسولي مُحَمَّدٍ ﷺ</h3>
+<img src="r-nasab.jpg" alt="نسب الرسول: اسمه محمد، أبوه عبد الله، جده عبد المطلب، أمه آمنة، قبيلته قريش" style="width:80%;margin:auto">
+<div class="grid2"><div class="box"><b>اسْمُهُ:</b> مُحَمَّدٌ ﷺ</div><div class="box"><b>أَبوهُ:</b> عَبْدُ اللَّهِ</div><div class="box"><b>جَدُّهُ:</b> عَبْدُ الْمُطَّلِبِ</div><div class="box"><b>أُمُّهُ:</b> آمِنَةُ</div><div class="box pink" style="grid-column:1/-1;text-align:center"><b>قَبيلَتُهُ:</b> قُرَيْشٌ</div></div>
+<p style="text-align:center"><button class="say" data-id="r-1" data-say="اسْمُهُ: مُحَمَّدٌ صَلّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَأَبوهُ: عَبْدُ اللَّهِ، وَجَدُّهُ: عَبْدُ الْمُطَّلِبِ، وَأُمُّهُ: آمِنَةُ، وَقَبيلَتُهُ: قُرَيْشٌ."></button></p>
+</div></section>
+<section data-title="أفكر وأطبق"><div class="pgin">
+<h3>أُفَكِّرُ وَأُطَبِّقُ</h3>
+<p>عِنْدَما أَسْمَعُ أَحَدًا يَذْكُرُ رَسولي مُحَمَّدًا أَقولُ: <button class="say" data-id="r-2" data-say="عِنْدَما أَسْمَعُ أَحَدًا يَذْكُرُ رَسولي مُحَمَّدًا أَقولُ: صَلّى اللَّهُ عَلَيْهِ وَسَلَّمَ."></button></p>
+<div class="quiz row"><button class="opt">رَضِيَ اللَّهُ عَنْهُ</button><button class="opt" data-ok="1">صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ</button><button class="opt">جَلَّ جَلالُهُ</button></div>
+<div class="dash place"><b>أَتَعَرَّفُ أُسْرَةَ رَسولي مُحَمَّدٍ ﷺ:</b>
+<div class="row"><button class="chip" data-k="j">جَدُّهُ</button><button class="chip" data-k="o">أُمُّهُ</button><button class="chip" data-k="q">قَبيلَتُهُ</button><button class="chip" data-k="a">أَبوهُ</button></div>
+<div class="grid2" style="margin-top:.4em;align-items:center"><b>عَبْدُ اللَّهِ</b><span class="slot" data-k="a">؟</span><b>آمِنَةُ</b><span class="slot" data-k="o">؟</span><b>عَبْدُ الْمُطَّلِبِ</b><span class="slot" data-k="j">؟</span><b>قُرَيْشٌ</b><span class="slot" data-k="q">؟</span></div></div>
+</div></section>
+<section data-title="أتعاون مع زملائي"><div class="pgin">
+<h3>أَتَعاوَنُ مَعَ زُمَلائي</h3>
+<p>نُرَتِّبُ بِطاقاتِ نَسَبِ الرَّسولِ الْكَريمِ ﷺ: <button class="say" data-id="r-3" data-say="أُصَمِّمُ مَعَ زُمَلائي بِطاقاتٍ مَكْتوبًا عَلَيْها نَسَبُ الرَّسولِ الْكَريمِ صَلّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَنَلْعَبُ لُعْبَةَ التَّرْتيبِ لِهَذِهِ الْبِطاقاتِ."></button></p>
+<div class="dash order" data-ans="مُحَمَّدُ|بْنُ عَبْدِ اللَّهِ|بْنِ عَبْدِ الْمُطَّلِبِ"><b>رَتِّبِ الْبِطاقاتِ:</b>
+<p class="wout" style="min-height:1.8em;font-size:1.3em;font-weight:700;text-align:center;border-bottom:2px solid #7cc6d4"></p>
+<div class="row wbank"><button class="wchip w">بْنِ عَبْدِ الْمُطَّلِبِ</button><button class="wchip w">مُحَمَّدُ</button><button class="wchip w">بْنُ عَبْدِ اللَّهِ</button></div></div>
+</div></section>
+<section data-title="أختبر تعلمي"><div class="pgin">
+<div class="tab"><b>أَخْتَبِرُ</b><span>أَخْتَبِرُ تَعَلُّمي</span></div>
+<div class="dash"><span class="lbl">النَّشاطُ الأَوَّلُ</span>
+<p>• والِدُ النَّبِيِّ ﷺ هُوَ: </p>
+<div class="quiz row"><button class="opt" data-ok="1">عَبْدُ اللَّهِ</button><button class="opt">عَبْدُ الْمُطَّلِبِ</button></div>
+<p>• والِدَةُ النَّبِيِّ ﷺ هِيَ: </p>
+<div class="quiz row"><button class="opt" data-ok="1">آمِنَةُ</button><button class="opt">خَديجَةُ</button></div></div>
+<div class="dash"><span class="lbl">النَّشاطُ الثّاني</span>
+<p>أَكْتُبُ اسْمي وَاسْمَ أَبي وَاسْمَ جَدّي عَلى الأَوْراقِ، كَما في نَسَبِ رَسولي ﷺ: مُحَمَّدٌ، عَبْدُ اللَّهِ، عَبْدُ الْمُطَّلِبِ.</p>
+<div class="leafs"><label><input aria-label="اسمي" placeholder="اسْمي">اسْمي</label><label><input aria-label="اسم أبي" placeholder="أَبي">اسْمُ أَبي</label><label><input aria-label="اسم جدي" placeholder="جَدّي">اسْمُ جَدّي</label></div></div>
+</div></section>
+<section data-title="أنشد"><div class="pgin">
+<h3>أُنْشِدُ</h3>
+<img src="r-nasheed.jpg" alt="نشيد رسولنا محمد، شعر عارف الشيخ الحسن">
+<p class="src">النشيد كما في الكتاب المدرسي. ينشده المعلم مع الطلاب.</p>
+</div></section>
+<section class="cover backc" data-title="أحسنت"><div class="orn"></div><div class="pgin">
+ <h1>أُحِبُّ رَسولي ﷺ!</h1><p>مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ عَبْدِ الْمُطَّلِبِ، مِنْ قُرَيْشٍ</p>
+ <a class="btn ora" href="subject.html#g1-islamic-t1">أنهيتَ الكتاب! العودة إلى المحتويات</a>
+ <a class="btn" href="subject.html#g1-islamic-t1">العودة إلى كتاب المادة</a>
+</div></section>
+</template>
+
+<script>window.DL='g1-islamic-rasul-offline.html';window.DLNAME='رسولي محمد.html';window.CRUMBS=[['grade.html#g1','الصف الأول'],['subject.html#g1-islamic-t1','التربية الإسلامية – الفصل الأول'],['','رسولي محمد']];</script>
+<script src="app.js"></script>
+</body></html>
