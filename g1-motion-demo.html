@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>نموذج: صور الكتاب المتحركة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@500;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#24324a;--mag:#c2185b;--teal:#0f8b8d;--ora:#f39c12;--bg:#fdf6ec;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Naskh Arabic","Baloo Bhaijaan 2",sans-serif}
+header{background:linear-gradient(90deg,#0f8b8d,#2a6fdb);color:#fff;padding:14px 18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header h1{font-family:"Baloo Bhaijaan 2";font-size:1.4rem;margin:0}
+header a{color:#fff;opacity:.9;margin-inline-start:auto;text-decoration:none;font-size:.95rem}
+main{max-width:1000px;margin:0 auto;padding:16px}
+.card{background:var(--card);border-radius:22px;box-shadow:0 8px 28px rgba(36,50,74,.12);padding:16px;margin-bottom:22px}
+.card h2{font-family:"Baloo Bhaijaan 2";margin:0 0 4px;font-size:1.35rem}
+.card .sub{margin:0 0 12px;color:#5b6b85;font-size:.95rem}
+.tag{display:inline-block;background:#fff3d6;color:#a65f00;border-radius:999px;padding:2px 10px;font-size:.8rem;margin-inline-end:6px}
+
+/* ---------- story stage ---------- */
+.stage{position:relative;width:100%;aspect-ratio:1154/720;overflow:hidden;border-radius:16px;background:#cfe7f3;touch-action:manipulation}
+.cam{position:absolute;inset:0;transform-origin:0 0;transition:transform 1.6s cubic-bezier(.45,.05,.25,1)}
+.cam img.bg{position:absolute;inset:0;width:100%;height:100%;display:block;user-select:none;-webkit-user-drag:none}
+.chr{position:absolute;inset:0;pointer-events:none;transition:filter .4s}
+.chr img{position:absolute;inset:0;width:100%;height:100%}
+.chr.on{filter:drop-shadow(0 0 6px #fff) drop-shadow(0 0 14px rgba(255,200,40,.95));z-index:3}
+.chr.on img{animation:bob 1s ease-in-out infinite}
+.chr.hop img{animation:hop .55s ease-out 2}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-1.2%)}}
+@keyframes hop{0%{transform:translateY(0) scale(1)}40%{transform:translateY(-3%) scale(1.03)}100%{transform:translateY(0) scale(1)}}
+.hot{position:absolute;border-radius:50%;cursor:pointer;z-index:5}
+.hot::after{content:"";position:absolute;inset:30% 30%;border-radius:50%;border:3px solid rgba(255,255,255,.95);box-shadow:0 0 0 0 rgba(255,193,7,.8);animation:ping 1.6s infinite;opacity:0;transition:opacity .3s}
+.stage.explore .hot::after{opacity:1}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(255,193,7,.8)}100%{box-shadow:0 0 0 18px rgba(255,193,7,0)}}
+.bubble{position:absolute;z-index:6;background:#fff;color:var(--ink);font-weight:700;padding:6px 14px;border-radius:16px;box-shadow:0 4px 14px rgba(0,0,0,.2);font-size:clamp(14px,2.4vw,22px);transform:translate(50%,-110%) scale(.6);opacity:0;transition:.25s;pointer-events:none;white-space:nowrap}
+.bubble.show{opacity:1;transform:translate(50%,-120%) scale(1)}
+.bubble::after{content:"";position:absolute;bottom:-8px;right:calc(50% - 8px);border:8px solid transparent;border-top-color:#fff;border-bottom:0}
+.sparkle{position:absolute;z-index:4;font-size:clamp(16px,3vw,30px);pointer-events:none;animation:fly 1.6s ease-out forwards}
+@keyframes fly{0%{opacity:0;transform:translateY(0) scale(.5)}20%{opacity:1}100%{opacity:0;transform:translateY(-120%) scale(1.2)}}
+.subs{margin-top:10px;background:#fffaf0;border:2px dashed #f2c46d;border-radius:14px;padding:10px 14px;font-size:clamp(17px,2.6vw,24px);line-height:2;min-height:3.2em}
+.subs span{transition:.3s;border-radius:8px;padding:0 3px}
+.subs span.now{background:#ffe08a;color:#7a2c00}
+.subs span.done{color:#8a96aa}
+.ctrls{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;align-items:center}
+.btn{font-family:inherit;font-weight:700;font-size:1rem;border:0;border-radius:999px;padding:10px 18px;cursor:pointer;background:var(--teal);color:#fff;box-shadow:0 4px 0 #0a6062}
+.btn:active{transform:translateY(2px);box-shadow:0 2px 0 #0a6062}
+.btn.ora{background:var(--ora);box-shadow:0 4px 0 #b86f00}
+.btn.ghost{background:#eef3fb;color:var(--ink);box-shadow:0 4px 0 #cdd8ea}
+.hint{color:#5b6b85;font-size:.95rem}
+
+/* ---------- experiment ---------- */
+.lab{position:relative;width:100%;max-width:640px;margin:0 auto;aspect-ratio:508/434;border-radius:16px;overflow:hidden;background:#e3f1d8}
+.lab img.bg{position:absolute;inset:0;width:100%;height:100%}
+.lab .boy{position:absolute;inset:0;z-index:4;transition:opacity .7s}
+.lab .boy img{position:absolute;inset:0;width:100%;height:100%;clip-path:inset(0 0 28.8% 0)}
+.lab.away .boy{opacity:0}
+.lab svg.plants{position:absolute;inset:0;width:100%;height:100%;z-index:3}
+#cbox{transition:transform 1.3s cubic-bezier(.5,0,.3,1.25),opacity .3s;opacity:0}
+.lab.boxin #cbox{opacity:1}
+.lab.boxdown #cbox{transform:translate(-2px,96px)}
+.lab.boxup #cbox{transform:translate(-78px,-18px) rotate(-18deg)}
+.lab .sun{position:absolute;top:3%;left:3%;font-size:clamp(30px,7vw,56px);z-index:5;animation:spin 8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.lab .rays{position:absolute;inset:0;z-index:2;background:linear-gradient(200deg,rgba(255,228,120,0) 25%,rgba(255,226,110,.45) 50%,rgba(255,228,120,0) 72%);opacity:0;transition:opacity .8s}
+.lab.lit .rays{opacity:1}
+.lab .day{position:absolute;top:3%;right:3%;z-index:6;background:#fff;border-radius:12px;padding:4px 12px;font-weight:800;box-shadow:0 3px 10px rgba(0,0,0,.15)}
+.lab .boxhot{position:absolute;z-index:7;cursor:pointer;left:18%;top:52%;width:26%;height:40%;display:none;border-radius:16px;animation:pulse 1.2s infinite}
+.lab.ready .boxhot{display:block}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(243,156,18,.7)}50%{box-shadow:0 0 0 10px rgba(243,156,18,0)}}
+.slider{display:flex;align-items:center;gap:12px;max-width:640px;margin:12px auto 0}
+.slider input{flex:1;accent-color:var(--teal);height:28px}
+.steps{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:12px}
+.steps b{background:#eef3fb;border-radius:999px;padding:4px 12px;font-size:.9rem;color:#5b6b85}
+.steps b.on{background:var(--teal);color:#fff}
+.quiz{display:none;max-width:640px;margin:14px auto 0;text-align:center}
+.quiz.show{display:block}
+.quiz .opts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:8px}
+.quiz .opt{font-family:inherit;font-size:1.05rem;font-weight:700;border:3px solid #dbe4f3;background:#fff;border-radius:16px;padding:10px 16px;cursor:pointer}
+.quiz .opt.ok{border-color:#2e9e5b;background:#e9f9ef}
+.quiz .opt.no{border-color:#e05a5a;background:#fdeeee;animation:shake .4s}
+@keyframes shake{25%{transform:translateX(6px)}75%{transform:translateX(-6px)}}
+.result{display:none;margin-top:10px;background:#e9f9ef;border-radius:14px;padding:10px 14px;font-weight:700;font-size:1.1rem}
+.result.show{display:block}
+footer{text-align:center;color:#8a96aa;font-size:.85rem;padding:10px 0 24px}
+@media (prefers-reduced-motion:reduce){.cam{transition:none}.chr.on img,.sun{animation:none}}
+</style>
+</head>
+<body>
+<header>
+  <h1>✨ نموذج: صور الكتاب تتحرك</h1>
+  <a href="index.html">← المكتبة</a>
+</header>
+<main>
+
+<!-- ================= STORY ================= -->
+<section class="card">
+  <span class="tag">أحبّ لغتي · حرف الباء</span><span class="tag">صورة الكتاب نفسها</span>
+  <h2>قصة «بيتٌ كبيرٌ» 🏠</h2>
+  <p class="sub">اضغط «شغّل القصة»: تتحرك الكاميرا على صورة الكتاب وتضيء كل شخصية عند ذكرها. بعد القصة المس الشخصيات لتتعرّف عليها.</p>
+
+  <div class="stage" id="stage">
+    <div class="cam" id="cam">
+      <img class="bg" src="mv-bait.jpg" alt="صورة القصة من الكتاب: أسرة بدر أمام البيت الكبير">
+      <!-- character layers (same picture, clipped around each person) -->
+      <div class="chr" data-c="mom"><img src="mv-bait.jpg" alt="" style="clip-path:ellipse(11% 27% at 18.5% 64%)"></div>
+      <div class="chr" data-c="grandma"><img src="mv-bait.jpg" alt="" style="clip-path:ellipse(10.5% 27% at 35.5% 61%)"></div>
+      <div class="chr" data-c="grandpa"><img src="mv-bait.jpg" alt="" style="clip-path:ellipse(12% 31% at 59% 59%)"></div>
+      <div class="chr" data-c="dad"><img src="mv-bait.jpg" alt="" style="clip-path:ellipse(11.5% 30% at 87% 63%)"></div>
+      <div class="chr" data-c="badr"><img src="mv-bait.jpg" alt="" style="clip-path:ellipse(5% 13% at 58.2% 70.5%)"></div>
+      <div class="chr" data-c="abeer"><img src="mv-bait.jpg" alt="" style="clip-path:ellipse(6% 18% at 76% 77%)"></div>
+    </div>
+    <!-- tap targets (outside camera, positioned in % of stage) -->
+    <div class="hot" data-c="mom" style="left:8%;top:40%;width:21%;height:50%"></div>
+    <div class="hot" data-c="grandma" style="left:26%;top:36%;width:19%;height:50%"></div>
+    <div class="hot" data-c="grandpa" style="left:48%;top:28%;width:22%;height:36%"></div>
+    <div class="hot" data-c="badr" style="left:53%;top:58%;width:10%;height:25%"></div>
+    <div class="hot" data-c="abeer" style="left:70%;top:60%;width:12%;height:34%"></div>
+    <div class="hot" data-c="dad" style="left:80%;top:34%;width:18%;height:56%"></div>
+    <div class="hot" data-c="house" style="left:62%;top:2%;width:36%;height:26%"></div>
+    <div class="bubble" id="bubble"></div>
+  </div>
+
+  <div class="subs" id="subs">
+    <span data-s="0">بَيْتٌ كَبيرٌ.</span>
+    <span data-s="1">يَعيشُ بَدْرٌ مَعَ أُخْتِهِ عَبيرَ في بَيْتٍ كَبيرٍ قُرْبَ البَحْرِ.</span>
+    <span data-s="2">يُحِبُّ بَدْرٌ أَباهُ وَأُمَّهُ،</span>
+    <span data-s="3">وَتُحِبُّ عَبيرُ جَدَّها وَجَدَّتَها.</span>
+    <span data-s="4">قالَ بَدْرٌ: نَحْنُ نُحِبُّ كُلَّ النّاسِ.</span>
+  </div>
+  <div class="ctrls">
+    <button class="btn ora" id="play">▶ شغّل القصة</button>
+    <button class="btn ghost" id="explore">👆 المس الشخصيات</button>
+    <span class="hint" id="shint"></span>
+  </div>
+  <audio id="storyAudio" src="v-ar-ba-1.mp3" preload="auto"></audio>
+</section>
+
+<!-- ================= EXPERIMENT ================= -->
+<section class="card">
+  <span class="tag">العلوم · النبات والضوء</span><span class="tag">تجربة تفاعلية</span>
+  <h2>تجربة علي: هل يحتاج النبات إلى الضوء؟ 🌱</h2>
+  <p class="sub">شاهد علي يغطي نبتة بالصندوق، ثم حرّك شريط الأيام وراقب النبتتين، وفي النهاية ارفع الصندوق.</p>
+
+  <div class="lab" id="lab">
+    <img class="bg" src="sg-ali-clean.jpg" alt="طاولة عليها نبتتان">
+    <div class="rays"></div>
+    <svg class="plants" viewBox="0 0 508 434" aria-hidden="true">
+      <ellipse cx="152" cy="330" rx="33" ry="7" fill="#5a3b1e"/>
+      <ellipse cx="279" cy="330" rx="33" ry="7" fill="#5a3b1e"/>
+      <g id="pL" transform="translate(152,329)"></g>
+      <g id="pR" transform="translate(279,329)"></g>
+      <g id="cbox" transform-origin="152 260">
+        <g transform="translate(97,160)">
+          <path d="M0 40 L55 18 L112 38 L57 62 Z" fill="#e0a64a" stroke="#8a5a14" stroke-width="2"/>
+          <path d="M0 40 L57 62 L57 148 L2 124 Z" fill="#c98a2c" stroke="#8a5a14" stroke-width="2"/>
+          <path d="M57 62 L112 38 L110 122 L57 148 Z" fill="#b77a22" stroke="#8a5a14" stroke-width="2"/>
+          <path d="M0 40 L-14 18 L44 0 L55 18 Z M112 38 L124 14 L70 -2 L55 18 Z" fill="#e6b25a" stroke="#8a5a14" stroke-width="2"/>
+        </g>
+      </g>
+    </svg>
+    <div class="boy"><img src="sg-ali.jpg" alt="علي يحمل الصندوق"></div>
+    <div class="sun">☀️</div>
+    <div class="day" id="dayLbl">اليوم ١</div>
+    <div class="boxhot" id="boxhot" title="ارفع الصندوق"></div>
+  </div>
+  <div class="steps" id="steps"><b>١ استمع</b><b>٢ غطِّ النبتة</b><b>٣ مرّت الأيام</b><b>٤ ارفع الصندوق</b><b>٥ ماذا تعلّمت؟</b></div>
+  <div class="slider"><span>📅</span><input type="range" id="days" min="1" max="7" value="1" disabled><span id="dnum">١</span></div>
+  <div class="ctrls" style="justify-content:center">
+    <button class="btn ora" id="labPlay">▶ ابدأ التجربة</button>
+    <span class="hint" id="lhint"></span>
+  </div>
+  <div class="quiz" id="quiz">
+    <b>أيُّ نبتة نمت أفضل؟</b>
+    <div class="opts">
+      <button class="opt" data-ok="0">🌱 التي كانت تحت الصندوق</button>
+      <button class="opt" data-ok="1">🌿 التي بقيت في الضوء</button>
+    </div>
+    <div class="result" id="res">✅ أحسنت! النباتات تحتاج إلى الضوء لتنمو.</div>
+  </div>
+  <audio id="labAudio" src="v-sc-g-3.mp3" preload="auto"></audio>
+  <audio id="labEnd" src="v-sc-g-5.mp3" preload="auto"></audio>
+</section>
+
+<footer>نموذج تجريبي — الصور من كتاب الطالب، والحركة والتفاعل مضافة فوقها.</footer>
+</main>
+
+<script>
+/* ================= helpers ================= */
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const arNum=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+function speak(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='ar-SA';u.rate=.9;speechSynthesis.speak(u)}catch(e){}}
+
+/* ================= STORY ================= */
+const W=1154,H=720,cam=$('#cam'),stage=$('#stage'),audio=$('#storyAudio');
+const NAMES={mom:'الأُمُّ',grandma:'الجَدَّةُ',grandpa:'الجَدُّ',dad:'الأَبُ',badr:'بَدْرٌ',abeer:'عَبيرُ',house:'البَيْتُ الكَبيرُ'};
+const POS={mom:[215,330],grandma:[410,300],grandpa:[680,230],dad:[1005,290],badr:[672,410],abeer:[877,440],house:[930,60]};
+// camera shots: [startSec, zoom, centerX, centerY, activeChars, sentenceIndex]
+const SHOTS=[
+ [0,   1.0, 577,360, [],                 0],
+ [2.1, 1.9, 760,520, ['badr','abeer'],   1],
+ [4.7, 1.45,900,250, [],                 1],
+ [7.5, 1.7,1000,450, ['dad'],            2],
+ [9.0, 1.7, 230,470, ['mom'],            2],
+ [10.6,1.6, 680,430, ['grandpa'],        3],
+ [12.2,1.6, 410,450, ['grandma'],        3],
+ [14.1,1.0, 577,360, ['mom','grandma','grandpa','dad','badr','abeer'],4]
+];
+function shoot(z,cx,cy){
+  // keep the zoomed picture inside the frame
+  const sw=stage.clientWidth, sh=stage.clientHeight, k=sw/W;
+  let tx=sw/2-cx*k*z, ty=sh/2-cy*k*z;
+  tx=Math.min(0,Math.max(sw-sw*z,tx)); ty=Math.min(0,Math.max(sh-sh*z,ty));
+  cam.style.transform=`translate(${tx}px,${ty}px) scale(${z})`;
+}
+function setActive(list){ $$('.chr').forEach(c=>c.classList.toggle('on',list.includes(c.dataset.c))) }
+function setSub(i){ $$('#subs span').forEach(s=>{const n=+s.dataset.s;s.classList.toggle('now',n===i);s.classList.toggle('done',n<i)}) }
+let cur=-1;
+function onTime(){
+  const t=audio.currentTime; let i=0;
+  for(let k=0;k<SHOTS.length;k++) if(t>=SHOTS[k][0]) i=k;
+  if(i!==cur){cur=i;const s=SHOTS[i];shoot(s[1],s[2],s[3]);setActive(s[4]);setSub(s[5]);
+    if(i===SHOTS.length-1) burst();}
+}
+function burst(){ ['💛','❤️','💚','💙','💜','🧡'].forEach((e,j)=>setTimeout(()=>{const s=document.createElement('div');s.className='sparkle';s.textContent=e;s.style.left=(10+j*15)+'%';s.style.top='55%';stage.appendChild(s);setTimeout(()=>s.remove(),1700)},j*180)) }
+audio.addEventListener('timeupdate',onTime);
+audio.addEventListener('ended',()=>{setActive([]);setSub(5);shoot(1,577,360);$('#play').textContent='↻ أعد القصة';startExplore()});
+$('#play').onclick=()=>{stage.classList.remove('explore');cur=-1;audio.currentTime=0;audio.play().catch(()=>{});$('#play').textContent='⏸ جارٍ السرد…';$('#shint').textContent=''};
+function startExplore(){stage.classList.add('explore');$('#shint').textContent='المس أي شخصية في الصورة 👆'}
+$('#explore').onclick=()=>{audio.pause();shoot(1,577,360);setActive([]);startExplore()};
+$$('.hot').forEach(h=>h.onclick=()=>{
+  const c=h.dataset.c, b=$('#bubble'), p=POS[c];
+  if(!stage.classList.contains('explore')) startExplore();
+  const layer=document.querySelector(`.chr[data-c="${c}"]`);
+  if(layer){layer.classList.remove('hop');void layer.offsetWidth;layer.classList.add('hop','on');setTimeout(()=>layer.classList.remove('on'),1400)}
+  b.textContent=NAMES[c];b.style.right=(100-p[0]/W*100)+'%';b.style.top=(p[1]/H*100)+'%';b.classList.add('show');
+  clearTimeout(b._t);b._t=setTimeout(()=>b.classList.remove('show'),1600);speak(NAMES[c]);
+});
+addEventListener('resize',()=>{if(cur>=0){const s=SHOTS[cur];shoot(s[1],s[2],s[3])}});
+
+/* ================= EXPERIMENT ================= */
+const lab=$('#lab'),la=$('#labAudio'),days=$('#days');
+function plant(g,h,lean,healthy){
+  const stem=healthy?'#3a8f34':'#cbbf6a', leaf=healthy?'#55b847':'#e2d68a', len=14+h*(healthy?78:38);
+  let s=`<g transform="rotate(${-lean})"><path d="M0 0 C 3 ${-len*.4} -3 ${-len*.7} 0 ${-len}" stroke="${stem}" stroke-width="${healthy?4:2.5}" fill="none" stroke-linecap="round"/>`;
+  const pairs=healthy?1+Math.round(h*3):1;
+  for(let i=0;i<pairs;i++){const y=-len*(pairs===1?.85:.35+i*.22),sz=healthy?9+h*5:6;
+    const dr=healthy?0:35;
+    s+=`<ellipse cx="${-sz}" cy="${y}" rx="${sz}" ry="${sz*.42}" fill="${leaf}" transform="rotate(${-20+dr} ${-sz} ${y})"/><ellipse cx="${sz}" cy="${y-4}" rx="${sz}" ry="${sz*.42}" fill="${leaf}" transform="rotate(${20+dr} ${sz} ${y-4})"/>`}
+  g.innerHTML=s+'</g>';
+}
+function render(d){
+  const h=(d-1)/6;
+  plant($('#pR'),h,h*20,true);
+  plant($('#pL'),h,-h*14,d<3);
+  $('#dayLbl').textContent='اليوم '+arNum(d);$('#dnum').textContent=arNum(d);
+}
+function step(n){$$('#steps b').forEach((b,i)=>b.classList.toggle('on',i===n))}
+render(1);step(-1);
+$('#labPlay').onclick=()=>{
+  lab.className='lab';render(1);days.value=1;days.disabled=true;
+  $('#quiz').classList.remove('show');$('#res').classList.remove('show');$$('.opt').forEach(o=>o.className='opt');
+  step(0);$('#lhint').textContent='استمع إلى سؤال علي…';la.currentTime=0;la.play().catch(()=>{});
+  $('#labPlay').textContent='↻ أعد التجربة';
+};
+la.addEventListener('timeupdate',()=>{
+  if(la.currentTime>7.3&&!lab.classList.contains('boxdown')){lab.classList.add('away','boxin');requestAnimationFrame(()=>requestAnimationFrame(()=>lab.classList.add('boxdown')));step(1)}
+});
+la.addEventListener('ended',()=>{lab.classList.add('lit');days.disabled=false;step(2);$('#lhint').textContent='حرّك شريط الأيام 📅 وراقب النبتتين'});
+days.oninput=()=>{render(+days.value);if(+days.value===7){lab.classList.add('ready');step(3);$('#lhint').textContent='الآن المس الصندوق لترفعه! 📦'}};
+$('#boxhot').onclick=()=>{lab.classList.remove('boxdown','ready');lab.classList.add('boxup');step(4);
+  $('#lhint').textContent='انظر! ما الفرق بين النبتتين؟';setTimeout(()=>$('#quiz').classList.add('show'),900)};
+$$('.opt').forEach(o=>o.onclick=()=>{
+  if(o.dataset.ok==='1'){o.classList.add('ok');$('#res').classList.add('show');const e=$('#labEnd');e.currentTime=0;e.play().catch(()=>{})}
+  else{o.classList.remove('no');void o.offsetWidth;o.classList.add('no');speak('حاوِلْ مَرَّةً أُخْرى')}
+});
+</script>
+</body>
+</html>
