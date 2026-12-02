@@ -160,4 +160,55 @@ document.addEventListener('click',e=>{const w=e.target.closest('.wbank .w');if(!
  if(w.textContent.trim()===words[k]){const s=document.createElement('span');s.textContent=words[k]+' ';out.appendChild(s);w.classList.add('used');beep(880,.12,'triangle');if(k+1===words.length){celebrate();PROG.done(box)}}else{w.classList.add('no');wrong();setTimeout(()=>w.classList.remove('no'),600)}});
 
 V.init();
+/* ---------- FX: livelier activities (stars, mascot, hints, drag & drop, reward) ---------- */
+(function(){if(!document.getElementById('pages'))return;
+const AR=n=>n.toLocaleString('ar-EG');let last=null,streak=0,miss=0,wrongIn=new Map();
+const LS=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){}};
+document.body.insertAdjacentHTML('beforeend','<div class="owl" id="owl" aria-hidden="true"><div class="ob" id="ob"></div><div class="oi">🦉</div></div><div class="reward" id="reward" role="dialog" aria-modal="true"></div>');
+let ot;function owl(txt,mood){const o=$('#owl');$('#ob').textContent=txt;o.className='owl show '+(mood||'');clearTimeout(ot);ot=setTimeout(()=>o.className='owl',2600)}
+function rect(el){const r=el.getBoundingClientRect();return{x:r.left+r.width/2,y:r.top+r.height/2}}
+function spark(el){if(!el)return;const p=rect(el);const s=document.createElement('div');s.className='spark';s.style.left=p.x+'px';s.style.top=p.y+'px';
+ for(let i=0;i<8;i++){const b=document.createElement('b');b.style.setProperty('--a',i*45+'deg');s.appendChild(b)}document.body.appendChild(s);setTimeout(()=>s.remove(),700)}
+function fly(el){const t=$('#prog');if(!el)return;const a=rect(el),b=t&&t.offsetParent?rect(t):{x:innerWidth-40,y:20};const s=document.createElement('div');s.className='flystar';s.textContent='⭐';
+ s.style.left=a.x+'px';s.style.top=a.y+'px';document.body.appendChild(s);requestAnimationFrame(()=>requestAnimationFrame(()=>{s.style.transform=`translate(${b.x-a.x}px,${b.y-a.y}px) scale(.6)`;s.style.opacity='.2'}));
+ setTimeout(()=>{s.remove();if(t){t.classList.remove('bump');void t.offsetWidth;t.classList.add('bump')}},850)}
+/* remember what was tapped, then react to the result */
+document.addEventListener('click',e=>{last=e.target.closest('.opt,.pick,.slot,.chip,.wbank .w,.trace span');
+ if(!last)return;const el=last;setTimeout(()=>{if(el.matches('.pick.ok,.slot.filled,.wbank .w.used'))spark(el)},0)},true);
+const _c=celebrate;celebrate=function(say){_c(say);const el=last;spark(el);fly(el);streak++;
+ const box=el&&el.closest('.quiz');if(box){$$('.opt',box).forEach(o=>{if(!o.dataset.ok)o.classList.add('dim')})}
+ if(streak>=3&&streak%3===0)owl(`🔥 ${AR(streak)} إجاباتٍ صحيحةٍ متتالية!`,'happy');else owl(['أحسنت! ⭐','رائع! 👏','ممتاز! 🌟','بطل! 💪'][Math.floor(Math.random()*4)],'happy')};
+const _w=wrong;wrong=function(){_w();streak=0;miss++;const el=last,act=el&&el.closest('[data-act]');if(!act)return;
+ const n=(wrongIn.get(act)||0)+1;wrongIn.set(act,n);if(n<2)return;owl('سأساعدك قليلًا 💡','think');let h=null;
+ if(act.matches('.quiz'))h=$('.opt[data-ok]',act);
+ else if(act.matches('.picks'))h=$$('.pick[data-ok]:not(.ok)',act)[0];
+ else if(act.matches('.place')){const c=$('.chip.sel',act)||el.closest('.chip');h=c&&$$('.slot:not(.filled)',act).find(s=>s.dataset.k===c.dataset.k)}
+ else if(act.matches('.order')){const w=act.dataset.ans.split('|')[$$('.wout span',act).length];h=$$('.wbank .w:not(.used)',act).find(x=>x.textContent.trim()===w)}
+ if(h){h.classList.remove('hintme');void h.offsetWidth;h.classList.add('hintme');setTimeout(()=>h.classList.remove('hintme'),2600)}};
+/* lesson reward */
+const _d=PROG.done.bind(PROG);PROG.done=function(el){const before=this.get().length;_d(el);const now=this.get().length;
+ if(now>before&&now===this.total)setTimeout(reward,1300)};
+function reward(){const st=miss<=2?3:miss<=6?2:1,stk=['🦁','🐬','🦋','🚀','🌈','🐢','🦜','🌟'][LID.length%8];
+ const prev=+LS('dh_s_'+LID)||0;if(st>prev)LS('dh_s_'+LID,st);
+ $('#reward').innerHTML=`<div class="rc"><div class="tro">🏆</div><h2>أنجزتَ كلَّ أنشطةِ الدرس!</h2><div class="rs">${[1,2,3].map(i=>`<span class="${i<=st?'on':''}" style="animation-delay:${.25*i}s">⭐</span>`).join('')}</div>
+ <p>ربحتَ ملصقًا جديدًا</p><div class="stk">${stk}</div><div class="rb"><button class="tbtn" id="rAgain">↻ أعِدِ الأنشطة</button><button class="tbtn pri" id="rClose">متابعة</button></div></div>`;
+ $('#reward').classList.add('show');_c(false);beep(1319,.4,'triangle',.1,.5);
+ $('#rClose').onclick=()=>$('#reward').classList.remove('show');
+ $('#rAgain').onclick=()=>{try{localStorage.removeItem('dh_p_'+LID)}catch(e){}location.reload()}}
+/* drag & drop (tap still works) */
+let dg=null,skip=null;
+document.addEventListener('pointerdown',e=>{const c=e.target.closest('.place .chip:not(.used),.wbank .w:not(.used)');if(!c||e.button>0)return;e.stopPropagation();dg={c,x:e.clientX,y:e.clientY,on:false}},true);
+document.addEventListener('pointermove',e=>{if(!dg)return;if(!dg.on){if(Math.hypot(e.clientX-dg.x,e.clientY-dg.y)<10)return;dg.on=true;
+  if(dg.c.matches('.chip')&&!dg.c.classList.contains('sel'))dg.c.click();const g=dg.c.cloneNode(true);g.classList.add('ghost');g.classList.remove('sel');document.body.appendChild(g);dg.g=g;dg.c.classList.add('lift')}
+ dg.g.style.left=e.clientX+'px';dg.g.style.top=e.clientY+'px';e.preventDefault();
+ $$('.dropok').forEach(x=>x.classList.remove('dropok'));dg.g.hidden=true;const u=document.elementFromPoint(e.clientX,e.clientY);dg.g.hidden=false;
+ const t=u&&(u.closest('.slot:not(.filled)')||u.closest('.wout'));if(t)t.classList.add('dropok')},{passive:false});
+function endDrag(e){if(!dg)return;const d=dg;dg=null;if(!d.on)return;d.g.remove();d.c.classList.remove('lift');$$('.dropok').forEach(x=>x.classList.remove('dropok'));
+ skip=d.c;setTimeout(()=>skip=null,350);const u=document.elementFromPoint(e.clientX,e.clientY);if(!u)return;last=d.c;
+ if(d.c.matches('.chip')){const s=u.closest('.slot');if(s&&s.closest('.place')===d.c.closest('.place'))s.click()}
+ else{const o=u.closest('.order');if(o&&o===d.c.closest('.order'))d.c.click()}}
+document.addEventListener('pointerup',endDrag,true);document.addEventListener('pointercancel',e=>{if(dg&&dg.g)dg.g.remove();if(dg)dg.c.classList.remove('lift');dg=null},true);
+document.addEventListener('click',e=>{if(skip&&e.target.closest('.chip,.w')===skip){e.stopPropagation();e.preventDefault()}},true);
+})();
+
 }
