@@ -440,3 +440,63 @@ button{font:inherit;cursor:pointer}
 .sw.lt{font-size:30px;min-width:60px}
 .sphint{text-align:center;margin-top:12px;color:#5b6573}.spw{text-align:center;font-size:34px;font-weight:700;color:#2e9e5b;margin:-6px 0 10px;animation:popok .5s}
 .gq,.tfa,.cop,.bal span,.mc .face,.sw,.fall,.sline span,.spw,.gcard small{unicode-bidi:plaintext}
+
+/* ---------- GAMES: kids theme (grades 1-4) ---------- */
+.gm.kid .gbox{background:radial-gradient(circle at 15% 10%,#fff6c9 0,transparent 35%),radial-gradient(circle at 90% 85%,#d9f3ff 0,transparent 40%),#fffdf5;border:5px solid #ffd166;font-family:"Baloo Bhaijaan 2","Noto Naskh Arabic",sans-serif}
+.gm.kid .ghead{background:linear-gradient(90deg,#ff7aa2,#ffb347,#4fc3f7);text-shadow:0 2px 0 rgba(0,0,0,.15)}
+.gm.kid .ghead b{font-size:24px}
+.gm.kid .gsc{font-size:18px;box-shadow:0 3px 0 rgba(0,0,0,.15)}
+.gm.kid .gcard{border-width:4px;border-radius:24px;box-shadow:0 6px 0 rgba(0,0,0,.08);animation:cardin .5s var(--d,0s) backwards cubic-bezier(.3,1.6,.5,1)}
+.gm.kid .gcard:nth-child(6n+1){background:#fff0f5;border-color:#ff7aa2}.gm.kid .gcard:nth-child(6n+2){background:#fff6e0;border-color:#ffb347}
+.gm.kid .gcard:nth-child(6n+3){background:#e8f7ff;border-color:#4fc3f7}.gm.kid .gcard:nth-child(6n+4){background:#eefbe8;border-color:#66bb6a}
+.gm.kid .gcard:nth-child(6n+5){background:#f3edff;border-color:#9575cd}.gm.kid .gcard:nth-child(6n){background:#fff9db;border-color:#fcc419}
+.gm.kid .gcard .gi{font-size:56px;animation:wob 2.4s ease-in-out infinite;display:inline-block}
+.gm.kid .gcard:hover .gi{animation:hop .5s infinite}
+@keyframes cardin{from{transform:scale(.3) rotate(-8deg);opacity:0}}
+@keyframes wob{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg) translateY(-4px)}}
+.gm.kid .gq{font-size:26px;color:#3d2c8d}
+.gtrack{display:flex;align-items:center;gap:8px;max-width:440px;margin:0 auto 4px}.gm.kid .gbox{position:relative}
+.gpath{flex:1;display:flex;justify-content:space-between;align-items:center;height:12px;border-radius:10px;background:#ffe8a3;padding:0 2px;margin:14px 0}
+.gpath i{width:22px;height:22px;border-radius:50%;background:#fff;border:3px solid #ffb347;display:grid;place-items:center;font-style:normal;font-size:12px}.gpath i.done{background:#fff3bf;border-color:#fcc419}.gpath i.now{width:auto;height:auto;border:0;background:none;font-size:34px;animation:hop .6s infinite;filter:drop-shadow(0 3px 2px rgba(0,0,0,.2))}
+.gflag{font-size:22px}
+.gcount{position:absolute;inset:0;display:grid;place-items:center;font:800 120px "Baloo Bhaijaan 2",sans-serif;color:#ff7aa2;text-shadow:0 6px 0 #ffd166,0 10px 20px rgba(0,0,0,.2);z-index:5;background:rgba(255,253,245,.85)}
+.gcount.pulse{animation:cnt .6s ease-out}
+@keyframes cnt{from{transform:scale(2.2);opacity:0}40%{transform:scale(.9);opacity:1}to{transform:scale(1)}}
+.gmasc{position:absolute;bottom:10px;inset-inline-end:12px;display:flex;align-items:flex-end;gap:6px;pointer-events:none;z-index:6;opacity:0;transform:translateY(30px) scale(.8);transition:.3s cubic-bezier(.3,1.6,.5,1)}
+.gm.kid .gmasc.show{opacity:1;transform:none}
+.gmasc .gmi{font-size:54px;filter:drop-shadow(0 4px 4px rgba(0,0,0,.2))}
+.gmasc.happy .gmi{animation:hop .45s 3}.gmasc.sad .gmi{animation:tilt .5s 2}
+.gmasc .gmb2{background:#fff;border:3px solid #ffb347;border-radius:18px 18px 4px 18px;padding:6px 14px;font:700 18px "Baloo Bhaijaan 2",sans-serif;color:#3d2c8d;box-shadow:0 4px 10px rgba(0,0,0,.12);white-space:nowrap}
+.gburst{position:absolute;z-index:8;font-style:normal;font-size:24px;pointer-events:none;transform:translate(-50%,-50%);animation:gbu .85s ease-out forwards}
+@keyframes gbu{to{transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) scale(.4) rotate(160deg);opacity:0}}
+.gplus{position:absolute;z-index:8;font:800 28px "Baloo Bhaijaan 2",sans-serif;color:#2b8a3e;text-shadow:0 2px 0 #fff;pointer-events:none;transform:translate(-50%,-50%);animation:gpl .9s ease-out forwards}
+@keyframes gpl{to{transform:translate(-50%,-140%) scale(1.4);opacity:0}}
+.gm.kid .sky{background:linear-gradient(#8fd3ff,#d6f1ff 70%,#bff0c2 70%,#9be29f);height:360px}
+.sky .sun{position:absolute;top:10px;inset-inline-start:14px;font-size:46px;animation:spin 12s linear infinite}
+.sky .cl{position:absolute;font-size:44px;opacity:.9;animation:drift 18s linear infinite}.sky .c1{top:18px}.sky .c2{top:70px;font-size:34px;animation-duration:26s;animation-delay:-9s}
+.sky .bird{position:absolute;top:40px;font-size:24px;animation:drift 11s linear infinite reverse}
+@keyframes drift{from{left:-15%}to{left:110%}}@keyframes spin{to{transform:rotate(360deg)}}
+.gm.kid .bal span{width:118px;height:128px;font-size:20px;border:3px solid rgba(255,255,255,.6)}
+.gm.kid .bal.pop{transform:scale(1.8);filter:brightness(1.6)}
+.gm.kid .field{background:linear-gradient(#e3f6ff,#fffbe8 75%);border:4px dashed #66bb6a}
+.field .grass{position:absolute;bottom:0;left:0;right:0;height:26px;background:repeating-linear-gradient(90deg,#66bb6a 0 8px,#81c784 8px 16px);border-radius:0 0 14px 14px}
+.field .basket{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);font-size:48px;animation:wob 2s infinite}
+.gm.kid .fall{font-size:20px;border-width:4px;border-radius:24px;background:#fff;box-shadow:0 5px 0 rgba(0,0,0,.12)}
+.gm.kid .fall:nth-child(4n){border-color:#ff7aa2}.gm.kid .fall:nth-child(4n+1){border-color:#ffb347}.gm.kid .fall:nth-child(4n+2){border-color:#4fc3f7}.gm.kid .fall:nth-child(4n+3){border-color:#9575cd}
+.gm.kid .mc .back{border:4px solid #fff;box-shadow:0 5px 0 rgba(0,0,0,.12);font-size:40px}
+.gm.kid .mc .back{background:radial-gradient(circle at 30% 30%,#ffd1e0,#ff7aa2)}
+.gm.kid .mc.a .back{background:radial-gradient(circle at 30% 30%,#ffe7b3,#ffb347)}
+.gm.kid .mc.got .face{box-shadow:0 0 0 4px #ffd166,0 0 18px #ffd166}
+.gm.kid .tfb button,.gm.kid .cop,.gm.kid .sw{box-shadow:0 6px 0 rgba(0,0,0,.18);border-radius:22px;font-family:"Baloo Bhaijaan 2","Noto Naskh Arabic",sans-serif}
+.gm.kid .tfb button{font-size:26px;padding:16px 34px}
+.gm.kid .cop{font-size:22px;border-width:4px}.gm.kid .cop:nth-child(4n+1){border-color:#ff7aa2}.gm.kid .cop:nth-child(4n+2){border-color:#4fc3f7}.gm.kid .cop:nth-child(4n+3){border-color:#66bb6a}.gm.kid .cop:nth-child(4n){border-color:#ffb347}
+.gm.kid .cop:active,.gm.kid .sw:active{translate:0 4px;box-shadow:0 2px 0 rgba(0,0,0,.18)}
+.gm.kid .sw{border-color:#9575cd;background:linear-gradient(#fff,#f3edff)}
+.gm.kid .sline{border:4px dashed #ffb347;background:#fffdf0}
+.gm.kid .tfa{font-size:28px;border-width:4px}
+.gm.kid .chh{font-size:26px}
+.gres{position:relative}
+.grays{position:absolute;left:50%;top:60px;width:340px;height:340px;margin:-170px 0 0 -170px;background:repeating-conic-gradient(#ffd16655 0 12deg,transparent 12deg 24deg);border-radius:50%;animation:spin 10s linear infinite;z-index:-1;-webkit-mask:radial-gradient(circle,#000 30%,transparent 70%);mask:radial-gradient(circle,#000 30%,transparent 70%)}
+.gres>*:not(.grays){position:relative}
+.gm.kid .gbig{font-size:90px}.gm.kid .grs span{font-size:58px}
+@media (prefers-reduced-motion:reduce){.gm.kid *{animation-duration:.01s!important;animation-iteration-count:1!important}}
