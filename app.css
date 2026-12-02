@@ -352,8 +352,8 @@ button{font:inherit;cursor:pointer}
 @keyframes spk{to{transform:rotate(var(--a)) translateY(-46px) scale(.3);opacity:0}}
 .flystar{position:fixed;z-index:96;font-size:30px;margin:-18px 0 0 -18px;pointer-events:none;transition:transform .8s cubic-bezier(.5,-.3,.6,1),opacity .8s;filter:drop-shadow(0 3px 4px rgba(0,0,0,.25))}
 #prog.bump{animation:popok .5s}
-.owl{position:fixed;bottom:150px;inset-inline-start:14px;z-index:94;display:flex;align-items:flex-end;gap:6px;pointer-events:none;transform:translateY(130%);transition:transform .35s cubic-bezier(.3,1.6,.5,1)}
-.owl.show{transform:none}.owl .oi{font-size:46px;line-height:1;filter:drop-shadow(0 4px 6px rgba(0,0,0,.25))}
+.owl{position:fixed;bottom:150px;inset-inline-start:14px;z-index:94;display:flex;align-items:flex-end;gap:6px;pointer-events:none;opacity:0;visibility:hidden;transform:translateY(40px);transition:transform .35s cubic-bezier(.3,1.6,.5,1),opacity .25s,visibility .25s}
+.owl.show{transform:none;opacity:1;visibility:visible}.owl .oi{font-size:46px;line-height:1;filter:drop-shadow(0 4px 6px rgba(0,0,0,.25))}
 .owl.happy .oi{animation:hop .5s 2}.owl.think .oi{animation:tilt .6s 2}
 .owl .ob{order:2;background:#fff;color:#2a2838;border:2.5px solid #f2a33a;border-radius:16px 16px 16px 4px;padding:6px 12px;font:700 15px "Noto Naskh Arabic",serif;box-shadow:0 4px 12px rgba(0,0,0,.15);max-width:220px}
 [dir=rtl] .owl .ob{border-radius:16px 16px 4px 16px}
