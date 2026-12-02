@@ -318,3 +318,20 @@ button{font:inherit;cursor:pointer}
 .bk.hasc .fc::before,.bk.hasc .gl{display:none}
 .bk.hasc em{background:linear-gradient(0deg,#000c,#0000);padding:22px 8px 2px;text-shadow:0 1px 3px #000}
 .bk.hasc small{background:#000c;padding:0 8px 7px}
+/* math helpers */
+.tf{display:inline-grid;grid-template-columns:repeat(5,1.7em);gap:.15em;padding:.25em;border:3px solid #6b6a7a;border-radius:.4em;background:#fff;vertical-align:middle;direction:ltr}
+.tf i{width:1.7em;height:1.7em;border:1.5px solid #bbb;border-radius:.2em;display:grid;place-items:center}
+.tf i b{width:1.25em;height:1.25em;border-radius:50%;display:block}
+.objs{display:flex;flex-wrap:wrap;gap:.15em;justify-content:center;font-size:1.7em;line-height:1.15;margin:.2em 0}
+.bigq{font:800 1.6em "Baloo Bhaijaan 2";text-align:center;color:var(--mag);margin:.1em 0}
+.bookpg{display:block;width:100%;border-radius:.6em;box-shadow:0 3px 10px #0002;border:1px solid #e3eef0}
+.eq{display:flex;align-items:center;justify-content:center;gap:.35em;font:800 1.5em "Baloo Bhaijaan 2";flex-wrap:wrap}
+.nl{display:flex;justify-content:space-between;direction:rtl;border-top:3px solid var(--teal);padding-top:.2em;margin:.6em 0;font-weight:800}
+.nl span{position:relative;text-align:center;min-width:1.4em}.nl span::before{content:"";position:absolute;top:-.55em;left:50%;width:2px;height:.5em;background:var(--teal)}
+.nl span.on{color:#fff;background:var(--mag);border-radius:50%}
+.clock{width:5.5em;height:5.5em;display:block;margin:auto}
+/* English lessons */
+.en{direction:ltr;text-align:left;font-family:"Baloo Bhaijaan 2","Noto Naskh Arabic",sans-serif}
+.en .vocab>b,.en .learned>b{flex-direction:row}
+.en .bubble{font-family:"Baloo Bhaijaan 2"}
+.en .steps,.en .learned ul{padding-inline-start:1.2em}

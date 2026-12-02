@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أَتَعَرَّفُ صَفّي</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css"></head>
+<body class="sci">
+<header class="top"></header>
+<main class="stage"><div class="scene"><div class="book" id="book" aria-live="polite"></div></div><div class="ctrl" id="ctrl"></div><div class="toc" id="toc"></div></main>
+
+<template id="pages">
+<section class="cover" data-title="الغلاف"><div class="orn"></div><div class="pgin">
+ <span class="kicker">التَّهْيِئَةُ · الدَّرْسُ الثّاني</span><h1>أَتَعَرَّفُ صَفّي</h1>
+ <img src="ar1-p023.jpg" alt="أَتَعَرَّفُ صَفّي">
+ <p>اِقْلِبِ الصَّفْحَةَ لِنَبْدَأَ <button class="say" data-id="ar-class-cover" data-say="هَيّا نَتَعَرَّفُ صَفَّنا!"></button></p>
+</div></section>
+<section data-title="صفي"><div class="pgin">
+<div class="tab"><b>الدَّرْسُ<br>٢</b><span>أَتَعَرَّفُ صَفّي</span></div><img class="bookpg" src="ar1-p024.jpg" alt="صفحة من الكتاب" loading="lazy">
+<p>هذا صَفّي: فيهِ سَبّورَةٌ وَطاوِلاتٌ وَكَراسٍ وَحاسوبٌ. <button class="say" data-id="ar-class-1" data-say="هذا صَفّي: فيهِ سَبّورَةٌ، وَطاوِلاتٌ، وَكَراسٍ، وَحاسوبٌ، وَمُعَلِّمَةٌ تُحِبُّنا."></button></p>
+<div class="grid3 picks"><button class="pick tcard" data-ok="1"><i>⬜</i><span>سَبّورَةٌ</span><span class="mark">✓</span></button><button class="pick tcard" data-ok="1"><i>🪑</i><span>كُرْسِيٌّ</span><span class="mark">✓</span></button><button class="pick tcard" data-ok="1"><i>💻</i><span>حاسوبٌ</span><span class="mark">✓</span></button><button class="pick tcard" data-why="هذا في البَيْتِ لا في الصَّفِّ"><i>🛁</i><span>حَوْضُ اسْتِحْمامٍ</span><span class="mark">✗</span></button><button class="pick tcard" data-ok="1"><i>🖍️</i><span>أَقْلامُ تَلْوينٍ</span><span class="mark">✓</span></button><button class="pick tcard" data-why="السَّريرُ في البَيْتِ"><i>🛌</i><span>سَريرٌ</span><span class="mark">✗</span></button></div>
+</div></section>
+<section data-title="أنظر وأعبر"><div class="pgin">
+<img class="bookpg" src="ar1-p025.jpg" alt="صفحة من الكتاب" loading="lazy">
+<p>أَنْظُرُ وَأُعَبِّرُ: ماذا يَفْعَلُ التَّلاميذُ؟ <button class="say" data-id="ar-class-2" data-say="أَنْظُرُ إِلى الصُّوَرِ وَأُعَبِّرُ: ماذا يَفْعَلُ التَّلاميذُ في الصَّفِّ؟"></button></p>
+<div class="dash"><p>عِنْدَما أُريدُ أَنْ أَتَكَلَّمَ في الصَّفِّ ... <button class="say" data-id="ar-class-3" data-say="عِنْدَما أُريدُ أَنْ أَتَكَلَّمَ في الصَّفِّ ..."></button></p>
+<div class="quiz row"><button class="opt" data-ok="1">✋ أَرْفَعُ يَدي</button><button class="opt">🗣️ أَصْرُخُ</button></div><p>أُحافِظُ عَلى صَفّي ... </p>
+<div class="quiz row"><button class="opt" data-ok="1">🧹 نَظيفًا</button><button class="opt">🗑️ مُتَّسِخًا</button></div></div>
+</div></section>
+<section data-title="أستمع وأرسم"><div class="pgin">
+<img class="bookpg" src="ar1-p026.jpg" alt="صفحة من الكتاب" loading="lazy">
+<p>أَسْتَمِعُ وَأَخْتارُ الصّورَةَ الَّتي أَسْمَعُ اسْمَها. <button class="say" data-id="ar-class-4" data-say="أَسْتَمِعُ وَأَخْتارُ: مِقَصٌّ."></button></p>
+<div class="dash"><p>أَيْنَ المِقَصُّ؟ </p>
+<div class="quiz row"><button class="opt" data-ok="1">✂️</button><button class="opt">📏</button><button class="opt">🎒</button></div><p>أَيْنَ المِسْطَرَةُ؟ <button class="say" data-id="ar-class-5" data-say="أَيْنَ المِسْطَرَةُ؟"></button></p>
+<div class="quiz row"><button class="opt">🖊️</button><button class="opt" data-ok="1">📏</button><button class="opt">✂️</button></div><p>أَيْنَ الحَقيبَةُ؟ <button class="say" data-id="ar-class-6" data-say="أَيْنَ الحَقيبَةُ؟"></button></p>
+<div class="quiz row"><button class="opt" data-ok="1">🎒</button><button class="opt">🧽</button><button class="opt">✏️</button></div></div>
+</div></section>
+<section data-title="ماذا تعلمت"><div class="pgin">
+<div class="learned"><b>ماذا تَعَلَّمْتُ؟ <button class="say" data-id="ar-class-end" data-say="ماذا تَعَلَّمْتُ؟ أَتَعَرَّفُ أَشْياءَ صَفّي. أُحافِظُ عَلى نِظامِ صَفّي وَنَظافَتِهِ."></button></b><ul><li>أَتَعَرَّفُ أَشْياءَ صَفّي.</li><li>أُحافِظُ عَلى نِظامِ صَفّي وَنَظافَتِهِ.</li></ul></div>
+</div></section>
+<section class="cover backc" data-title="أحسنت"><div class="orn"></div><div class="pgin">
+ <h1>أَحْسَنْتَ!</h1><p>أَتَعَرَّفُ أَشْياءَ صَفّي.</p>
+ <a class="btn ora" href="g1-arabic-home.html">التّالي: مِنَ البَيْتِ إِلى المَدْرَسَةِ</a>
+ <a class="btn" href="subject.html#g1-arabic-t1">العودة إلى كتاب المادة</a>
+</div></section>
+</template>
+
+<script>window.DL='g1-arabic-class-offline.html';window.DLNAME='أَتَعَرَّفُ صَفّي.html';window.CRUMBS=[['grade.html#g1','الصف الأول'],['subject.html#g1-arabic-t1','اللغة العربية – الفصل الأول'],['','أَتَعَرَّفُ صَفّي']];</script>
+<script src="app.js"></script>
+</body></html>
