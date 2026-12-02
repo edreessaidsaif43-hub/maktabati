@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>انقر واكتب</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css"></head>
+<body class="sci">
+<header class="top"></header>
+<main class="stage"><div class="scene"><div class="book" id="book" aria-live="polite"></div></div><div class="ctrl" id="ctrl"></div><div class="toc" id="toc"></div></main>
+
+<template id="pages">
+<section class="cover" data-title="الغلاف"><div class="orn"></div><div class="pgin">
+ <span class="kicker">الوَحْدَةُ ١: حاسوبي · الدَّرْسُ ١.٤</span><h1>انقر واكتب</h1>
+ <img src="it1-p038.jpg" alt="صفحة من كتاب تقنية المعلومات">
+ <p>اِقْلِبِ الصَّفْحَةَ لِنَبْدَأَ <button class="say" data-id="it-click-cover" data-say="الدَّرْسُ الرّابِعُ: انْقُرْ وَاكْتُبْ."></button></p>
+</div></section>
+<section data-title="الفأرة"><div class="pgin">
+<div class="tab"><b>الدَّرْسُ<br>١.٤</b><span>انْقُرْ وَاكْتُبْ</span></div>
+<div class="vocab"><b>مُفْرَداتٌ لِلتَّعَلُّمِ <button class="say" data-id="it-click-v" data-say="مُفْرَداتٌ لِلتَّعَلُّمِ: مُؤَشِّرُ الفَأْرَةِ، زِرُّ الفَأْرَةِ الأَيْسَرُ، زِرُّ الفَأْرَةِ الأَيْمَنُ، عَجَلَةُ التَّمْريرِ، نَقْرَةٌ واحِدَةٌ، نَقْرَةٌ مُزْدَوِجَةٌ."></button></b><div><span class="vw">مُؤَشِّرُ الفَأْرَةِ</span><span class="vw">زِرُّ الفَأْرَةِ الأَيْسَرُ</span><span class="vw">زِرُّ الفَأْرَةِ الأَيْمَنُ</span><span class="vw">عَجَلَةُ التَّمْريرِ</span><span class="vw">نَقْرَةٌ واحِدَةٌ</span><span class="vw">نَقْرَةٌ مُزْدَوِجَةٌ</span></div></div>
+<img class="bookpg" src="it1-p038.jpg" alt="صفحة من كتاب عالمي الرقمي" loading="lazy">
+<p><button class="say" data-id="it-click-1" data-say="تَعَرَّفْ إِلى الفَأْرَةِ: زِرُّ الفَأْرَةِ الأَيْسَرُ، وَزِرُّ الفَأْرَةِ الأَيْمَنُ، وَعَجَلَةُ التَّمْريرِ، وَمُؤَشِّرُ الفَأْرَةِ عَلى الشّاشَةِ. ضَعْ يَدَكَ عَلى الفَأْرَةِ. النَّقْرَةُ الواحِدَةُ: انْقُرْ نَقْرَةً واحِدَةً عَلى الزِّرِّ الأَيْسَرِ وَأَفْلِتْهُ. النَّقْرَةُ المُزْدَوِجَةُ: انْقُرْ نَقْرَتَيْنِ سَريعَتَيْنِ عَلى الزِّرِّ الأَيْسَرِ."></button> تَعَرَّفْ إِلى أَجْزاءِ الفَأْرَةِ وَطَريقَةِ النَّقْرِ.</p>
+</div></section>
+<section data-title="أجرب النقر"><div class="pgin">
+<h3>أُجَرِّبُ النَّقْرَ</h3>
+<div class="dash"><p>انْقُرْ نَقْرَةً واحِدَةً عَلى النَّجْمَةِ: <button class="say" data-id="it-click-2" data-say="جَرِّبِ النَّقْرَ: انْقُرْ نَقْرَةً واحِدَةً عَلى النَّجْمَةِ."></button></p>
+<div class="grid3 picks"><button class="pick tcard" data-ok="1"><i>⭐</i><span>النَّجْمَةُ</span><span class="mark">✓</span></button><button class="pick tcard" data-why="ابْحَثْ عَنِ النَّجْمَةِ"><i>🌙</i><span>القَمَرُ</span><span class="mark">✗</span></button><button class="pick tcard" data-why="ابْحَثْ عَنِ النَّجْمَةِ"><i>☁️</i><span>الغَيْمَةُ</span><span class="mark">✗</span></button></div>
+<p>لِفَتْحِ أَيْقونَةٍ عَلى سَطْحِ المَكْتَبِ نَسْتَخْدِمُ: </p>
+<div class="quiz row"><button class="opt" data-ok="1">نَقْرَةً مُزْدَوِجَةً</button><button class="opt">عَجَلَةَ التَّمْريرِ</button></div>
+<p>لِلتَّحَرُّكِ لِلْأَعْلى وَالأَسْفَلِ في الصَّفْحَةِ نَسْتَخْدِمُ: </p>
+<div class="quiz row"><button class="opt">زِرَّ الفَأْرَةِ الأَيْمَنَ</button><button class="opt" data-ok="1">عَجَلَةَ التَّمْريرِ</button></div></div>
+</div></section>
+<section data-title="لوحة المفاتيح"><div class="pgin">
+<h3>اضْغَطْ عَلى المَفاتيحِ لِلْكِتابَةِ أَوْ لِإِعْطاءِ الأَوامِرِ</h3>
+<img class="bookpg" src="it1-p040.jpg" alt="صفحة من كتاب عالمي الرقمي" loading="lazy">
+<p>في لَوْحَةِ المَفاتيحِ: مَفاتيحُ <b class="kw">الأَحْرُفِ</b>، وَمَفاتيحُ <b class="kw">الأَرْقامِ</b>. <button class="say" data-id="it-click-3" data-say="اضْغَطْ عَلى المَفاتيحِ لِلْكِتابَةِ أَوْ لِإِعْطاءِ الأَوامِرِ. في لَوْحَةِ المَفاتيحِ مَفاتيحُ الأَحْرُفِ، وَمَفاتيحُ الأَرْقامِ."></button></p>
+<img class="bookpg" src="it1-p042.jpg" alt="صفحة من كتاب عالمي الرقمي" loading="lazy">
+<div class="dash"><p>لِتَكْبيرِ النّافِذَةِ نَضْغَطُ عَلى: </p>
+<div class="quiz row"><button class="opt" data-ok="1">🗖 تَكْبيرٌ</button><button class="opt">✖️ إِغْلاقٌ</button><button class="opt">➖ تَصْغيرٌ</button></div><p>لِإِغْلاقِ النّافِذَةِ نَضْغَطُ عَلى: </p>
+<div class="quiz row"><button class="opt">🗖 تَكْبيرٌ</button><button class="opt" data-ok="1">✖️ إِغْلاقٌ</button><button class="opt">➖ تَصْغيرٌ</button></div></div>
+</div></section>
+<section data-title="الجلسة الصحيحة"><div class="pgin">
+<h3>طَريقَةُ الجُلوسِ الصَّحيحَةُ أَمامَ جِهازِ الحاسوبِ</h3>
+<img class="bookpg" src="it1-p043.jpg" alt="صفحة من كتاب عالمي الرقمي" loading="lazy"><img class="bookpg" src="it1-p044.jpg" alt="صفحة من كتاب عالمي الرقمي" loading="lazy">
+<p><button class="say" data-id="it-click-4" data-say="اجْلِسْ وَظَهْرُكَ مُسْتَقيمٌ، وَقَدَماكَ عَلى الأَرْضِ، وَالشّاشَةُ أَمامَ عَيْنَيْكَ. اسْتَخْدِمِ الفَأْرَةَ وَلَوْحَةَ المَفاتيحِ بِأَمانٍ، وَيَداكَ مُسْتَقيمَتانِ."></button></p>
+<div class="dash"><p>الجِلْسَةُ الصَّحيحَةُ: </p>
+<div class="quiz row"><button class="opt" data-ok="1">🧍 ظَهْرٌ مُسْتَقيمٌ وَقَدَمانِ عَلى الأَرْضِ</button><button class="opt">🙇 ظَهْرٌ مُنْحَنٍ وَوَجْهٌ قَريبٌ مِنَ الشّاشَةِ</button></div></div>
+</div></section>
+<section data-title="ماذا تعلمت"><div class="pgin">
+<div class="learned"><b>ماذا تَعَلَّمْتُ؟ <button class="say" data-id="it-click-end" data-say="ماذا تَعَلَّمْتُ؟ أَسْتَخْدِمُ الفَأْرَةَ: النَّقْرَةَ الواحِدَةَ وَالمُزْدَوِجَةَ وَعَجَلَةَ التَّمْريرِ. أَجْلِسُ جِلْسَةً صَحيحَةً أَمامَ الحاسوبِ."></button></b><ul><li>أَسْتَخْدِمُ الفَأْرَةَ: النَّقْرَةَ الواحِدَةَ وَالمُزْدَوِجَةَ وَعَجَلَةَ التَّمْريرِ.</li><li>أَجْلِسُ جِلْسَةً صَحيحَةً أَمامَ الحاسوبِ.</li></ul></div>
+</div></section>
+<section class="cover backc" data-title="أحسنت"><div class="orn"></div><div class="pgin">
+ <h1>أَحْسَنْتَ!</h1><p>أَسْتَخْدِمُ الفَأْرَةَ: النَّقْرَةَ الواحِدَةَ وَالمُزْدَوِجَةَ وَعَجَلَةَ التَّمْريرِ.</p>
+ <a class="btn ora" href="g1-it-remember.html">الدرس التالي: دعنا نتذكر</a>
+ <a class="btn" href="subject.html#g1-it-t1">العودة إلى كتاب المادة</a>
+</div></section>
+</template>
+
+<script>window.DL='g1-it-click-offline.html';window.DLNAME='انقر واكتب.html';window.CRUMBS=[['grade.html#g1','الصف الأول'],['subject.html#g1-it-t1','تقنية المعلومات – الفصل الأول'],['','انقر واكتب']];</script>
+<script src="app.js"></script>
+</body></html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الرسم الحر</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css"></head>
+<body class="sci">
+<header class="top"></header>
+<main class="stage"><div class="scene"><div class="book" id="book" aria-live="polite"></div></div><div class="ctrl" id="ctrl"></div><div class="toc" id="toc"></div></main>
+
+<template id="pages">
+<section class="cover" data-title="الغلاف"><div class="orn"></div><div class="pgin">
+ <span class="kicker">الوَحْدَةُ ٢: هَيّا نَرْسُمُ · الدَّرْسُ ٢.٦</span><h1>الرسم الحر</h1>
+ <img src="it1-p079.jpg" alt="صفحة من كتاب تقنية المعلومات">
+ <p>اِقْلِبِ الصَّفْحَةَ لِنَبْدَأَ <button class="say" data-id="it-free-cover" data-say="الدَّرْسُ السّادِسُ: الرَّسْمُ الحُرُّ."></button></p>
+</div></section>
+<section data-title="لنرسم رسمة جميلة"><div class="pgin">
+<div class="tab"><b>الدَّرْسُ<br>٢.٦</b><span>الرَّسْمُ الحُرُّ</span></div>
+<div class="vocab"><b>مُفْرَداتٌ لِلتَّعَلُّمِ <button class="say" data-id="it-free-v" data-say="مُفْرَداتٌ لِلتَّعَلُّمِ: الفُرْشاةُ، الرَّسْمُ الحُرُّ."></button></b><div><span class="vw">الفُرْشاةُ</span><span class="vw">الرَّسْمُ الحُرُّ</span></div></div>
+<img class="bookpg" src="it1-p079.jpg" alt="صفحة من كتاب عالمي الرقمي" loading="lazy"><img class="bookpg" src="it1-p080.jpg" alt="صفحة من كتاب عالمي الرقمي" loading="lazy">
+<p><button class="say" data-id="it-free-1" data-say="لِنَرْسُمْ رَسْمَةً جَميلَةً. اخْتَرِ الفُرْشاةَ، وَاللَّوْنَ، ثُمَّ ارْسُمِ العُشْبَ وَالفَراشَةَ."></button></p>
+</div></section>
+<section data-title="احفظ وافتح"><div class="pgin">
+<img class="bookpg" src="it1-p082.jpg" alt="صفحة من كتاب عالمي الرقمي" loading="lazy">
+<div class="dash"><div class="dash order" data-ans="🖌️ ارْسُمْ|💾 احْفَظْ|📂 افْتَحْ رَسْمَكَ|🌸 أَضِفْ رَسْمَةً جَديدَةً"><b>رَتِّبِ الخُطُواتِ:</b><p class="wout" style="min-height:1.8em;font-weight:800;text-align:center;border-bottom:2px solid #7cc6d4"></p><div class="row wbank"><button class="wchip w">📂 افْتَحْ رَسْمَكَ</button><button class="wchip w">🖌️ ارْسُمْ</button><button class="wchip w">🌸 أَضِفْ رَسْمَةً جَديدَةً</button><button class="wchip w">💾 احْفَظْ</button></div></div>
+<p>لِلرَّسْمِ الحُرِّ نَسْتَخْدِمُ: <button class="say" data-id="it-free-2" data-say="لِلرَّسْمِ الحُرِّ نَسْتَخْدِمُ:"></button></p>
+<div class="quiz row"><button class="opt" data-ok="1">🖌️ الفُرْشاةَ</button><button class="opt">🔷 الأَشْكالَ</button></div></div>
+</div></section>
+<section data-title="ماذا تعلمت"><div class="pgin">
+<div class="learned"><b>ماذا تَعَلَّمْتُ؟ <button class="say" data-id="it-free-end" data-say="ماذا تَعَلَّمْتُ؟ أَرْسُمُ رَسْمًا حُرًّا بِالفُرْشاةِ. أَحْفَظُ رَسْمي وَأَفْتَحُهُ مَرَّةً أُخْرى."></button></b><ul><li>أَرْسُمُ رَسْمًا حُرًّا بِالفُرْشاةِ.</li><li>أَحْفَظُ رَسْمي وَأَفْتَحُهُ مَرَّةً أُخْرى.</li></ul></div>
+</div></section>
+<section class="cover backc" data-title="أحسنت"><div class="orn"></div><div class="pgin">
+ <h1>أَحْسَنْتَ!</h1><p>أَرْسُمُ رَسْمًا حُرًّا بِالفُرْشاةِ.</p>
+ <a class="btn ora" href="g1-it-internet.html">الوحدة الثالثة: لنتصفح</a>
+ <a class="btn" href="subject.html#g1-it-t1">العودة إلى كتاب المادة</a>
+</div></section>
+</template>
+
+<script>window.DL='g1-it-free-offline.html';window.DLNAME='الرسم الحر.html';window.CRUMBS=[['grade.html#g1','الصف الأول'],['subject.html#g1-it-t1','تقنية المعلومات – الفصل الأول'],['','الرسم الحر']];</script>
+<script src="app.js"></script>
+</body></html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تواصل</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css"></head>
+<body class="sci">
+<header class="top"></header>
+<main class="stage"><div class="scene"><div class="book" id="book" aria-live="polite"></div></div><div class="ctrl" id="ctrl"></div><div class="toc" id="toc"></div></main>
+
+<template id="pages">
+<section class="cover" data-title="الغلاف"><div class="orn"></div><div class="pgin">
+ <span class="kicker">الوَحْدَةُ ٣: لِنَتَصَفَّحْ · الدَّرْسُ ٣.٣</span><h1>تواصل</h1>
+ <img src="it1-p100.jpg" alt="صفحة من كتاب تقنية المعلومات">
+ <p>اِقْلِبِ الصَّفْحَةَ لِنَبْدَأَ <button class="say" data-id="it-email-cover" data-say="الدَّرْسُ الثّالِثُ: تَواصَلْ."></button></p>
+</div></section>
+<section data-title="البريد الإلكتروني"><div class="pgin">
+<div class="tab"><b>الدَّرْسُ<br>٣.٣</b><span>تَواصَلْ</span></div>
+<div class="vocab"><b>مُفْرَداتٌ لِلتَّعَلُّمِ <button class="say" data-id="it-email-v" data-say="مُفْرَداتٌ لِلتَّعَلُّمِ: البَريدُ الإِلِكْتْرونِيُّ، المُرْسِلُ، المُسْتَقْبِلُ، المَوْضوعُ."></button></b><div><span class="vw">البَريدُ الإِلِكْتْرونِيُّ</span><span class="vw">المُرْسِلُ</span><span class="vw">المُسْتَقْبِلُ</span><span class="vw">المَوْضوعُ</span></div></div>
+<img class="bookpg" src="it1-p100.jpg" alt="صفحة من كتاب عالمي الرقمي" loading="lazy">
+<p>يُمْكِنُكَ إِرْسالُ البَريدِ الإِلِكْتْرونِيِّ، أَوِ التَّحَدُّثُ مَعَ أَصْدِقائِكَ. <button class="say" data-id="it-email-1" data-voice="Puck" data-say="تَواصَلْ. يُمْكِنُكَ إِرْسالُ البَريدِ الإِلِكْتْرونِيِّ أَوِ التَّحَدُّثُ مَعَ أَصْدِقائِكَ عَبْرَ الإِنْتَرْنِتِ."></button></p>
+</div></section>
+<section data-title="أنواع الملفات"><div class="pgin">
+<img class="bookpg" src="it1-p101.jpg" alt="صفحة من كتاب عالمي الرقمي" loading="lazy">
+<p>أَنْواعُ المَلَفّاتِ الرَّقْمِيَّةِ الَّتي يُمْكِنُكَ إِرْسالُها عَبْرَ البَريدِ الإِلِكْتْرونِيِّ: صورَةٌ، وَنَصٌّ، وَفيديو، وَصَوْتٌ. وَمِنْ مَزاياهُ: سُرْعَةُ تَبادُلِ الرَّسائِلِ، وَمَجّانِيٌّ، وَيَجولُ العالَمَ. <button class="say" data-id="it-email-2" data-say="أَنْواعُ المَلَفّاتِ الرَّقْمِيَّةِ الَّتي يُمْكِنُكَ إِرْسالُها عَبْرَ البَريدِ الإِلِكْتْرونِيِّ: صورَةٌ، وَنَصٌّ، وَفيديو، وَصَوْتٌ. مَزايا اسْتِخْدامِ البَريدِ الإِلِكْتْرونِيِّ: سُرْعَةُ تَبادُلِ الرَّسائِلِ، وَمَجّانِيٌّ، وَيَجولُ العالَمَ."></button></p>
+<p>الْمِسِ الأَشْياءَ الَّتي يُمْكِنُكَ إِرْسالُها بِالبَريدِ الإِلِكْتْرونِيِّ:</p>
+<div class="grid2 picks"><button class="pick tcard" data-ok="1"><i>🖼️</i><span>صورَةٌ</span><span class="mark">✓</span></button><button class="pick tcard" data-why="لا نَسْتَطيعُ إِرْسالَ الأَشْياءِ الحَقيقِيَّةِ بِالبَريدِ الإِلِكْتْرونِيِّ"><i>👕</i><span>قَميصٌ</span><span class="mark">✗</span></button><button class="pick tcard" data-ok="1"><i>🎵</i><span>مَلَفٌّ صَوْتِيٌّ</span><span class="mark">✓</span></button><button class="pick tcard" data-why="نُرْسِلُ المَلَفّاتِ الرَّقْمِيَّةَ فَقَطْ"><i>📚</i><span>كُتُبٌ وَرَقِيَّةٌ</span><span class="mark">✗</span></button></div>
+</div></section>
+<section data-title="أرسل بريدا"><div class="pgin">
+<h3>أَرْسِلْ بَريدًا إِلِكْتْرونِيًّا</h3>
+<img class="bookpg" src="it1-p103.jpg" alt="صفحة من كتاب عالمي الرقمي" loading="lazy">
+<div class="dash order" data-ans="✍️ اكْتُبِ اسْمَكَ|👤 اكْتُبِ اسْمَ صَديقِكَ|📝 اكْتُبِ المَوْضوعَ|🖼️ أَرْفِقِ الصُّوَرَ|📨 أَرْسِلْ"><b>رَتِّبْ خُطُواتِ إِرْسالِ البَريدِ:</b><p class="wout" style="min-height:1.8em;font-weight:800;text-align:center;border-bottom:2px solid #7cc6d4"></p><div class="row wbank"><button class="wchip w">📝 اكْتُبِ المَوْضوعَ</button><button class="wchip w">📨 أَرْسِلْ</button><button class="wchip w">✍️ اكْتُبِ اسْمَكَ</button><button class="wchip w">🖼️ أَرْفِقِ الصُّوَرَ</button><button class="wchip w">👤 اكْتُبِ اسْمَ صَديقِكَ</button></div></div>
+<p><button class="say" data-id="it-email-3" data-say="أَرْسِلْ بَريدًا إِلِكْتْرونِيًّا إِلى صَديقِكَ بِهِ ثَلاثُ صُوَرٍ لِحَيَواناتِكَ المُفَضَّلَةِ. اكْتُبِ اسْمَكَ، ثُمَّ اسْمَ صَديقِكَ، ثُمَّ المَوْضوعَ، ثُمَّ أَرْفِقِ الصُّوَرَ، ثُمَّ أَرْسِلْ."></button></p>
+</div></section>
+<section data-title="ماذا تعلمت"><div class="pgin">
+<div class="learned"><b>ماذا تَعَلَّمْتُ؟ <button class="say" data-id="it-email-end" data-say="ماذا تَعَلَّمْتُ؟ أَتَواصَلُ مَعَ أَصْدِقائي عَبْرَ البَريدِ الإِلِكْتْرونِيِّ. أُرْسِلُ المَلَفّاتِ الرَّقْمِيَّةَ: صورَةً وَنَصًّا وَصَوْتًا وَفيديو."></button></b><ul><li>أَتَواصَلُ مَعَ أَصْدِقائي عَبْرَ البَريدِ الإِلِكْتْرونِيِّ.</li><li>أُرْسِلُ المَلَفّاتِ الرَّقْمِيَّةَ: صورَةً وَنَصًّا وَصَوْتًا وَفيديو.</li></ul></div>
+</div></section>
+<section class="cover backc" data-title="أحسنت"><div class="orn"></div><div class="pgin">
+ <h1>أَحْسَنْتَ!</h1><p>أَتَواصَلُ مَعَ أَصْدِقائي عَبْرَ البَريدِ الإِلِكْتْرونِيِّ.</p>
+ <a class="btn ora" href="g1-it-search.html">الدرس التالي: ابحث</a>
+ <a class="btn" href="subject.html#g1-it-t1">العودة إلى كتاب المادة</a>
+</div></section>
+</template>
+
+<script>window.DL='g1-it-email-offline.html';window.DLNAME='تواصل.html';window.CRUMBS=[['grade.html#g1','الصف الأول'],['subject.html#g1-it-t1','تقنية المعلومات – الفصل الأول'],['','تواصل']];</script>
+<script src="app.js"></script>
+</body></html>

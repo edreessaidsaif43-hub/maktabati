@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أحب وطني والشخصيات</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css"></head>
+<body class="sci">
+<header class="top"></header>
+<main class="stage"><div class="scene"><div class="book" id="book" aria-live="polite"></div></div><div class="ctrl" id="ctrl"></div><div class="toc" id="toc"></div></main>
+
+<template id="pages">
+<section class="cover" data-title="الغلاف"><div class="orn"></div><div class="pgin">
+ <span class="kicker">تَمْهيدٌ</span><h1>أحب وطني والشخصيات</h1>
+ <img src="idn-p019.jpg" alt="صفحة من كتاب الهوية والمواطنة">
+ <p>اِقْلِبِ الصَّفْحَةَ لِنَبْدَأَ <button class="say" data-id="id-watani-cover" data-say="أُحِبُّ وَطَني سَلْطَنَةَ عُمانَ، وَأَتَعَرَّفُ إِلى شَخْصِيّاتِ الكِتابِ."></button></p>
+</div></section>
+<section data-title="أحب وطني"><div class="pgin">
+<h3>أُحِبُّ وَطَني سَلْطَنَةَ عُمانَ 🇴🇲</h3>
+<img class="bookpg" src="idn-p018.jpg" alt="صفحة من كتاب الهوية والمواطنة" loading="lazy">
+<p>أَكْتُبُ اسْمَ سُلْطانِ بِلادي: جَلالَةُ السُّلْطانِ هَيْثَمُ بْنُ طارِقٍ المُعَظَّمُ. <button class="say" data-id="id-watani-1" data-say="أُحِبُّ وَطَني سَلْطَنَةَ عُمانَ. سُلْطانُ بِلادي هُوَ جَلالَةُ السُّلْطانِ هَيْثَمُ بْنُ طارِقٍ المُعَظَّمُ."></button></p>
+<div class="dash"><p>اسْمُ وَطَني: </p>
+<div class="quiz row"><button class="opt" data-ok="1">سَلْطَنَةُ عُمانَ</button><button class="opt">مِصْرُ</button><button class="opt">اليابانُ</button></div></div>
+</div></section>
+<section data-title="الشخصيات"><div class="pgin">
+<h3>شَخْصِيّاتُ الكِتابِ</h3>
+<img class="bookpg" src="idn-p019.jpg" alt="صفحة من كتاب الهوية والمواطنة" loading="lazy">
+<div class="grid2"><img class="bookpg" src="idn-p020.jpg" alt="صفحة من كتاب الهوية والمواطنة" loading="lazy"><img class="bookpg" src="idn-p021.jpg" alt="صفحة من كتاب الهوية والمواطنة" loading="lazy"></div>
+<p>هَذا <b class="kw">ناصِرٌ</b>، وَهَذِهِ أُخْتُهُ <b class="kw">شَمْساءُ</b>. سَنَتَعَلَّمُ مَعَهُما في هَذا الكِتابِ. <button class="say" data-id="id-watani-2" data-say="هَذا ناصِرٌ، وَهَذِهِ أُخْتُهُ شَمْساءُ. سَنَتَعَرَّفُ إِلى أُسْرَتِهِما وَأَقْرِبائِهِما، وَنَتَعَلَّمُ مَعَهُما في هَذا الكِتابِ."></button></p>
+</div></section>
+<section data-title="أسرة ناصر وشمساء"><div class="pgin">
+<h3>أُسْرَةُ ناصِرٍ وَشَمْساءَ وَأَقْرِباؤُهُما</h3>
+<img class="bookpg" src="idn-p022.jpg" alt="صفحة من كتاب الهوية والمواطنة" loading="lazy"><img class="bookpg" src="idn-p023.jpg" alt="صفحة من كتاب الهوية والمواطنة" loading="lazy">
+<p>مَنْ في الصّورَةِ الأولى؟ <button class="say" data-id="id-watani-3" data-say="مَنْ في صورَةِ الأُسْرَةِ؟ وَمَنْ في صورَةِ الأَقْرِباءِ؟"></button></p><button class="btn ora reveal">اعرف الإجابة</button><div class="ans">الأَبُ وَالأُمُّ وَناصِرٌ وَشَمْساءُ وَأَخوهُما الصَّغيرُ أَحْمَدُ 👨‍👩‍👧‍👦</div>
+</div></section>
+<section data-title="ماذا تعلمت"><div class="pgin">
+<div class="learned"><b>ماذا تَعَلَّمْتُ؟ <button class="say" data-id="id-watani-end" data-say="ماذا تَعَلَّمْتُ؟ أُحِبُّ وَطَني سَلْطَنَةَ عُمانَ. أَعْرِفُ شَخْصِيّاتِ الكِتابِ: ناصِرًا وَشَمْساءَ."></button></b><ul><li>أُحِبُّ وَطَني سَلْطَنَةَ عُمانَ.</li><li>أَعْرِفُ شَخْصِيّاتِ الكِتابِ: ناصِرًا وَشَمْساءَ.</li></ul></div>
+</div></section>
+<section class="cover backc" data-title="أحسنت"><div class="orn"></div><div class="pgin">
+ <h1>أَحْسَنْتَ!</h1><p>أُحِبُّ وَطَني سَلْطَنَةَ عُمانَ.</p>
+ <a class="btn ora" href="g1-identity-whoami.html">الدرس التالي: من أنا؟</a>
+ <a class="btn" href="subject.html#g1-identity-t1">العودة إلى كتاب المادة</a>
+</div></section>
+</template>
+
+<script>window.DL='g1-identity-watani-offline.html';window.DLNAME='أحب وطني والشخصيات.html';window.CRUMBS=[['grade.html#g1','الصف الأول'],['subject.html#g1-identity-t1','الهوية والمواطنة – الفصل الأول'],['','أحب وطني والشخصيات']];</script>
+<script src="app.js"></script>
+</body></html>

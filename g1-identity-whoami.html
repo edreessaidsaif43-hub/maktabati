@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>من أنا؟</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css"></head>
+<body class="sci">
+<header class="top"></header>
+<main class="stage"><div class="scene"><div class="book" id="book" aria-live="polite"></div></div><div class="ctrl" id="ctrl"></div><div class="toc" id="toc"></div></main>
+
+<template id="pages">
+<section class="cover" data-title="الغلاف"><div class="orn"></div><div class="pgin">
+ <span class="kicker">الوَحْدَةُ الأولى: ذاتي المُمَيَّزَةُ · الدَّرْسُ ١</span><h1>من أنا؟</h1>
+ <img src="idn-p026.jpg" alt="صفحة من كتاب الهوية والمواطنة">
+ <p>اِقْلِبِ الصَّفْحَةَ لِنَبْدَأَ <button class="say" data-id="id-whoami-cover" data-say="الوَحْدَةُ الأولى: ذاتي المُمَيَّزَةُ. الدَّرْسُ الأَوَّلُ: مَنْ أَنا؟"></button></p>
+</div></section>
+<section data-title="ذاتي المميزة"><div class="pgin">
+<div class="tab"><b>الدَّرْسُ<br>١</b><span>مَنْ أَنا؟</span></div>
+<div class="vocab"><b>مُفْرَداتٌ لِلتَّعَلُّمِ <button class="say" data-id="id-whoami-v" data-say="مُفْرَداتٌ لِلتَّعَلُّمِ: الذّاتُ، التَّشابُهُ، الاخْتِلافُ، بِطاقَةُ هُوِيَّتي."></button></b><div><span class="vw">الذّاتُ</span><span class="vw">التَّشابُهُ</span><span class="vw">الاخْتِلافُ</span><span class="vw">بِطاقَةُ هُوِيَّتي</span></div></div>
+<img class="bookpg" src="idn-p026.jpg" alt="صفحة من كتاب الهوية والمواطنة" loading="lazy">
+<p>كُلُّ صَباحٍ أَنْظُرُ إِلى نَفْسي في المِرْآةِ قَبْلَ ذَهابي إِلى المَدْرَسَةِ. ماذا أَرى؟ <button class="say" data-id="id-whoami-1" data-voice="Puck" data-say="كُلُّ صَباحٍ أَنْظُرُ إِلى نَفْسي في المِرْآةِ قَبْلَ ذَهابي إِلى المَدْرَسَةِ. ماذا أَرى؟ مَنْ أَنا؟"></button></p>
+</div></section>
+<section data-title="بطاقة هويتي"><div class="pgin">
+<div class="dash"><span class="lbl">نَشاطُ ١</span><h3>أَكْتُبُ بَياناتي الشَّخْصِيَّةَ في بِطاقَةِ هُوِيَّتي</h3>
+<p><button class="say" data-id="id-whoami-2" data-say="أَكْتُبُ بَياناتي الشَّخْصِيَّةَ في بِطاقَةِ هُوِيَّتي: اسْمي، وَتاريخُ ميلادي، وَعُمْري، وَوَطَني، وَهِوايَتي المُفَضَّلَةُ."></button></p>
+<div class="leafs"><label><input placeholder="اسْمي">اسْمي</label><label><input placeholder="عُمْري">عُمْري</label><label><input placeholder="وَطَني">وَطَني</label><label><input placeholder="هِوايَتي">هِوايَتي المُفَضَّلَةُ</label></div></div>
+</div></section>
+<section data-title="الأشياء التي أحبها"><div class="pgin">
+<div class="dash"><span class="lbl">نَشاطُ ٢</span><h3>الأَشْياءُ الَّتي أُحِبُّها</h3>
+<p>الْمِسِ الأَشْياءَ الَّتي تُحِبُّها: <button class="say" data-id="id-whoami-3" data-say="الْمِسِ الأَشْياءَ الَّتي تُحِبُّها. كُلُّ واحِدٍ مِنّا يُحِبُّ أَشْياءَ مُخْتَلِفَةً."></button></p>
+<div class="grid4 picks"><button class="pick tcard" data-ok="1"><i>🚲</i><span>الدَّرّاجَةُ</span><span class="mark">✓</span></button><button class="pick tcard" data-ok="1"><i>⚽</i><span>الكُرَةُ</span><span class="mark">✓</span></button><button class="pick tcard" data-ok="1"><i>🎨</i><span>الرَّسْمُ</span><span class="mark">✓</span></button><button class="pick tcard" data-ok="1"><i>📚</i><span>القِصَصُ</span><span class="mark">✓</span></button><button class="pick tcard" data-ok="1"><i>🎮</i><span>الأَلْعابُ</span><span class="mark">✓</span></button><button class="pick tcard" data-ok="1"><i>🍌</i><span>المَوْزُ</span><span class="mark">✓</span></button><button class="pick tcard" data-ok="1"><i>🤖</i><span>الرّوبوتُ</span><span class="mark">✓</span></button><button class="pick tcard" data-ok="1"><i>🧸</i><span>الدُّمْيَةُ</span><span class="mark">✓</span></button></div>
+<div class="box ok">كُلُّ اخْتِيارٍ صَحيحٌ! لِأَنَّ لِكُلِّ واحِدٍ مِنّا ما يُحِبُّهُ 💛</div></div>
+</div></section>
+<section data-title="ماذا تعلمت"><div class="pgin">
+<div class="learned"><b>ماذا تَعَلَّمْتُ؟ <button class="say" data-id="id-whoami-end" data-say="ماذا تَعَلَّمْتُ؟ أُعَبِّرُ عَنْ ذاتي: اسْمي وَعُمْري وَوَطَني وَهِوايَتي. لِكُلٍّ مِنّا أَشْياءُ يُحِبُّها."></button></b><ul><li>أُعَبِّرُ عَنْ ذاتي: اسْمي وَعُمْري وَوَطَني وَهِوايَتي.</li><li>لِكُلٍّ مِنّا أَشْياءُ يُحِبُّها.</li></ul></div>
+</div></section>
+<section class="cover backc" data-title="أحسنت"><div class="orn"></div><div class="pgin">
+ <h1>أَحْسَنْتَ!</h1><p>أُعَبِّرُ عَنْ ذاتي: اسْمي وَعُمْري وَوَطَني وَهِوايَتي.</p>
+ <a class="btn ora" href="g1-identity-special.html">الدرس التالي: أنا مميز</a>
+ <a class="btn" href="subject.html#g1-identity-t1">العودة إلى كتاب المادة</a>
+</div></section>
+</template>
+
+<script>window.DL='g1-identity-whoami-offline.html';window.DLNAME='من أنا؟.html';window.CRUMBS=[['grade.html#g1','الصف الأول'],['subject.html#g1-identity-t1','الهوية والمواطنة – الفصل الأول'],['','من أنا؟']];</script>
+<script src="app.js"></script>
+</body></html>

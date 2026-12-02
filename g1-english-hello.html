@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hello!</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css"></head>
+<body class="sci">
+<header class="top"></header>
+<main class="stage"><div class="scene"><div class="book" id="book" aria-live="polite"></div></div><div class="ctrl" id="ctrl"></div><div class="toc" id="toc"></div></main>
+
+<template id="pages">
+<section class="cover" data-title="Cover"><div class="orn"></div><div class="pgin" dir="ltr" lang="en">
+ <span class="kicker">Welcome</span><h1 style="font-family:'Baloo Bhaijaan 2'">Hello!</h1>
+ <img src="en1-p012.jpg" alt="Hello!">
+ <p>Turn the page! <button class="say" data-id="en-hello-cover" data-say="Welcome! Hello!"></button></p></div></section>
+<section data-title="Meet the team"><div class="pgin">
+<div dir="ltr" lang="en" class="en"><div class="tab"><b>W</b><span>Hello!</span></div>
+<img class="bookpg" src="en1-p012.jpg" alt="Class Book page" loading="lazy"><img class="bookpg" src="en1-p013.jpg" alt="Class Book page" loading="lazy">
+<p>Meet Fatma, Lily, Sami and Jack. Meg and Tom are cats! <button class="say" data-id="en-hello-1" data-say="Hello! Meet Fatma, Lily, Sami and Jack. Meg and Tom are cats!"></button></p></div>
+</div></section>
+<section data-title="Say hello"><div class="pgin">
+<div dir="ltr" lang="en" class="en"><div class="bubble">Hello! I'm Sami. <button class="say" data-id="en-hello-2" data-voice="Puck" data-say="Hello! I&#x27;m Sami."></button></div>
+<div class="bubble">Hi! My name's Fatma. <button class="say" data-id="en-hello-3" data-voice="Leda" data-say="Hi! My name&#x27;s Fatma."></button></div>
+<div class="dash place"><b>Match the names. </b><div class="row"><button class="chip" data-k="0">🧕 Fatma</button><button class="chip" data-k="1">👦 Sami</button><button class="chip" data-k="2">🐱 Tom</button><button class="chip" data-k="3">👧 Lily</button></div><div class="grid2" style="align-items:center;margin-top:.4em"><b style="font-size:1.6em;text-align:center">👳‍♂️</b><span class="slot" data-k="1">?</span><b style="font-size:1.6em;text-align:center">👩‍🦰</b><span class="slot" data-k="3">?</span><b style="font-size:1.6em;text-align:center">🐈</b><span class="slot" data-k="2">?</span><b style="font-size:1.6em;text-align:center">👧🏻</b><span class="slot" data-k="0">?</span></div></div>
+<div class="dash"><p>Meg is a ... <button class="say" data-id="en-hello-4" data-say="Meg is a cat or a boy?"></button></p><div class="quiz row"><button class="opt" data-ok="1">🐱 cat</button><button class="opt">👦 boy</button></div></div></div>
+</div></section>
+<section data-title="I can"><div class="pgin">
+<div dir="ltr" lang="en" class="en"><div class="learned"><b>⭐ I can... <button class="say" data-id="en-hello-end" data-say="I can... say Hello and Hi. say the names of my new friends."></button></b><ul><li>say Hello and Hi.</li><li>say the names of my new friends.</li></ul></div></div>
+</div></section>
+<section class="cover backc" data-title="Well done"><div class="orn"></div><div class="pgin">
+ <h1 dir="ltr">Well done! 🌟</h1><p dir="ltr">say Hello and Hi.</p>
+ <a class="btn ora" href="g1-english-family1.html">Next: Family and friends</a>
+ <a class="btn" href="subject.html#g1-english-t1">العودة إلى كتاب المادة</a></div></section>
+</template>
+
+<script>window.DL='g1-english-hello-offline.html';window.DLNAME='Hello!.html';window.CRUMBS=[['grade.html#g1','الصف الأول'],['subject.html#g1-english-t1','اللغة الإنجليزية – الفصل الأول'],['','Hello!']];</script>
+<script src="app.js"></script>
+</body></html>

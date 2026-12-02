@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أنا مميز</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css"></head>
+<body class="sci">
+<header class="top"></header>
+<main class="stage"><div class="scene"><div class="book" id="book" aria-live="polite"></div></div><div class="ctrl" id="ctrl"></div><div class="toc" id="toc"></div></main>
+
+<template id="pages">
+<section class="cover" data-title="الغلاف"><div class="orn"></div><div class="pgin">
+ <span class="kicker">الوَحْدَةُ الأولى: ذاتي المُمَيَّزَةُ · الدَّرْسُ ٢</span><h1>أنا مميز</h1>
+ <img src="idn-p033.jpg" alt="صفحة من كتاب الهوية والمواطنة">
+ <p>اِقْلِبِ الصَّفْحَةَ لِنَبْدَأَ <button class="say" data-id="id-special-cover" data-say="الدَّرْسُ الثّاني: أَنا مُمَيَّزٌ."></button></p>
+</div></section>
+<section data-title="من يشبهني؟"><div class="pgin">
+<div class="tab"><b>الدَّرْسُ<br>٢</b><span>أَنا مُمَيَّزٌ</span></div>
+<img class="bookpg" src="idn-p030.jpg" alt="صفحة من كتاب الهوية والمواطنة" loading="lazy"><img class="bookpg" src="idn-p031.jpg" alt="صفحة من كتاب الهوية والمواطنة" loading="lazy">
+<p><button class="say" data-id="id-special-1" data-voice="Puck" data-say="مَنْ يُشْبِهُني؟ ناصِرٌ يُفَكِّرُ: هَلْ هُناكَ شَخْصٌ آخَرُ يُشْبِهُني؟ شَعْرُهُ مِثْلُ شَعْري، لَوْنُهُ مِثْلُ لَوْني، ضِحْكَتُهُ تُشْبِهُ ضِحْكَتي، طولُهُ مِثْلُ طولي، يَتَكَلَّمُ مِثْلي، يَسْتَطيعُ فِعْلَ ما أَفْعَلُهُ. بَحَثْتُ، وَبَحَثْتُ لِأَجِدَ شَخْصًا يُشْبِهُني. أَخي أَحْمَدُ شَعْرُهُ مِثْلُ شَعْري، وَلَوْنُهُ مِثْلُ لَوْني، إِلّا أَنَّهُ أَقْصَرُ مِنّي، وَلا يَسْتَطيعُ فِعْلَ ما أَفْعَلُهُ. أُخْتي شَمْساءُ هِيَ أَطْوَلُ مِنّي، وَتَسْتَطيعُ فِعْلَ أَشْياءَ لا أَسْتَطيعُ فِعْلَها. مَنْ يَعيشونَ حَوْلي يُشْبِهونَني في أَشْياءَ، وَيَخْتَلِفونَ مَعي في أَشْياءَ أُخْرى."></button> اسْتَمِعْ إِلى قِصَّةِ ناصِرٍ.</p>
+</div></section>
+<section data-title="أتشابه وأختلف"><div class="pgin">
+<div class="dash"><span class="lbl">نَشاطُ ١</span><h3>أُساعِدُ ناصِرًا في بَحْثِهِ</h3>
+<img class="bookpg" src="idn-p032.jpg" alt="صفحة من كتاب الهوية والمواطنة" loading="lazy">
+<p>أَخو ناصِرٍ أَحْمَدُ شَعْرُهُ مِثْلُ شَعْرِهِ، لَكِنَّهُ: <button class="say" data-id="id-special-2" data-say="أَحْمَدُ شَعْرُهُ مِثْلُ شَعْرِ ناصِرٍ، لَكِنَّهُ أَطْوَلُ مِنْهُ أَمْ أَقْصَرُ مِنْهُ؟"></button></p>
+<div class="quiz row"><button class="opt">أَطْوَلُ مِنْهُ</button><button class="opt" data-ok="1">أَقْصَرُ مِنْهُ</button></div>
+<p>شَمْساءُ: </p>
+<div class="quiz row"><button class="opt" data-ok="1">أَطْوَلُ مِنْ ناصِرٍ</button><button class="opt">أَقْصَرُ مِنْ ناصِرٍ</button></div></div>
+</div></section>
+<section data-title="أنا مميز وأنت مميز"><div class="pgin">
+<img class="bookpg" src="idn-p033.jpg" alt="صفحة من كتاب الهوية والمواطنة" loading="lazy">
+<div class="bubble">هُناكَ شَخْصٌ واحِدٌ مِنّي. أَنا مُمَيَّزٌ، وَأَنْتَ مُمَيَّزٌ أَيْضًا. <button class="say" data-id="id-special-3" data-voice="Puck" data-say="هُناكَ شَخْصٌ واحِدٌ مِنّي. أَنا مُمَيَّزٌ، وَأَنْتَ مُمَيَّزٌ أَيْضًا. أَنا أَتَقَبَّلُ الآخَرَ الَّذي يَخْتَلِفُ عَنّي."></button></div>
+<div class="dash"><p>عِنْدَما يَخْتَلِفُ صَديقي عَنّي: </p>
+<div class="quiz row"><button class="opt" data-ok="1">أَتَقَبَّلُهُ وَأَحْتَرِمُهُ</button><button class="opt">أَسْخَرُ مِنْهُ</button></div></div>
+</div></section>
+<section data-title="ماذا تعلمت"><div class="pgin">
+<div class="learned"><b>ماذا تَعَلَّمْتُ؟ <button class="say" data-id="id-special-end" data-say="ماذا تَعَلَّمْتُ؟ أَتَشابَهُ مَعَ الآخَرينَ في أَشْياءَ، وَأَخْتَلِفُ عَنْهُمْ في أَشْياءَ. أَنا مُمَيَّزٌ، وَأَتَقَبَّلُ الآخَرَ الَّذي يَخْتَلِفُ عَنّي."></button></b><ul><li>أَتَشابَهُ مَعَ الآخَرينَ في أَشْياءَ، وَأَخْتَلِفُ عَنْهُمْ في أَشْياءَ.</li><li>أَنا مُمَيَّزٌ، وَأَتَقَبَّلُ الآخَرَ الَّذي يَخْتَلِفُ عَنّي.</li></ul></div>
+</div></section>
+<section class="cover backc" data-title="أحسنت"><div class="orn"></div><div class="pgin">
+ <h1>أَحْسَنْتَ!</h1><p>أَتَشابَهُ مَعَ الآخَرينَ في أَشْياءَ، وَأَخْتَلِفُ عَنْهُمْ في أَشْياءَ.</p>
+ <a class="btn ora" href="g1-identity-feelings.html">الدرس التالي: أعبر عن مشاعري</a>
+ <a class="btn" href="subject.html#g1-identity-t1">العودة إلى كتاب المادة</a>
+</div></section>
+</template>
+
+<script>window.DL='g1-identity-special-offline.html';window.DLNAME='أنا مميز.html';window.CRUMBS=[['grade.html#g1','الصف الأول'],['subject.html#g1-identity-t1','الهوية والمواطنة – الفصل الأول'],['','أنا مميز']];</script>
+<script src="app.js"></script>
+</body></html>
