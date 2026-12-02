@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ما الشكل؟</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css"></head>
+<body class="sci">
+<header class="top"></header>
+<main class="stage"><div class="scene"><div class="book" id="book" aria-live="polite"></div></div><div class="ctrl" id="ctrl"></div><div class="toc" id="toc"></div></main>
+
+<template id="pages">
+<section class="cover" data-title="الغلاف"><div class="orn"></div><div class="pgin">
+ <span class="kicker">الْوَحْدَةُ الأولى: الأَشْكالُ · ١-٧</span><h1>ما الشكل؟</h1>
+ <img src="m1-p16.jpg" alt="صفحة من كتاب الرياضيات">
+ <p>اِقْلِبِ الصَّفْحَةَ لِنَبْدَأَ <button class="say" data-id="m-shapes-cover" data-say="الدَّرْسُ السّابِعُ: ما الشَّكْلُ؟ الأَشْكالُ الثُّنائِيَّةُ الأَبْعادِ."></button></p>
+</div></section>
+<section data-title="الأشكال"><div class="pgin">
+<div class="tab"><b>الدَّرْسُ<br>١-٧</b><span>ما الشَّكْلُ؟</span></div>
+<div class="vocab"><b>مُفْرَداتٌ لِلتَّعَلُّمِ <button class="say" data-id="m-shapes-v" data-say="مُفْرَداتٌ لِلتَّعَلُّمِ: الدّائِرَةُ، المُرَبَّعُ، المُسْتَطيلُ، المُثَلَّثُ، مُضَلَّعٌ خُماسِيٌّ، مُضَلَّعٌ سُداسِيٌّ."></button></b><div><span class="vw">الدّائِرَةُ</span><span class="vw">المُرَبَّعُ</span><span class="vw">المُسْتَطيلُ</span><span class="vw">المُثَلَّثُ</span><span class="vw">مُضَلَّعٌ خُماسِيٌّ</span><span class="vw">مُضَلَّعٌ سُداسِيٌّ</span></div></div>
+<img class="bookpg" src="m1-p16.jpg" alt="صفحة ١٦ من كتاب التلميذ" loading="lazy">
+<p>ما الشَّكْلُ الَّذي يَخْتَبِئُ في الصُّنْدوقِ؟ <button class="say" data-id="m-shapes-1" data-say="ما الشَّكْلُ الَّذي يَخْتَبِئُ في الصُّنْدوقِ؟ اُنْظُرْ إِلى الجُزْءِ الظّاهِرِ مِنْهُ وَخَمِّنْ."></button></p>
+</div></section>
+<section data-title="أسمي الشكل"><div class="pgin">
+<h3>أُسَمّي الشَّكْلَ</h3>
+<div class="dash place"><div class="row"><button class="chip" data-k="c">دائِرَةٌ</button><button class="chip" data-k="t">مُثَلَّثٌ</button><button class="chip" data-k="s">مُرَبَّعٌ</button><button class="chip" data-k="r">مُسْتَطيلٌ</button></div>
+<div class="grid4 match"><div><div class="objs">🟢</div><span class="slot" data-k="c">؟</span></div><div><div class="objs">🔺</div><span class="slot" data-k="t">؟</span></div><div><div class="objs">🟥</div><span class="slot" data-k="s">؟</span></div><div><div class="objs" style="font-size:1em"><span style="display:inline-block;width:3.2em;height:1.6em;background:#1e88e5;border-radius:.2em"></span></div><span class="slot" data-k="r">؟</span></div></div></div>
+<p><button class="say" data-id="m-shapes-2" data-say="اخْتَرِ اسْمَ الشَّكْلِ، ثُمَّ ضَعْهُ تَحْتَ الشَّكْلِ المُناسِبِ."></button></p>
+</div></section>
+<section data-title="صناعة أربعة مربعات"><div class="pgin">
+<h3>صِناعَةُ أَرْبَعَةِ مُرَبَّعاتٍ</h3>
+<img class="bookpg" src="m1-p17.jpg" alt="صفحة ١٧ من كتاب التلميذ" loading="lazy">
+<div class="dash"><p>كَمْ ضِلْعًا لِلْمُثَلَّثِ؟ <button class="say" data-id="m-shapes-3" data-say="كَمْ ضِلْعًا لِلْمُثَلَّثِ؟"></button></p>
+<div class="quiz row"><button class="opt" data-ok="1">٣</button><button class="opt">٤</button><button class="opt">٥</button></div><p>كَمْ ضِلْعًا لِلْمُضَلَّعِ الخُماسِيِّ؟ </p>
+<div class="quiz row"><button class="opt">٦</button><button class="opt" data-ok="1">٥</button><button class="opt">٤</button></div><p>كَمْ ضِلْعًا لِلْمُضَلَّعِ السُّداسِيِّ؟ </p>
+<div class="quiz row"><button class="opt" data-ok="1">٦</button><button class="opt">٥</button><button class="opt">٨</button></div></div>
+</div></section>
+<section data-title="ماذا تعلمت"><div class="pgin">
+<div class="learned"><b>ماذا تَعَلَّمْتُ؟ <button class="say" data-id="m-shapes-end" data-say="ماذا تَعَلَّمْتُ؟ أُسَمّي الدّائِرَةَ وَالمُرَبَّعَ وَالمُسْتَطيلَ وَالمُثَلَّثَ. أَعُدُّ أَضْلاعَ الأَشْكالِ."></button></b><ul><li>أُسَمّي الدّائِرَةَ وَالمُرَبَّعَ وَالمُسْتَطيلَ وَالمُثَلَّثَ.</li><li>أَعُدُّ أَضْلاعَ الأَشْكالِ.</li></ul></div>
+</div></section>
+<section class="cover backc" data-title="أحسنت"><div class="orn"></div><div class="pgin">
+ <h1>أَحْسَنْتَ!</h1><p>أُسَمّي الدّائِرَةَ وَالمُرَبَّعَ وَالمُسْتَطيلَ وَالمُثَلَّثَ.</p>
+ <a class="btn ora" href="g1-math-solids.html">الدرس التالي: المجسمات</a>
+ <a class="btn" href="subject.html#g1-math-t1">العودة إلى كتاب المادة</a>
+</div></section>
+</template>
+
+<script>window.DL='g1-math-shapes-offline.html';window.DLNAME='ما الشكل؟.html';window.CRUMBS=[['grade.html#g1','الصف الأول'],['subject.html#g1-math-t1','الرياضيات – الفصل الأول'],['','ما الشكل؟']];</script>
+<script src="app.js"></script>
+</body></html>

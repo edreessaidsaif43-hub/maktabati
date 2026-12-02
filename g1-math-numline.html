@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>خط الأعداد</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css"></head>
+<body class="sci">
+<header class="top"></header>
+<main class="stage"><div class="scene"><div class="book" id="book" aria-live="polite"></div></div><div class="ctrl" id="ctrl"></div><div class="toc" id="toc"></div></main>
+
+<template id="pages">
+<section class="cover" data-title="الغلاف"><div class="orn"></div><div class="pgin">
+ <span class="kicker">الْوَحْدَةُ الثّانِيَةُ: الأَعْدادُ · ٢-٤</span><h1>خط الأعداد</h1>
+ <img src="m1-p41.jpg" alt="صفحة من كتاب الرياضيات">
+ <p>اِقْلِبِ الصَّفْحَةَ لِنَبْدَأَ <button class="say" data-id="m-numline-cover" data-say="الدَّرْسُ الرّابِعُ: خَطُّ الأَعْدادِ."></button></p>
+</div></section>
+<section data-title="أوجد الفرق"><div class="pgin">
+<div class="tab"><b>الدَّرْسُ<br>٢-٤</b><span>خَطُّ الأَعْدادِ</span></div>
+<div class="vocab"><b>مُفْرَداتٌ لِلتَّعَلُّمِ <button class="say" data-id="m-numline-v" data-say="مُفْرَداتٌ لِلتَّعَلُّمِ: خَطُّ الأَعْدادِ، أَوْجِدِ الفَرْقَ."></button></b><div><span class="vw">خَطُّ الأَعْدادِ</span><span class="vw">أَوْجِدِ الفَرْقَ</span></div></div>
+<img class="bookpg" src="m1-p41.jpg" alt="صفحة ٤١ من كتاب التلميذ" loading="lazy">
+<div class="box">الفَرْقُ بَيْنَ العَدَدِ خَمْسَةٍ وَالعَدَدِ ثَمانِيَةٍ هُوَ ثَلاثَةٌ: نَقْفِزُ مِنْ ٥ إِلى ٨ ثَلاثَ قَفَزاتٍ. <button class="say" data-id="m-numline-1" data-say="أَوْجِدِ الفَرْقَ. الفَرْقُ بَيْنَ العَدَدِ خَمْسَةٍ وَالعَدَدِ ثَمانِيَةٍ هُوَ ثَلاثَةٌ. نَقْفِزُ عَلى خَطِّ الأَعْدادِ مِنْ خَمْسَةٍ إِلى ثَمانِيَةٍ: واحِدٌ، اثْنانِ، ثَلاثَةٌ."></button></div>
+<div class="nl"><span class="">٤</span><span class="on">٥</span><span class="">٦</span><span class="">٧</span><span class="on">٨</span><span class="">٩</span><span class="">١٠</span><span class="">١١</span><span class="">١٢</span></div>
+</div></section>
+<section data-title="أقفز على الخط"><div class="pgin">
+<h3>أَقْفِزُ عَلى خَطِّ الأَعْدادِ</h3>
+<div class="dash"><div class="nl"><span class="">٨</span><span class="on">٩</span><span class="">١٠</span><span class="">١١</span><span class="">١٢</span><span class="">١٣</span><span class="">١٤</span><span class="on">١٥</span><span class="">١٦</span><span class="">١٧</span><span class="">١٨</span><span class="">١٩</span><span class="">٢٠</span></div><p>الفَرْقُ بَيْنَ ٩ وَ١٥ = ؟ <button class="say" data-id="m-numline-2" data-say="كَمْ قَفْزَةً مِنْ تِسْعَةٍ إِلى خَمْسَةَ عَشَرَ؟"></button></p>
+<div class="quiz row"><button class="opt">٥</button><button class="opt" data-ok="1">٦</button><button class="opt">٧</button></div>
+<p>الفَرْقُ بَيْنَ ١٢ وَ١٧ = ؟ </p>
+<div class="quiz row"><button class="opt" data-ok="1">٥</button><button class="opt">٤</button><button class="opt">٦</button></div></div>
+</div></section>
+<section data-title="القفز إلى الخلف"><div class="pgin">
+<h3>القَفْزُ خُطْوَتَيْنِ إِلى الخَلْفِ</h3>
+<img class="bookpg" src="m1-p42.jpg" alt="صفحة ٤٢ من كتاب التلميذ" loading="lazy">
+<p>عِنْدَما يَقْفِزُ مُحَمَّدٌ إِلى الوَراءِ خُطْوَتَيْنِ، إِلى أَيِّ مُرَبَّعٍ سَيَصِلُ؟ <button class="say" data-id="m-numline-3" data-voice="Puck" data-say="يَقِفُ مُحَمَّدٌ عَلى العَدَدِ سَبْعَةَ عَشَرَ. عِنْدَما يَقْفِزُ إِلى الوَراءِ خُطْوَتَيْنِ، إِلى أَيِّ مُرَبَّعٍ سَيَصِلُ؟"></button></p>
+<div class="dash"><p>١٧ − ٢ = ؟ </p>
+<div class="quiz row"><button class="opt" data-ok="1">١٥</button><button class="opt">١٦</button><button class="opt">١٩</button></div><p>١٤ − ٢ = ؟ </p>
+<div class="quiz row"><button class="opt">١١</button><button class="opt" data-ok="1">١٢</button><button class="opt">١٦</button></div><p>١١ + ٢ = ؟ </p>
+<div class="quiz row"><button class="opt" data-ok="1">١٣</button><button class="opt">٩</button><button class="opt">١٢</button></div></div>
+</div></section>
+<section data-title="ماذا تعلمت"><div class="pgin">
+<div class="learned"><b>ماذا تَعَلَّمْتُ؟ <button class="say" data-id="m-numline-end" data-say="ماذا تَعَلَّمْتُ؟ أَسْتَخْدِمُ خَطَّ الأَعْدادِ لِأَجِدَ الفَرْقَ. أَقْفِزُ إِلى الأَمامِ لِلْجَمْعِ، وَإِلى الخَلْفِ لِلطَّرْحِ."></button></b><ul><li>أَسْتَخْدِمُ خَطَّ الأَعْدادِ لِأَجِدَ الفَرْقَ.</li><li>أَقْفِزُ إِلى الأَمامِ لِلْجَمْعِ، وَإِلى الخَلْفِ لِلطَّرْحِ.</li></ul></div>
+</div></section>
+<section class="cover backc" data-title="أحسنت"><div class="orn"></div><div class="pgin">
+ <h1>أَحْسَنْتَ!</h1><p>أَسْتَخْدِمُ خَطَّ الأَعْدادِ لِأَجِدَ الفَرْقَ.</p>
+ <a class="btn ora" href="g1-math-shoes.html">الدرس التالي: كومة صناديق الأحذية</a>
+ <a class="btn" href="subject.html#g1-math-t1">العودة إلى كتاب المادة</a>
+</div></section>
+</template>
+
+<script>window.DL='g1-math-numline-offline.html';window.DLNAME='خط الأعداد.html';window.CRUMBS=[['grade.html#g1','الصف الأول'],['subject.html#g1-math-t1','الرياضيات – الفصل الأول'],['','خط الأعداد']];</script>
+<script src="app.js"></script>
+</body></html>

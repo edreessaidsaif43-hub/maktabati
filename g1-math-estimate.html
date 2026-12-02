@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>التقدير والعد</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css"></head>
+<body class="sci">
+<header class="top"></header>
+<main class="stage"><div class="scene"><div class="book" id="book" aria-live="polite"></div></div><div class="ctrl" id="ctrl"></div><div class="toc" id="toc"></div></main>
+
+<template id="pages">
+<section class="cover" data-title="الغلاف"><div class="orn"></div><div class="pgin">
+ <span class="kicker">الْوَحْدَةُ الأولى: الأَعْدادُ · ١-٦</span><h1>التقدير والعد</h1>
+ <img src="m1-p14.jpg" alt="صفحة من كتاب الرياضيات">
+ <p>اِقْلِبِ الصَّفْحَةَ لِنَبْدَأَ <button class="say" data-id="m-estimate-cover" data-say="الدَّرْسُ السّادِسُ: التَّقْديرُ وَالعَدُّ."></button></p>
+</div></section>
+<section data-title="خمن ثم عد"><div class="pgin">
+<div class="tab"><b>الدَّرْسُ<br>١-٦</b><span>التَّقْديرُ وَالعَدُّ</span></div>
+<div class="vocab"><b>مُفْرَداتٌ لِلتَّعَلُّمِ <button class="say" data-id="m-estimate-v" data-say="مُفْرَداتٌ لِلتَّعَلُّمِ: خَمِّنْ، عُدَّ، التَّقْديرُ."></button></b><div><span class="vw">خَمِّنْ</span><span class="vw">عُدَّ</span><span class="vw">التَّقْديرُ</span></div></div>
+<img class="bookpg" src="m1-p14.jpg" alt="صفحة ١٤ من كتاب التلميذ" loading="lazy">
+<div class="box">نُخَمِّنُ أَوَّلًا: كَمْ عَدَدُ المُكَعَّباتِ؟ ثُمَّ نَعُدُّها لِنَعْرِفَ العَدَدَ الصَّحيحَ. <button class="say" data-id="m-estimate-1" data-say="نُخَمِّنُ أَوَّلًا: كَمْ عَدَدُ المُكَعَّباتِ في الوِعاءِ؟ ثُمَّ نَعُدُّها: واحِدٌ، اثْنانِ، ثَلاثَةٌ، لِنَعْرِفَ العَدَدَ الصَّحيحَ."></button></div>
+</div></section>
+<section data-title="ألعب: خمن وعد"><div class="pgin">
+<h3>أَلْعَبُ: خَمِّنْ، ثُمَّ عُدَّ</h3>
+<div class="dash"><div class="objs">🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬🍬</div><p>كَمْ قِطْعَةَ حَلْوى؟ <button class="say" data-id="m-estimate-2" data-say="خَمِّنْ أَوَّلًا، ثُمَّ عُدَّ: كَمْ قِطْعَةَ حَلْوى؟"></button></p>
+<div class="quiz row"><button class="opt">١٠</button><button class="opt" data-ok="1">١٢</button><button class="opt">١٥</button></div>
+<div class="objs">🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦</div><p>كَمْ مُكَعَّبًا؟ </p>
+<div class="quiz row"><button class="opt" data-ok="1">١٥</button><button class="opt">١٣</button><button class="opt">١٨</button></div>
+<div class="objs">🌟🌟🌟🌟🌟🌟🌟🌟🌟</div><p>كَمْ نَجْمَةً؟ </p>
+<div class="quiz row"><button class="opt">٨</button><button class="opt" data-ok="1">٩</button><button class="opt">١١</button></div></div>
+</div></section>
+<section data-title="أقرب تقدير"><div class="pgin">
+<h3>أَيُّ تَخْمينٍ أَقْرَبُ؟</h3>
+<div class="dash"><div class="objs">🐞🐞🐞🐞🐞🐞🐞🐞🐞🐞🐞🐞🐞🐞🐞🐞🐞🐞</div><p>خَمَّنَ أَحْمَدُ ٥، وَخَمَّنَتْ مَرْيَمُ ٢٠. مَنْ تَخْمينُهُ أَقْرَبُ؟ <button class="say" data-id="m-estimate-3" data-say="خَمَّنَ أَحْمَدُ ٥، وَخَمَّنَتْ مَرْيَمُ ٢٠. مَنْ تَخْمينُهُ أَقْرَبُ؟"></button></p>
+<div class="quiz row"><button class="opt">أَحْمَدُ</button><button class="opt" data-ok="1">مَرْيَمُ</button></div>
+<p>كَمْ دُعْسوقَةً في الصّورَةِ؟ </p><button class="btn ora reveal">اعرف الإجابة</button><div class="ans">عَدَدُها ١٨ دُعْسوقَةً، فَتَخْمينُ مَرْيَمَ أَقْرَبُ 👏</div></div>
+</div></section>
+<section data-title="ماذا تعلمت"><div class="pgin">
+<div class="learned"><b>ماذا تَعَلَّمْتُ؟ <button class="say" data-id="m-estimate-end" data-say="ماذا تَعَلَّمْتُ؟ أُخَمِّنُ عَدَدَ الأَشْياءِ ثُمَّ أَعُدُّها. التَّخْمينُ الجَيِّدُ يَكونُ قَريبًا مِنَ العَدَدِ الصَّحيحِ."></button></b><ul><li>أُخَمِّنُ عَدَدَ الأَشْياءِ ثُمَّ أَعُدُّها.</li><li>التَّخْمينُ الجَيِّدُ يَكونُ قَريبًا مِنَ العَدَدِ الصَّحيحِ.</li></ul></div>
+</div></section>
+<section class="cover backc" data-title="أحسنت"><div class="orn"></div><div class="pgin">
+ <h1>أَحْسَنْتَ!</h1><p>أُخَمِّنُ عَدَدَ الأَشْياءِ ثُمَّ أَعُدُّها.</p>
+ <a class="btn ora" href="g1-math-shapes.html">الدرس التالي: الأشكال</a>
+ <a class="btn" href="subject.html#g1-math-t1">العودة إلى كتاب المادة</a>
+</div></section>
+</template>
+
+<script>window.DL='g1-math-estimate-offline.html';window.DLNAME='التقدير والعد.html';window.CRUMBS=[['grade.html#g1','الصف الأول'],['subject.html#g1-math-t1','الرياضيات – الفصل الأول'],['','التقدير والعد']];</script>
+<script src="app.js"></script>
+</body></html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>المجسمات</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css"></head>
+<body class="sci">
+<header class="top"></header>
+<main class="stage"><div class="scene"><div class="book" id="book" aria-live="polite"></div></div><div class="ctrl" id="ctrl"></div><div class="toc" id="toc"></div></main>
+
+<template id="pages">
+<section class="cover" data-title="الغلاف"><div class="orn"></div><div class="pgin">
+ <span class="kicker">الْوَحْدَةُ الأولى: الأَشْكالُ · ١-٨</span><h1>المجسمات</h1>
+ <img src="m1-p18.jpg" alt="صفحة من كتاب الرياضيات">
+ <p>اِقْلِبِ الصَّفْحَةَ لِنَبْدَأَ <button class="say" data-id="m-solids-cover" data-say="الدَّرْسُ الثّامِنُ: المُجَسَّماتُ."></button></p>
+</div></section>
+<section data-title="المجسمات"><div class="pgin">
+<div class="tab"><b>الدَّرْسُ<br>١-٨</b><span>المُجَسَّماتُ</span></div>
+<div class="vocab"><b>مُفْرَداتٌ لِلتَّعَلُّمِ <button class="say" data-id="m-solids-v" data-say="مُفْرَداتٌ لِلتَّعَلُّمِ: المُكَعَّبُ، مَنْشورٌ رُباعِيٌّ، الكُرَةُ، المَخْروطُ، الهَرَمُ، المَنْشورُ الثُّلاثِيُّ."></button></b><div><span class="vw">المُكَعَّبُ</span><span class="vw">مَنْشورٌ رُباعِيٌّ</span><span class="vw">الكُرَةُ</span><span class="vw">المَخْروطُ</span><span class="vw">الهَرَمُ</span><span class="vw">المَنْشورُ الثُّلاثِيُّ</span></div></div>
+<img class="bookpg" src="m1-p18.jpg" alt="صفحة ١٨ من كتاب التلميذ" loading="lazy">
+<p>ما المُجَسَّماتُ الَّتي يُمْكِنُ أَنْ نَصْنَعَها بِاسْتِخْدامِ الأَشْكالِ الثُّنائِيَّةِ الأَبْعادِ؟ <button class="say" data-id="m-solids-1" data-say="ما المُجَسَّماتُ الَّتي يُمْكِنُ أَنْ نَصْنَعَها بِاسْتِخْدامِ الأَشْكالِ الثُّنائِيَّةِ الأَبْعادِ؟ سِتَّةُ مُرَبَّعاتٍ تَصْنَعُ مُكَعَّبًا."></button></p>
+</div></section>
+<section data-title="أين أرى المجسمات؟"><div class="pgin">
+<h3>المُجَسَّماتُ مِنْ حَوْلِنا</h3>
+<div class="dash place"><div class="row"><button class="chip" data-k="b">كُرَةٌ</button><button class="chip" data-k="c">مُكَعَّبٌ</button><button class="chip" data-k="k">مَخْروطٌ</button></div>
+<div class="grid3 match"><div><div class="objs">⚽</div><span class="slot" data-k="b">؟</span></div><div><div class="objs">🎲</div><span class="slot" data-k="c">؟</span></div><div><div class="objs">🍦</div><span class="slot" data-k="k">؟</span></div></div></div>
+<p><button class="say" data-id="m-solids-2" data-say="الكُرَةُ تُشْبِهُ كُرَةَ القَدَمِ، وَالمُكَعَّبُ يُشْبِهُ حَجَرَ النَّرْدِ، وَالمَخْروطُ يُشْبِهُ قِمْعَ المُثَلَّجاتِ."></button></p>
+</div></section>
+<section data-title="أصنع مجسما"><div class="pgin">
+<h3>ماذا نَصْنَعُ؟</h3>
+<div class="dash"><p>سِتَّةُ مُرَبَّعاتٍ تَصْنَعُ: <button class="say" data-id="m-solids-3" data-say="سِتَّةُ مُرَبَّعاتٍ تَصْنَعُ:"></button></p>
+<div class="quiz row"><button class="opt" data-ok="1">مُكَعَّبًا</button><button class="opt">كُرَةً</button><button class="opt">مَخْروطًا</button></div>
+<p>أَرْبَعَةُ مُثَلَّثاتٍ وَمُرَبَّعٌ تَصْنَعُ: </p>
+<div class="quiz row"><button class="opt">مُكَعَّبًا</button><button class="opt" data-ok="1">هَرَمًا</button><button class="opt">كُرَةً</button></div>
+<p>أَيُّ مُجَسَّمٍ يَتَدَحْرَجُ بِسُهولَةٍ؟ </p>
+<div class="quiz row"><button class="opt">المُكَعَّبُ</button><button class="opt">الهَرَمُ</button><button class="opt" data-ok="1">الكُرَةُ</button></div></div>
+</div></section>
+<section data-title="ماذا تعلمت"><div class="pgin">
+<div class="learned"><b>ماذا تَعَلَّمْتُ؟ <button class="say" data-id="m-solids-end" data-say="ماذا تَعَلَّمْتُ؟ أُسَمّي المُجَسَّماتِ: المُكَعَّبَ وَالكُرَةَ وَالمَخْروطَ وَالهَرَمَ وَالمَنْشورَ. أَصْنَعُ المُجَسَّماتِ مِنَ الأَشْكالِ."></button></b><ul><li>أُسَمّي المُجَسَّماتِ: المُكَعَّبَ وَالكُرَةَ وَالمَخْروطَ وَالهَرَمَ وَالمَنْشورَ.</li><li>أَصْنَعُ المُجَسَّماتِ مِنَ الأَشْكالِ.</li></ul></div>
+</div></section>
+<section class="cover backc" data-title="أحسنت"><div class="orn"></div><div class="pgin">
+ <h1>أَحْسَنْتَ!</h1><p>أُسَمّي المُجَسَّماتِ: المُكَعَّبَ وَالكُرَةَ وَالمَخْروطَ وَالهَرَمَ وَالمَنْشورَ.</p>
+ <a class="btn ora" href="g1-math-patterns.html">الدرس التالي: الأنماط والتماثل</a>
+ <a class="btn" href="subject.html#g1-math-t1">العودة إلى كتاب المادة</a>
+</div></section>
+</template>
+
+<script>window.DL='g1-math-solids-offline.html';window.DLNAME='المجسمات.html';window.CRUMBS=[['grade.html#g1','الصف الأول'],['subject.html#g1-math-t1','الرياضيات – الفصل الأول'],['','المجسمات']];</script>
+<script src="app.js"></script>
+</body></html>

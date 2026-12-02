@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>دعنا نتذكر</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css"></head>
+<body class="sci">
+<header class="top"></header>
+<main class="stage"><div class="scene"><div class="book" id="book" aria-live="polite"></div></div><div class="ctrl" id="ctrl"></div><div class="toc" id="toc"></div></main>
+
+<template id="pages">
+<section class="cover" data-title="الغلاف"><div class="orn"></div><div class="pgin">
+ <span class="kicker">الوَحْدَةُ ١: حاسوبي · الدَّرْسُ ١.٥</span><h1>دعنا نتذكر</h1>
+ <img src="it1-p045.jpg" alt="صفحة من كتاب تقنية المعلومات">
+ <p>اِقْلِبِ الصَّفْحَةَ لِنَبْدَأَ <button class="say" data-id="it-remember-cover" data-say="الدَّرْسُ الخامِسُ: دَعْنا نَتَذَكَّرْ."></button></p>
+</div></section>
+<section data-title="أصل الأجزاء"><div class="pgin">
+<div class="tab"><b>الدَّرْسُ<br>١.٥</b><span>دَعْنا نَتَذَكَّرْ</span></div>
+<img class="bookpg" src="it1-p045.jpg" alt="صفحة من كتاب عالمي الرقمي" loading="lazy">
+<div class="dash place"><b>أَصِلُ أَجْزاءَ الحاسوبِ:</b><div class="row"><button class="chip" data-k="0">🖥️</button><button class="chip" data-k="1">⌨️</button><button class="chip" data-k="2">🖱️</button><button class="chip" data-k="3">🗄️</button></div><div class="grid2" style="align-items:center;margin-top:.4em"><b>الفَأْرَةُ</b><span class="slot" data-k="2">؟</span><b>الشّاشَةُ</b><span class="slot" data-k="0">؟</span><b>وَحْدَةُ النِّظامِ</b><span class="slot" data-k="3">؟</span><b>لَوْحَةُ المَفاتيحِ</b><span class="slot" data-k="1">؟</span></div></div>
+<p><button class="say" data-id="it-remember-1" data-say="دَعْنا نَتَذَكَّرْ. أَصِلْ أَجْزاءَ الحاسوبِ بِأَسْمائِها: الشّاشَةُ، وَلَوْحَةُ المَفاتيحِ، وَالفَأْرَةُ، وَوَحْدَةُ النِّظامِ."></button></p>
+</div></section>
+<section data-title="أجزاء الفأرة"><div class="pgin">
+<div class="dash"><div class="dash place"><b>صِلْ رَقْمَ الجُزْءِ بِاسْمِهِ (كَما في الكِتابِ):</b><div class="row"><button class="chip" data-k="0">١</button><button class="chip" data-k="1">٢</button><button class="chip" data-k="2">٣</button></div><div class="grid2" style="align-items:center;margin-top:.4em"><b>زِرُّ الفَأْرَةِ الأَيْمَنُ</b><span class="slot" data-k="1">؟</span><b>زِرُّ الفَأْرَةِ الأَيْسَرُ</b><span class="slot" data-k="2">؟</span><b>عَجَلَةُ التَّمْريرِ</b><span class="slot" data-k="0">؟</span></div></div></div>
+<img class="bookpg" src="it1-p046.jpg" alt="صفحة من كتاب عالمي الرقمي" loading="lazy">
+<div class="dash"><p>مِفْتاحُ المَسافَةِ لِإِضافَةِ فَراغٍ بَيْنَ الكَلِماتِ هُوَ: <button class="say" data-id="it-remember-2" data-say="مِفْتاحُ المَسافَةِ لِإِضافَةِ فَراغٍ بَيْنَ الكَلِماتِ هُوَ:"></button></p>
+<div class="quiz row"><button class="opt" data-ok="1">Spacebar</button><button class="opt">Backspace</button></div><p>مِفْتاحُ الحَذْفِ لِلْخَلْفِ هُوَ: </p>
+<div class="quiz row"><button class="opt">Spacebar</button><button class="opt" data-ok="1">Backspace</button></div></div>
+</div></section>
+<section data-title="السلوك الصحيح"><div class="pgin">
+<h3>ضَعْ عَلامَةَ ✓ أَسْفَلَ السُّلوكِ الصَّحيحِ</h3>
+<div class="grid2 picks"><button class="pick tcard" data-ok="1"><i>🧼</i><span>أَغْسِلُ يَدَيَّ قَبْلَ اسْتِخْدامِ الحاسوبِ</span><span class="mark">✓</span></button><button class="pick tcard" data-why="قَدْ يَنْسَكِبُ العَصيرُ عَلى الجِهازِ"><i>🥤</i><span>أَضَعُ العَصيرَ بِجانِبِ لَوْحَةِ المَفاتيحِ</span><span class="mark">✗</span></button><button class="pick tcard" data-why="كُنْ حَذِرًا مَعَ الأَسْلاكِ"><i>🔌</i><span>أَسْحَبُ السِّلْكَ بِقُوَّةٍ</span><span class="mark">✗</span></button><button class="pick tcard" data-ok="1"><i>🧍</i><span>أَجْلِسُ بِطَريقَةٍ صَحيحَةٍ</span><span class="mark">✓</span></button></div>
+<p><button class="say" data-id="it-remember-3" data-say="ضَعْ عَلامَةَ صَحٍّ أَسْفَلَ السُّلوكِ الصَّحيحِ."></button></p>
+</div></section>
+<section data-title="ماذا تعلمت"><div class="pgin">
+<div class="learned"><b>ماذا تَعَلَّمْتُ؟ <button class="say" data-id="it-remember-end" data-say="ماذا تَعَلَّمْتُ؟ أَتَذَكَّرُ أَجْزاءَ الحاسوبِ وَأَجْزاءَ الفَأْرَةِ. أَعْرِفُ مِفْتاحَيِ المَسافَةِ وَالحَذْفِ."></button></b><ul><li>أَتَذَكَّرُ أَجْزاءَ الحاسوبِ وَأَجْزاءَ الفَأْرَةِ.</li><li>أَعْرِفُ مِفْتاحَيِ المَسافَةِ وَالحَذْفِ.</li></ul></div>
+</div></section>
+<section class="cover backc" data-title="أحسنت"><div class="orn"></div><div class="pgin">
+ <h1>أَحْسَنْتَ!</h1><p>أَتَذَكَّرُ أَجْزاءَ الحاسوبِ وَأَجْزاءَ الفَأْرَةِ.</p>
+ <a class="btn ora" href="g1-it-apply.html">الدرس التالي: لنطبق معا</a>
+ <a class="btn" href="subject.html#g1-it-t1">العودة إلى كتاب المادة</a>
+</div></section>
+</template>
+
+<script>window.DL='g1-it-remember-offline.html';window.DLNAME='دعنا نتذكر.html';window.CRUMBS=[['grade.html#g1','الصف الأول'],['subject.html#g1-it-t1','تقنية المعلومات – الفصل الأول'],['','دعنا نتذكر']];</script>
+<script src="app.js"></script>
+</body></html>

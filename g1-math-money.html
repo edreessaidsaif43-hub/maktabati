@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>النقود</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css"></head>
+<body class="sci">
+<header class="top"></header>
+<main class="stage"><div class="scene"><div class="book" id="book" aria-live="polite"></div></div><div class="ctrl" id="ctrl"></div><div class="toc" id="toc"></div></main>
+
+<template id="pages">
+<section class="cover" data-title="الغلاف"><div class="orn"></div><div class="pgin">
+ <span class="kicker">الْوَحْدَةُ الثّانِيَةُ: الأَعْدادُ · ٢-٦</span><h1>النقود</h1>
+ <img src="m1-p44.jpg" alt="صفحة من كتاب الرياضيات">
+ <p>اِقْلِبِ الصَّفْحَةَ لِنَبْدَأَ <button class="say" data-id="m-money-cover" data-say="الدَّرْسُ السّادِسُ: النُّقودُ."></button></p>
+</div></section>
+<section data-title="الأوراق النقدية"><div class="pgin">
+<div class="tab"><b>الدَّرْسُ<br>٢-٦</b><span>النُّقودُ</span></div>
+<div class="vocab"><b>مُفْرَداتٌ لِلتَّعَلُّمِ <button class="say" data-id="m-money-v" data-say="مُفْرَداتٌ لِلتَّعَلُّمِ: رِيالٌ، ٥ رِيالاتٍ، ١٠ رِيالاتٍ."></button></b><div><span class="vw">رِيالٌ</span><span class="vw">٥ رِيالاتٍ</span><span class="vw">١٠ رِيالاتٍ</span></div></div>
+<img class="bookpg" src="m1-p44.jpg" alt="صفحة ٤٤ من كتاب التلميذ" loading="lazy">
+<p>حَوِّطِ الأَوْراقَ النَّقْدِيَّةَ اللّازِمَةَ لِشِراءِ ما تُريدُ: الزَّرافَةُ ثَمَنُها ١٦ رِيالًا. <button class="say" data-id="m-money-1" data-say="حَوِّطِ الأَوْراقَ النَّقْدِيَّةَ اللّازِمَةَ لِشِراءِ ما تُريدُ. ثَمَنُ الزَّرافَةِ سِتَّةَ عَشَرَ رِيالًا. عَشَرَةُ رِيالاتٍ وَخَمْسَةُ رِيالاتٍ وَرِيالٌ واحِدٌ تُساوي سِتَّةَ عَشَرَ رِيالًا."></button></p>
+</div></section>
+<section data-title="أعد النقود"><div class="pgin">
+<h3>أَعُدُّ النُّقودَ</h3>
+<img class="bookpg" src="m1-p45.jpg" alt="صفحة ٤٥ من كتاب التلميذ" loading="lazy">
+<div class="dash"><p>💵١٠ + 💵٥ + 💵١ = ؟ رِيالًا <button class="say" data-id="m-money-2" data-say="💵١٠ + 💵٥ + 💵١ = ؟ رِيالًا"></button></p>
+<div class="quiz row"><button class="opt">١٥</button><button class="opt" data-ok="1">١٦</button><button class="opt">١٧</button></div>
+<p>💵١٠ + 💵١٠ + 💵١ = ؟ رِيالًا </p>
+<div class="quiz row"><button class="opt" data-ok="1">٢١</button><button class="opt">٢٠</button><button class="opt">١٢</button></div>
+<p>مَعَ مَرْيَمَ ٣ أَوْراقٍ مِنْ فِئَةِ ١٠ رِيالاتٍ وَ٤ أَوْراقٍ مِنْ فِئَةِ ٥ رِيالاتٍ. كَمْ رِيالًا مَعَها؟ <button class="say" data-id="m-money-3" data-say="مَعَ مَرْيَمَ ثَلاثُ أَوْراقٍ مِنْ فِئَةِ عَشَرَةِ رِيالاتٍ، وَأَرْبَعُ أَوْراقٍ مِنْ فِئَةِ خَمْسَةِ رِيالاتٍ. فَكَمْ رِيالًا مَعَ مَرْيَمَ؟"></button></p>
+<div class="quiz row"><button class="opt">٣٥</button><button class="opt" data-ok="1">٥٠</button><button class="opt">٤٥</button></div>
+<p>مَعَ خَديجَةَ ٥ أَوْراقٍ نَقْدِيَّةٍ مَجْموعُها ٢٧ رِيالًا، فَما هَذِهِ الأَوْراقُ؟ </p><button class="btn ora reveal">اعرف الإجابة</button><div class="ans">١٠ + ١٠ + ٥ + ١ + ١ = ٢٧ رِيالًا 💰</div></div>
+</div></section>
+<section data-title="ماذا تعلمت"><div class="pgin">
+<div class="learned"><b>ماذا تَعَلَّمْتُ؟ <button class="say" data-id="m-money-end" data-say="ماذا تَعَلَّمْتُ؟ أَعْرِفُ الأَوْراقَ النَّقْدِيَّةَ: ١ وَ٥ وَ١٠ رِيالاتٍ. أَجْمَعُ النُّقودَ لِأَعْرِفَ المَجْموعَ."></button></b><ul><li>أَعْرِفُ الأَوْراقَ النَّقْدِيَّةَ: ١ وَ٥ وَ١٠ رِيالاتٍ.</li><li>أَجْمَعُ النُّقودَ لِأَعْرِفَ المَجْموعَ.</li></ul></div>
+</div></section>
+<section class="cover backc" data-title="أحسنت"><div class="orn"></div><div class="pgin">
+ <h1>أَحْسَنْتَ!</h1><p>أَعْرِفُ الأَوْراقَ النَّقْدِيَّةَ: ١ وَ٥ وَ١٠ رِيالاتٍ.</p>
+ <a class="btn ora" href="subject.html#g1-math-t1">العودة إلى المحتويات</a>
+ <a class="btn" href="subject.html#g1-math-t1">العودة إلى كتاب المادة</a>
+</div></section>
+</template>
+
+<script>window.DL='g1-math-money-offline.html';window.DLNAME='النقود.html';window.CRUMBS=[['grade.html#g1','الصف الأول'],['subject.html#g1-math-t1','الرياضيات – الفصل الأول'],['','النقود']];</script>
+<script src="app.js"></script>
+</body></html>

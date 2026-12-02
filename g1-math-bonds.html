@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أزواج الأعداد</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css"></head>
+<body class="sci">
+<header class="top"></header>
+<main class="stage"><div class="scene"><div class="book" id="book" aria-live="polite"></div></div><div class="ctrl" id="ctrl"></div><div class="toc" id="toc"></div></main>
+
+<template id="pages">
+<section class="cover" data-title="الغلاف"><div class="orn"></div><div class="pgin">
+ <span class="kicker">الْوَحْدَةُ الأولى: الأَعْدادُ · ١-٤</span><h1>أزواج الأعداد</h1>
+ <img src="m1-p12.jpg" alt="صفحة من كتاب الرياضيات">
+ <p>اِقْلِبِ الصَّفْحَةَ لِنَبْدَأَ <button class="say" data-id="m-bonds-cover" data-say="الدَّرْسُ الرّابِعُ: أَزْواجُ الأَعْدادِ."></button></p>
+</div></section>
+<section data-title="أزواج الأعداد"><div class="pgin">
+<div class="tab"><b>الدَّرْسُ<br>١-٤</b><span>أَزْواجُ الأَعْدادِ</span></div>
+<div class="vocab"><b>مُفْرَداتٌ لِلتَّعَلُّمِ <button class="say" data-id="m-bonds-v" data-say="مُفْرَداتٌ لِلتَّعَلُّمِ: أَزْواجُ الأَعْدادِ."></button></b><div><span class="vw">أَزْواجُ الأَعْدادِ</span></div></div>
+<img class="bookpg" src="m1-p12.jpg" alt="صفحة ١٢ من كتاب التلميذ" loading="lazy">
+<div class="box">العَدَدانِ خَمْسَةٌ وَواحِدٌ هُما زَوْجانِ عَدَدِيّانِ مَجْموعُهُما سِتَّةٌ. وَالعَدَدانِ أَرْبَعَةٌ وَثَلاثَةٌ زَوْجانِ عَدَدِيّانِ مَجْموعُهُما سَبْعَةٌ. <button class="say" data-id="m-bonds-1" data-say="العَدَدانِ خَمْسَةٌ وَواحِدٌ هُما زَوْجانِ عَدَدِيّانِ مَجْموعُهُما سِتَّةٌ. العَدَدانِ أَرْبَعَةٌ وَثَلاثَةٌ هُما زَوْجانِ عَدَدِيّانِ مَجْموعُهُما سَبْعَةٌ."></button></div>
+</div></section>
+<section data-title="بالأصابع"><div class="pgin">
+<h3>مَجْموعُ زَوْجِ الأَعْدادِ هُوَ...</h3>
+<div class="dash"><div class="eq">✋ <span>٥ + ٣</span> 🤟</div><p>٥ + ٣ = ؟ <button class="say" data-id="m-bonds-2" data-say="خَمْسَةٌ زائِدُ ثَلاثَةٍ يُساوي كَمْ؟"></button></p>
+<div class="quiz row"><button class="opt">٧</button><button class="opt" data-ok="1">٨</button><button class="opt">٩</button></div>
+<div class="eq"><span>٤ + ٢</span></div><p>٤ + ٢ = ؟ </p>
+<div class="quiz row"><button class="opt" data-ok="1">٦</button><button class="opt">٥</button><button class="opt">٧</button></div>
+<div class="eq"><span>٣ + ٤</span></div><p>٣ + ٤ = ؟ </p>
+<div class="quiz row"><button class="opt">٨</button><button class="opt">٦</button><button class="opt" data-ok="1">٧</button></div></div>
+</div></section>
+<section data-title="التركيب"><div class="pgin">
+<h3>التَّرْكيبُ: أَزْواجُ العَدَدِ ٧</h3>
+<img class="bookpg" src="m1-p21.jpg" alt="صفحة ٢١ من كتاب التلميذ" loading="lazy">
+<p>ما التَّرْكيبَةُ المَفْقودَةُ مِنْ أَزْواجِ العَدَدِ سَبْعَةٍ؟ <button class="say" data-id="m-bonds-3" data-say="ما التَّرْكيبَةُ المَفْقودَةُ مِنْ أَزْواجِ العَدَدِ سَبْعَةٍ؟ أَوْجِدِ الأَزْواجَ العَدَدِيَّةَ المُتَطابِقَةَ."></button></p>
+<div class="dash place"><b>أَكْمِلْ قِطَعَ التَّرْكيبِ لِيَصيرَ المَجْموعُ ٧:</b><div class="row"><button class="chip" data-k="0">٧</button><button class="chip" data-k="1">٦</button><button class="chip" data-k="2">٥</button><button class="chip" data-k="3">٤</button></div>
+<div class="grid2" style="align-items:center;margin-top:.4em"><b class="eq">🧩 ٠ +</b><span class="slot" data-k="0">؟</span><b class="eq">🧩 ١ +</b><span class="slot" data-k="1">؟</span><b class="eq">🧩 ٢ +</b><span class="slot" data-k="2">؟</span><b class="eq">🧩 ٣ +</b><span class="slot" data-k="3">؟</span></div></div>
+</div></section>
+<section data-title="ماذا تعلمت"><div class="pgin">
+<div class="learned"><b>ماذا تَعَلَّمْتُ؟ <button class="say" data-id="m-bonds-end" data-say="ماذا تَعَلَّمْتُ؟ زَوْجا العَدَدِ عَدَدانِ مَجْموعُهُما يُساوي العَدَدَ. أَزْواجُ العَدَدِ ٧: ٦ وَ١، ٥ وَ٢، ٤ وَ٣."></button></b><ul><li>زَوْجا العَدَدِ عَدَدانِ مَجْموعُهُما يُساوي العَدَدَ.</li><li>أَزْواجُ العَدَدِ ٧: ٦ وَ١، ٥ وَ٢، ٤ وَ٣.</li></ul></div>
+</div></section>
+<section class="cover backc" data-title="أحسنت"><div class="orn"></div><div class="pgin">
+ <h1>أَحْسَنْتَ!</h1><p>زَوْجا العَدَدِ عَدَدانِ مَجْموعُهُما يُساوي العَدَدَ.</p>
+ <a class="btn ora" href="g1-math-teens.html">الدرس التالي: أعداد أكثر من عشرة</a>
+ <a class="btn" href="subject.html#g1-math-t1">العودة إلى كتاب المادة</a>
+</div></section>
+</template>
+
+<script>window.DL='g1-math-bonds-offline.html';window.DLNAME='أزواج الأعداد.html';window.CRUMBS=[['grade.html#g1','الصف الأول'],['subject.html#g1-math-t1','الرياضيات – الفصل الأول'],['','أزواج الأعداد']];</script>
+<script src="app.js"></script>
+</body></html>

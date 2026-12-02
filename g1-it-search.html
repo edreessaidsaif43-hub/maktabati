@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ابحث</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css"></head>
+<body class="sci">
+<header class="top"></header>
+<main class="stage"><div class="scene"><div class="book" id="book" aria-live="polite"></div></div><div class="ctrl" id="ctrl"></div><div class="toc" id="toc"></div></main>
+
+<template id="pages">
+<section class="cover" data-title="الغلاف"><div class="orn"></div><div class="pgin">
+ <span class="kicker">الوَحْدَةُ ٣: لِنَتَصَفَّحْ · الدَّرْسُ ٣.٤</span><h1>ابحث</h1>
+ <img src="it1-p105.jpg" alt="صفحة من كتاب تقنية المعلومات">
+ <p>اِقْلِبِ الصَّفْحَةَ لِنَبْدَأَ <button class="say" data-id="it-search-cover" data-say="الدَّرْسُ الرّابِعُ: ابْحَثْ."></button></p>
+</div></section>
+<section data-title="محرك البحث"><div class="pgin">
+<div class="tab"><b>الدَّرْسُ<br>٣.٤</b><span>ابْحَثْ</span></div>
+<div class="vocab"><b>مُفْرَداتٌ لِلتَّعَلُّمِ <button class="say" data-id="it-search-v" data-say="مُفْرَداتٌ لِلتَّعَلُّمِ: مُحَرِّكُ البَحْثِ، كَلِمَةُ البَحْثِ."></button></b><div><span class="vw">مُحَرِّكُ البَحْثِ</span><span class="vw">كَلِمَةُ البَحْثِ</span></div></div>
+<img class="bookpg" src="it1-p105.jpg" alt="صفحة من كتاب عالمي الرقمي" loading="lazy"><img class="bookpg" src="it1-p106.jpg" alt="صفحة من كتاب عالمي الرقمي" loading="lazy">
+<p>يُمْكِنُكَ البَحْثُ عَنْ مَعْلوماتٍ حَوْلَ الحَيَواناتِ أَوِ الأَماكِنِ عَبْرَ الإِنْتَرْنِتِ. <button class="say" data-id="it-search-1" data-say="يُمْكِنُكَ البَحْثُ عَنْ مَعْلوماتٍ حَوْلَ الحَيَواناتِ أَوِ الأَماكِنِ عَبْرَ الإِنْتَرْنِتِ. اكْتُبْ عُنْوانَ مُحَرِّكِ البَحْثِ، ثُمَّ اضْغَطْ عَلى مِفْتاحِ الإِدْخالِ. ثُمَّ اكْتُبْ ما تَبْحَثُ عَنْهُ، وَاضْغَطْ عَلى مِفْتاحِ الإِدْخالِ."></button></p>
+</div></section>
+<section data-title="أبحث عن الحيوانات"><div class="pgin">
+<img class="bookpg" src="it1-p107.jpg" alt="صفحة من كتاب عالمي الرقمي" loading="lazy">
+<div class="dash"><div class="dash order" data-ans="🌐 افْتَحِ المُتَصَفِّحَ|🔎 افْتَحْ مُحَرِّكَ البَحْثِ|⌨️ اكْتُبْ: حَيَواناتٌ بَرِّيَّةٌ|↩️ اضْغَطْ مِفْتاحَ الإِدْخالِ"><b>رَتِّبْ خُطُواتِ البَحْثِ:</b><p class="wout" style="min-height:1.8em;font-weight:800;text-align:center;border-bottom:2px solid #7cc6d4"></p><div class="row wbank"><button class="wchip w">⌨️ اكْتُبْ: حَيَواناتٌ بَرِّيَّةٌ</button><button class="wchip w">↩️ اضْغَطْ مِفْتاحَ الإِدْخالِ</button><button class="wchip w">🌐 افْتَحِ المُتَصَفِّحَ</button><button class="wchip w">🔎 افْتَحْ مُحَرِّكَ البَحْثِ</button></div></div>
+<p><button class="say" data-id="it-search-2" data-say="ابْحَثْ عَنْ مَعْلوماتٍ حَوْلَ الحَيَواناتِ البَرِّيَّةِ في سَلْطَنَةِ عُمانَ، ثُمَّ اكْتُبْ أَسْماءَ ثَلاثَةٍ مِنْها."></button></p>
+<div class="leafs"><label><input placeholder="١">١</label><label><input placeholder="٢">٢</label><label><input placeholder="٣">٣</label></div></div>
+</div></section>
+<section data-title="ماذا تعلمت"><div class="pgin">
+<div class="learned"><b>ماذا تَعَلَّمْتُ؟ <button class="say" data-id="it-search-end" data-say="ماذا تَعَلَّمْتُ؟ أَسْتَخْدِمُ مُحَرِّكَ البَحْثِ لِأَجِدَ المَعْلوماتِ. أَبْحَثُ عَنِ الحَيَواناتِ البَرِّيَّةِ في سَلْطَنَةِ عُمانَ."></button></b><ul><li>أَسْتَخْدِمُ مُحَرِّكَ البَحْثِ لِأَجِدَ المَعْلوماتِ.</li><li>أَبْحَثُ عَنِ الحَيَواناتِ البَرِّيَّةِ في سَلْطَنَةِ عُمانَ.</li></ul></div>
+</div></section>
+<section class="cover backc" data-title="أحسنت"><div class="orn"></div><div class="pgin">
+ <h1>أَحْسَنْتَ!</h1><p>أَسْتَخْدِمُ مُحَرِّكَ البَحْثِ لِأَجِدَ المَعْلوماتِ.</p>
+ <a class="btn ora" href="subject.html#g1-it-t1">العودة إلى المحتويات</a>
+ <a class="btn" href="subject.html#g1-it-t1">العودة إلى كتاب المادة</a>
+</div></section>
+</template>
+
+<script>window.DL='g1-it-search-offline.html';window.DLNAME='ابحث.html';window.CRUMBS=[['grade.html#g1','الصف الأول'],['subject.html#g1-it-t1','تقنية المعلومات – الفصل الأول'],['','ابحث']];</script>
+<script src="app.js"></script>
+</body></html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الأعداد حتى عشرة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css"></head>
+<body class="sci">
+<header class="top"></header>
+<main class="stage"><div class="scene"><div class="book" id="book" aria-live="polite"></div></div><div class="ctrl" id="ctrl"></div><div class="toc" id="toc"></div></main>
+
+<template id="pages">
+<section class="cover" data-title="الغلاف"><div class="orn"></div><div class="pgin">
+ <span class="kicker">الْوَحْدَةُ الأولى: الأَعْدادُ · ١-١</span><h1>الأعداد حتى عشرة</h1>
+ <img src="m1-p04.jpg" alt="صفحة من كتاب الرياضيات">
+ <p>اِقْلِبِ الصَّفْحَةَ لِنَبْدَأَ <button class="say" data-id="m-count10-cover" data-say="الدَّرْسُ الأَوَّلُ: الأَعْدادُ حَتّى عَشَرَةٍ."></button></p>
+</div></section>
+<section data-title="أنظر وأعد"><div class="pgin">
+<div class="tab"><b>الدَّرْسُ<br>١-١</b><span>الأَعْدادُ حَتّى عَشَرَةٍ</span></div>
+<div class="vocab"><b>مُفْرَداتٌ لِلتَّعَلُّمِ <button class="say" data-id="m-count10-v" data-say="مُفْرَداتٌ لِلتَّعَلُّمِ: العَدُّ، كَمِ العَدَدُ؟، الأَعْدادُ مِنْ ١ إِلى ١٠."></button></b><div><span class="vw">العَدُّ</span><span class="vw">كَمِ العَدَدُ؟</span><span class="vw">الأَعْدادُ مِنْ ١ إِلى ١٠</span></div></div>
+<img class="bookpg" src="m1-p05.jpg" alt="صفحة ٥ من كتاب التلميذ" loading="lazy">
+<p>عُدَّ الأَشْياءَ في كُلِّ مَجْموعَةٍ، وَأَشِرْ إِلى العَدَدِ. <button class="say" data-id="m-count10-1" data-say="اُنْظُرْ إِلى الصّورَةِ. عُدَّ الأَشْياءَ في كُلِّ مَجْموعَةٍ: مَوْزَةٌ واحِدَةٌ، فيلانِ اثْنانِ، ثَلاثُ بَيْضاتٍ، أَرْبَعُ قِطَطٍ، خَمْسَةُ طُبولٍ، سِتُّ قُبَّعاتٍ، سَبْعُ فَراشاتٍ، ثَمانِيَةُ أَحْذِيَةٍ، تِسْعُ أَلْعابٍ، عَشْرُ كُراتٍ."></button></p>
+</div></section>
+<section data-title="أعد الأعداد"><div class="pgin">
+<h3>أَقْرَأُ الأَعْدادَ مِنْ ١ إِلى ١٠</h3>
+<div class="nl"><span class="">١</span><span class="">٢</span><span class="">٣</span><span class="">٤</span><span class="">٥</span><span class="">٦</span><span class="">٧</span><span class="">٨</span><span class="">٩</span><span class="">١٠</span></div>
+<p>اضْغَطْ عَلى الأَعْدادِ بِالتَّرْتيبِ مِنَ الأَصْغَرِ إِلى الأَكْبَرِ: <button class="say" data-id="m-count10-2" data-say="اضْغَطْ عَلى الأَعْدادِ بِالتَّرْتيبِ مِنْ واحِدٍ إِلى عَشَرَةٍ."></button></p>
+<div class="dash order" data-ans="١|٢|٣|٤|٥|٦|٧|٨|٩|١٠"><b>رَتِّبْ:</b><p class="wout" style="min-height:1.8em;font-size:1.2em;font-weight:800;text-align:center;border-bottom:2px solid #7cc6d4"></p><div class="row wbank"><button class="wchip w">٧</button><button class="wchip w">٢</button><button class="wchip w">١٠</button><button class="wchip w">٥</button><button class="wchip w">١</button><button class="wchip w">٩</button><button class="wchip w">٤</button><button class="wchip w">٦</button><button class="wchip w">٣</button><button class="wchip w">٨</button></div></div>
+</div></section>
+<section data-title="كم العدد؟"><div class="pgin">
+<h3>كَمِ العَدَدُ؟</h3>
+<img class="bookpg" src="m1-p06.jpg" alt="صفحة ٦ من كتاب التلميذ" loading="lazy">
+<div class="dash"><div class="objs">🐚🐚🐚🐚</div><p>كَمْ صَدَفَةً؟ <button class="say" data-id="m-count10-3" data-say="كَمْ صَدَفَةً في المَجْموعَةِ؟"></button></p>
+<div class="quiz row"><button class="opt">٣</button><button class="opt" data-ok="1">٤</button><button class="opt">٥</button></div>
+<div class="objs">🐌🐌🐌🐌🐌🐌</div><p>كَمْ حَلَزونًا؟ </p>
+<div class="quiz row"><button class="opt" data-ok="1">٦</button><button class="opt">٧</button><button class="opt">٥</button></div></div>
+</div></section>
+<section data-title="ألعب وأعد"><div class="pgin">
+<h3>أَلْعَبُ: عُدَّ وَاخْتَرِ العَدَدَ</h3>
+<div class="dash"><div class="objs">🍌</div><p>كَمْ مَوْزَةً؟ </p>
+<div class="quiz row"><button class="opt" data-ok="1">١</button><button class="opt">٢</button><button class="opt">٣</button></div>
+<div class="objs">🐘🐘</div><p>كَمْ فيلًا؟ </p>
+<div class="quiz row"><button class="opt">٣</button><button class="opt" data-ok="1">٢</button><button class="opt">١</button></div>
+<div class="objs">🦋🦋🦋🦋🦋🦋🦋</div><p>كَمْ فَراشَةً؟ </p>
+<div class="quiz row"><button class="opt">٨</button><button class="opt">٦</button><button class="opt" data-ok="1">٧</button></div>
+<div class="objs">⚽⚽⚽⚽⚽⚽⚽⚽⚽⚽</div><p>كَمْ كُرَةً؟ </p>
+<div class="quiz row"><button class="opt">٩</button><button class="opt" data-ok="1">١٠</button><button class="opt">٨</button></div></div>
+</div></section>
+<section data-title="ماذا تعلمت"><div class="pgin">
+<div class="learned"><b>ماذا تَعَلَّمْتُ؟ <button class="say" data-id="m-count10-end" data-say="ماذا تَعَلَّمْتُ؟ أَعُدُّ الأَشْياءَ حَتّى ١٠. أَقْرَأُ الأَعْدادَ مِنْ ١ إِلى ١٠ وَأُرَتِّبُها."></button></b><ul><li>أَعُدُّ الأَشْياءَ حَتّى ١٠.</li><li>أَقْرَأُ الأَعْدادَ مِنْ ١ إِلى ١٠ وَأُرَتِّبُها.</li></ul></div>
+</div></section>
+<section class="cover backc" data-title="أحسنت"><div class="orn"></div><div class="pgin">
+ <h1>أَحْسَنْتَ!</h1><p>أَعُدُّ الأَشْياءَ حَتّى ١٠.</p>
+ <a class="btn ora" href="g1-math-make10.html">الدرس التالي: تكوين العدد ١٠</a>
+ <a class="btn" href="subject.html#g1-math-t1">العودة إلى كتاب المادة</a>
+</div></section>
+</template>
+
+<script>window.DL='g1-math-count10-offline.html';window.DLNAME='الأعداد حتى عشرة.html';window.CRUMBS=[['grade.html#g1','الصف الأول'],['subject.html#g1-math-t1','الرياضيات – الفصل الأول'],['','الأعداد حتى عشرة']];</script>
+<script src="app.js"></script>
+</body></html>
