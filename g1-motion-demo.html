@@ -51,7 +51,7 @@ main{max-width:1000px;margin:0 auto;padding:16px}
 .hint{color:#5b6b85;font-size:.95rem}
 
 /* ---------- experiment ---------- */
-.lab{position:relative;width:100%;max-width:640px;margin:0 auto;aspect-ratio:508/434;border-radius:16px;overflow:hidden;background:#e3f1d8}
+.lab{position:relative;width:100%;max-width:508px;margin:0 auto;aspect-ratio:508/434;border-radius:16px;overflow:hidden;background:#e3f1d8}
 .lab img.bg{position:absolute;inset:0;width:100%;height:100%}
 .lab .boy{position:absolute;inset:0;z-index:4;transition:opacity .7s}
 .lab .boy img{position:absolute;inset:0;width:100%;height:100%;clip-path:inset(0 0 28.8% 0)}
@@ -144,7 +144,7 @@ footer{text-align:center;color:#8a96aa;font-size:.85rem;padding:10px 0 24px}
   <p class="sub">شاهد علي يغطي نبتة بالصندوق، ثم حرّك شريط الأيام وراقب النبتتين، وفي النهاية ارفع الصندوق.</p>
 
   <div class="lab" id="lab">
-    <img class="bg" src="sg-ali-clean-hd.jpg" alt="طاولة عليها نبتتان">
+    <img class="bg" src="sg-ali-clean.jpg" alt="طاولة عليها نبتتان">
     <div class="rays"></div>
     <svg class="plants" viewBox="0 0 508 434" aria-hidden="true">
       <ellipse cx="152" cy="330" rx="33" ry="7" fill="#5a3b1e"/>
@@ -160,7 +160,7 @@ footer{text-align:center;color:#8a96aa;font-size:.85rem;padding:10px 0 24px}
         </g>
       </g>
     </svg>
-    <div class="boy"><img src="sg-ali-hd.jpg" alt="علي يحمل الصندوق"></div>
+    <div class="boy"><img src="sg-ali.jpg" alt="علي يحمل الصندوق"></div>
     <div class="sun">☀️</div>
     <div class="day" id="dayLbl">اليوم ١</div>
     <div class="boxhot" id="boxhot" title="ارفع الصندوق"></div>
@@ -199,12 +199,12 @@ const POS={mom:[215,330],grandma:[410,300],grandpa:[680,230],dad:[1005,290],badr
 // camera shots: [startSec, zoom, centerX, centerY, activeChars, sentenceIndex]
 const SHOTS=[
  [0,   1.0, 577,360, [],                 0],
- [2.1, 1.3, 760,500, ['badr','abeer'],   1],
- [4.7, 1.15,860,300, [],                 1],
- [7.5, 1.3, 960,440, ['dad'],            2],
- [9.0, 1.3, 260,450, ['mom'],            2],
- [10.6,1.3, 650,420, ['grandpa'],        3],
- [12.2,1.3, 420,440, ['grandma'],        3],
+ [2.1, 1.0, 760,500, ['badr','abeer'],   1],
+ [4.7, 1.0,860,300, [],                 1],
+ [7.5, 1.0, 960,440, ['dad'],            2],
+ [9.0, 1.0, 260,450, ['mom'],            2],
+ [10.6,1.0, 650,420, ['grandpa'],        3],
+ [12.2,1.0, 420,440, ['grandma'],        3],
  [14.1,1.0, 577,360, ['mom','grandma','grandpa','dad','badr','abeer'],4]
 ];
 function shoot(z,cx,cy){
