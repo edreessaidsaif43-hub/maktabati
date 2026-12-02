@@ -95,8 +95,9 @@ window.CATALOG = (() => {
   };
   const scanList = key => (scans[key] || []).map(([id, t, n]) => ({ id, t, n, g: +key.match(/^g(\d+)/)[1], base: MOE + key.match(/^g(\d+)/)[1] + '/' + encodeURIComponent(id) + '/', key }));
   const scanById = id => { for (const k in scans) { const f = scanList(k).find(b => b.id === id); if (f) return f; } return null; };
+  const cover = key => { const L = scanList(key); if (!L.length) return ''; const m = L.find(b => !/نشاط|تهيئة|Activity|Sounds/.test(b.t)) || L[0]; return m.base + 'files/mobile/1.jpg'; };
   const TERMS = ['الفصل الدراسي الأول', 'الفصل الدراسي الثاني'];
   const icon = (id, cls = '') => S[id].i ? `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${S[id].i}</svg>` : `<span class="${cls} tx" aria-hidden="true">${S[id].g}</span>`;
   const ready = () => Object.entries(books).flatMap(([k, b]) => { const [, g, s, t] = k.match(/^g(\d+)-([a-z]+)-t(\d)$/); return b.units.flatMap(u => u.lessons).filter(l => l.href).map(l => ({ ...l, g: +g, s, term: +t, book: b.title })); });
-  return { S, grades, subjectName, books, TERMS, icon, ready, scans, scanList, scanById };
+  return { S, grades, subjectName, books, TERMS, icon, ready, scans, scanList, scanById, cover };
 })();

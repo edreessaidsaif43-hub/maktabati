@@ -312,3 +312,9 @@ button{font:inherit;cursor:pointer}
 .shelves .box{display:flex;flex-direction:column;gap:.35em;align-items:stretch;text-align:center}
 .shelves .slot{min-width:0}
 @media (prefers-color-scheme:dark){.vw,.pick.tcard{background:#fffdf7}}
+/* official covers */
+.cover img.offcover{display:block;width:auto;height:auto;aspect-ratio:auto;max-height:52%;max-width:70%;object-fit:contain;margin:.3em auto;border-radius:6px;box-shadow:0 8px 20px #0005;border:3px solid #fff}
+.bk.hasc .fc{background:linear-gradient(115deg,#ffffff38,#0000 38%),var(--cv) center/cover,var(--c);justify-content:flex-end;padding:0}
+.bk.hasc .fc::before,.bk.hasc .gl{display:none}
+.bk.hasc em{background:linear-gradient(0deg,#000c,#0000);padding:22px 8px 2px;text-shadow:0 1px 3px #000}
+.bk.hasc small{background:#000c;padding:0 8px 7px}
