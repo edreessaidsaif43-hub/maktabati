@@ -335,3 +335,41 @@ button{font:inherit;cursor:pointer}
 .en .vocab>b,.en .learned>b{flex-direction:row}
 .en .bubble{font-family:"Baloo Bhaijaan 2"}
 .en .steps,.en .learned ul{padding-inline-start:1.2em}
+
+/* ---------- FX layer ---------- */
+.opt,.pick,.chip,.wbank .w{transition:transform .18s,box-shadow .18s,opacity .3s}
+@media (hover:hover){.opt:hover,.chip:hover,.wbank .w:hover{transform:translateY(-3px);box-shadow:0 6px 14px rgba(31,122,140,.18)}}
+.opt:active,.chip:active,.pick:active,.wbank .w:active{transform:scale(.94)}
+.opt.ok{animation:popok .5s;position:relative}.opt.ok::after{content:'✓';position:absolute;top:-.55em;inset-inline-end:-.4em;width:1.3em;height:1.3em;border-radius:50%;background:var(--ok);color:#fff;font-size:.8em;display:grid;place-items:center;animation:popok .4s}
+.opt.dim{opacity:.4;filter:grayscale(.6);pointer-events:none}
+.pick.ok{animation:popok .5s}.slot.filled{animation:popok .45s}
+@keyframes popok{0%{transform:scale(1)}40%{transform:scale(1.15)}70%{transform:scale(.96)}100%{transform:scale(1)}}
+.hintme{animation:hintg .9s 3!important;outline:3px solid #f5d046;outline-offset:3px}
+@keyframes hintg{0%,100%{transform:scale(1);box-shadow:0 0 0 0 #f5d04600}50%{transform:scale(1.1);box-shadow:0 0 0 10px #f5d04666}}
+.spark{position:fixed;width:0;height:0;pointer-events:none;z-index:90}
+.spark b{position:absolute;width:8px;height:8px;margin:-4px;border-radius:50%;background:#f5d046;transform:rotate(var(--a)) translateY(0);animation:spk .65s ease-out forwards}
+.spark b:nth-child(odd){background:#2e9e5b}
+@keyframes spk{to{transform:rotate(var(--a)) translateY(-46px) scale(.3);opacity:0}}
+.flystar{position:fixed;z-index:96;font-size:30px;margin:-18px 0 0 -18px;pointer-events:none;transition:transform .8s cubic-bezier(.5,-.3,.6,1),opacity .8s;filter:drop-shadow(0 3px 4px rgba(0,0,0,.25))}
+#prog.bump{animation:popok .5s}
+.owl{position:fixed;bottom:150px;inset-inline-start:14px;z-index:94;display:flex;align-items:flex-end;gap:6px;pointer-events:none;transform:translateY(130%);transition:transform .35s cubic-bezier(.3,1.6,.5,1)}
+.owl.show{transform:none}.owl .oi{font-size:46px;line-height:1;filter:drop-shadow(0 4px 6px rgba(0,0,0,.25))}
+.owl.happy .oi{animation:hop .5s 2}.owl.think .oi{animation:tilt .6s 2}
+.owl .ob{order:2;background:#fff;color:#2a2838;border:2.5px solid #f2a33a;border-radius:16px 16px 16px 4px;padding:6px 12px;font:700 15px "Noto Naskh Arabic",serif;box-shadow:0 4px 12px rgba(0,0,0,.15);max-width:220px}
+[dir=rtl] .owl .ob{border-radius:16px 16px 4px 16px}
+@keyframes hop{50%{transform:translateY(-14px) rotate(-8deg)}}@keyframes tilt{25%{transform:rotate(-14deg)}75%{transform:rotate(14deg)}}
+.place .chip,.wbank .w{touch-action:none;cursor:grab}
+.chip.lift,.wbank .w.lift{opacity:.35}
+.ghost{position:fixed;z-index:99;pointer-events:none;transform:translate(-50%,-60%) rotate(-4deg) scale(1.12);box-shadow:0 10px 24px rgba(0,0,0,.25);margin:0;font-size:22px}
+.dropok{outline:3px solid #2e9e5b;outline-offset:2px;background:#e2f6ea!important;transform:scale(1.06)}
+.reward{position:fixed;inset:0;z-index:98;background:rgba(20,30,40,.55);display:none;place-items:center;padding:16px}
+.reward.show{display:grid;animation:fadein .3s}
+.reward .rc{background:#fffdf7;border-radius:24px;padding:22px 26px;text-align:center;max-width:380px;width:100%;box-shadow:0 20px 50px rgba(0,0,0,.3);animation:popok .5s;font-family:"Noto Naskh Arabic",serif;color:#2a2838}
+.reward .tro{font-size:64px;animation:hop .7s 2}.reward h2{margin:.2em 0;font-size:22px}
+.reward .rs span{font-size:42px;display:inline-block;opacity:.2;filter:grayscale(1)}
+.reward .rs span.on{opacity:1;filter:none;animation:starin .5s backwards}
+@keyframes starin{from{transform:scale(0) rotate(-90deg)}}
+.reward .stk{font-size:56px;animation:tilt 1s 2}.reward .rb{display:flex;gap:10px;justify-content:center;margin-top:12px}
+.reward .tbtn.pri{background:#1f7a8c;color:#fff}
+@keyframes fadein{from{opacity:0}}
+@media (prefers-reduced-motion:reduce){.owl .oi,.reward *,.spark b,.hintme{animation:none!important}.flystar{transition:none}}
