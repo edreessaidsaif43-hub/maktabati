@@ -1,1 +1,1 @@
-{"framework":null,"installCommand":"echo skip","buildCommand":"mkdir -p out && cat deploy/p_* | tar -xf - -C out && for p in u a; do if ls upd/${p}_* >/dev/null 2>&1; then cat upd/${p}_* | tar -xf - -C out; fi; done && cp -r overrides/. out/","outputDirectory":"out"}
+{"framework":null,"installCommand":"echo skip","buildCommand":"mkdir -p out && cat deploy/p_* | tar -xf - -C out && for p in u b a; do if ls upd/${p}_* >/dev/null 2>&1; then cat upd/${p}_* | tar -xf - -C out; fi; done && cp -r overrides/. out/","outputDirectory":"out"}
