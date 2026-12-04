@@ -1,1 +1,7 @@
-{"framework":null,"installCommand":"echo skip","buildCommand":"mkdir -p out && cat deploy/p_* | tar -xf - -C out && for p in u b c d e f g h i j k l m n a o q r s t v w x y z; do if ls upd/${p}_* >/dev/null 2>&1; then cat upd/${p}_* | tar -xf - -C out; fi; done && cp -r overrides/. out/","outputDirectory":"out"}
+{
+  "framework": null,
+  "installCommand": "echo skip",
+  "buildCommand": "mkdir -p out && cat deploy/p_* | tar -xf - -C out && for p in u b c d e f g h i j k l m n a o q r s t v w x y z; do if ls upd/${p}_* >/dev/null 2>&1; then cat upd/${p}_* | tar -xf - -C out; fi; done && cp -r overrides/. out/",
+  "outputDirectory": "out",
+  "ignoreCommand": "exit 0"
+}
